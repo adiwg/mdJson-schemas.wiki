@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:mmi="http://standards.iso.org/iso/19115/-3/mmi/1.0"
+xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
+xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation></mri:citation>
+			<mri:abstract></mri:abstract>
+			
+			<mri:extent>
+				<gex:EX_Extent>
+					<gex:description>
+						<gco:CharacterString>description of temporal extent</gco:CharacterString>
+					</gex:description>
+					
+					<gex:geographicElement></gex:geographicElement>
+					<gex:geographicElement></gex:geographicElement>
+					
+					<!-- TimeEdge temporal extent -->
+					<!-- not supporting TimeEdge in mdJson 1.0 and 2.0
+					<gex:temporalElement>
+						<gex:EX_TemporalExtent>
+							<gex:extent>
+								<gml:TimeEdge gml:id="ti001">
+									<gml:metaDataProperty></gml:metaDataProperty>
+									<gml:description></gml:description>
+									<gml:descriptionReference gml:remoteSchema=""></gml:descriptionReference>
+									<gml:identifier codeSpace=""></gml:identifier>
+									<gml:name></gml:name>
+									<gml:name></gml:name>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:complex gml:remoteSchema=""></gml:complex>
+									<gml:start></gml:start>
+									<gml:end></gml:end>
+									<gml:extent></gml:extent>
+								</gml:TimeEdge>
+							</gex:extent>
+						</gex:EX_TemporalExtent>
+					</gex:temporalElement>
+					-->
+					
+					<!-- TimeNode temporal extent -->
+					<!-- not supporting TimeNode in mdJson 1.0 and 2.0
+					<gex:temporalElement>
+						<gex:EX_TemporalExtent>
+							<gex:extent>
+								<gml:TimeNode gml:id="ti002">
+									<gml:metaDataProperty></gml:metaDataProperty>
+									<gml:description></gml:description>
+									<gml:descriptionReference gml:remoteSchema=""></gml:descriptionReference>
+									<gml:identifier codeSpace=""></gml:identifier>
+									<gml:name></gml:name>
+									<gml:name></gml:name>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:complex gml:remoteSchema=""></gml:complex>
+									<gml:previousEdge>
+										<gml:TimeEdge gml:id="te001">
+											<gml:start></gml:start>
+											<gml:end></gml:end>
+										</gml:TimeEdge>
+									</gml:previousEdge>
+									<gml:previousEdge></gml:previousEdge>
+									<gml:nextEdge>
+										<gml:TimeEdge gml:id="te002">
+											<gml:start></gml:start>
+											<gml:end></gml:end>
+										</gml:TimeEdge>
+									</gml:nextEdge>
+									<gml:nextEdge></gml:nextEdge>
+									<gml:position></gml:position>
+								</gml:TimeNode>
+							</gex:extent>
+						</gex:EX_TemporalExtent>
+					</gex:temporalElement>
+					-->
+					
+					<!-- TimeInstant temporal extent -->
+					<gex:temporalElement>
+						<gex:EX_TemporalExtent>
+							<gex:extent>
+								<gml:TimeInstant gml:id="ti003">
+									<!-- not supporting metaDataProperty in mdJson 1.0 and 2.0
+									<gml:metaDataProperty></gml:metaDataProperty>
+									-->
+									<gml:description>description of TimeInstant</gml:description>
+									<!-- not supporting descriptionReference in mdJson 1.0 and 2.0
+									<gml:descriptionReference gml:remoteSchema=""></gml:descriptionReference>
+									-->
+									<gml:identifier codeSpace="">identifier assigned by authority to TimeInstant</gml:identifier>
+									<gml:name>name of TimeInstant</gml:name>
+									<gml:name></gml:name>
+									<gml:relatedTime>
+										<!-- see EX_TemporalExtent TimeInstant -->
+										<gml:TimeInstant gml:id="ti00301">
+											<gml:timePosition></gml:timePosition>
+										</gml:TimeInstant>
+									</gml:relatedTime>
+									<gml:relatedTime>
+										<!-- see EX_TemporalExtent TimePeriod -->
+										<gml:TimePeriod gml:id="ti00302">
+											<gml:beginPosition></gml:beginPosition>
+											<gml:endPosition></gml:endPosition>
+										</gml:TimePeriod>
+									</gml:relatedTime>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:timePosition>2016-10-07T17:22:00</gml:timePosition>
+								</gml:TimeInstant>
+							</gex:extent>
+						</gex:EX_TemporalExtent>
+					</gex:temporalElement>
+					
+					<!-- TimePeriod temporal extent begin/end, duration -->
+					<!-- not supporting TimePeriod begin/end in mdJson 1.0 and 2.0
+					<gex:temporalElement>
+						<gex:EX_TemporalExtent>
+							<gex:extent>
+								<gml:TimePeriod gml:id="ti004">
+									<gml:metaDataProperty></gml:metaDataProperty>
+									<gml:description></gml:description>
+									<gml:descriptionReference gml:remoteSchema=""></gml:descriptionReference>
+									<gml:identifier codeSpace="">nnn</gml:identifier>
+									<gml:name></gml:name>
+									<gml:name></gml:name>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:begin>
+										<gml:TimeInstant gml:id="ti00401">
+											<gml:timePosition></gml:timePosition>
+										</gml:TimeInstant>
+									</gml:begin>
+									<gml:end>
+										<gml:TimeInstant gml:id="ti00402">
+											<gml:timePosition></gml:timePosition>
+										</gml:TimeInstant>
+									</gml:end>
+									<gml:duration>P4Y</gml:duration>
+								</gml:TimePeriod>
+							</gex:extent>
+						</gex:EX_TemporalExtent>
+					</gex:temporalElement>
+					-->
+					
+					<!-- TimePeriod temporal extent begin/end, timeInterval -->
+					<gex:temporalElement>
+						<gex:EX_TemporalExtent>
+							<gex:extent>
+								<gml:TimePeriod gml:id="t005">
+									<!-- not supporting metaDataProperty in mdJson 1.0 and 2.0
+									<gml:metaDataProperty></gml:metaDataProperty>
+									-->
+									<gml:description>description of TimePeriod</gml:description>
+									<!-- not supporting descriptionReference in mdJson 1.0 and 2.0
+									<gml:descriptionReference gml:remoteSchema=""></gml:descriptionReference>
+									-->
+									<gml:identifier codeSpace="">identifier assigned by authority to TimePeriod</gml:identifier>
+									<gml:name>name of TimePeriod</gml:name>
+									<gml:name></gml:name>
+									<gml:relatedTime>
+										<!-- see EX_TemporalExtent TimeInstant -->
+										<gml:TimeInstant gml:id="ti00501">
+											<gml:timePosition></gml:timePosition>
+										</gml:TimeInstant>
+									</gml:relatedTime>
+									<gml:relatedTime>
+										<!-- see EX_TemporalExtent TimePeriod -->
+										<gml:TimePeriod gml:id="ti00502">
+											<gml:beginPosition></gml:beginPosition>
+											<gml:endPosition></gml:endPosition>
+										</gml:TimePeriod>
+									</gml:relatedTime>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:beginPosition>2010-03-15T00:00:00</gml:beginPosition>
+									<gml:endPosition>2010-11-30T00:00:00</gml:endPosition>
+									<gml:timeInterval unit="minute">5</gml:timeInterval>
+								</gml:TimePeriod>
+							</gex:extent>
+						</gex:EX_TemporalExtent>
+					</gex:temporalElement>
+					
+					<!-- TimePeriod temporal extent begin/end position, duration -->
+					<gex:temporalElement>
+						<gex:EX_TemporalExtent>
+							<gex:extent>
+								<gml:TimePeriod gml:id="t006">
+									<!-- not supporting metaDataProperty in mdJson 1.0 and 2.0
+									<gml:metaDataProperty></gml:metaDataProperty>
+									-->
+									<gml:description>description of TimePeriod</gml:description>
+									<!-- not supporting descriptionReference in mdJson 1.0 and 2.0
+									<gml:descriptionReference gml:remoteSchema=""></gml:descriptionReference>
+									-->
+									<gml:identifier codeSpace="">identifier assigned by authority to TimePeriod</gml:identifier>
+									<gml:name>name of TimePeriod</gml:name>
+									<gml:name></gml:name>
+									<gml:relatedTime>
+										<!-- see EX_TemporalExtent TimeInstant -->
+										<gml:TimeInstant gml:id="ti00601">
+											<gml:timePosition></gml:timePosition>
+										</gml:TimeInstant>
+									</gml:relatedTime>
+									<gml:relatedTime>
+										<!-- see EX_TemporalExtent TimePeriod -->
+										<gml:TimePeriod gml:id="ti00602">
+											<gml:beginPosition></gml:beginPosition>
+											<gml:endPosition></gml:endPosition>
+										</gml:TimePeriod>
+									</gml:relatedTime>
+									<gml:relatedTime></gml:relatedTime>
+									<gml:beginPosition>2006-02-15</gml:beginPosition>
+									<gml:endPosition>2012-11-15</gml:endPosition>
+									<gml:duration>P6Y9M</gml:duration>
+								</gml:TimePeriod>
+							</gex:extent>
+						</gex:EX_TemporalExtent>
+					</gex:temporalElement>
+										
+					<!-- SpatialTemporal extent -->
+					<!-- not supporting in mdJson 1.0 or 2.0
+					<gex:temporalElement>
+						<gex:EX_SpatialTemporalExtent>
+							<gex:extent></gex:extent>
+							<gex:spatialExtent></gex:spatialExtent>
+						</gex:EX_SpatialTemporalExtent>
+					</gex:temporalElement>
+					-->
+					
+					<gex:verticalElement></gex:verticalElement>
+					<gex:verticalElement></gex:verticalElement>
+					
+				</gex:EX_Extent>
+			</mri:extent>
+			
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+	
+</mdb:MD_Metadata>

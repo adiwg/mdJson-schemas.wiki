@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	
+	<mdb:identificationInfo></mdb:identificationInfo>
+	
+	<mdb:resourceLineage>
+		<mrl:LI_Lineage>
+			<mrl:statement>
+				<gco:CharacterString>Description of lineage statement</gco:CharacterString>
+			</mrl:statement>
+			<mrl:scope>
+				<mcc:MD_Scope>
+					<mcc:level>
+						<mcc:MD_ScopeCode codeList="012" codeListValue="fieldSession"></mcc:MD_ScopeCode>
+					</mcc:level>
+					<mcc:extent>
+						<gex:EX_Extent>
+							<gex:description>
+								<gco:CharacterString>Description of role extent</gco:CharacterString>
+							</gex:description>
+							<gex:temporalElement>
+								<gex:EX_TemporalExtent>
+									<gex:extent>
+										<!-- only supporting TimePeriod as temporal extent -->
+										<!-- TimePeriod allows begin, end, or both in any ISO date or datetime format -->
+										<gml:TimePeriod gml:id="timePeriod001">
+											<gml:beginPosition>2016-08-29</gml:beginPosition>
+											<gml:endPosition></gml:endPosition>
+										</gml:TimePeriod>
+									</gex:extent>
+								</gex:EX_TemporalExtent>
+							</gex:temporalElement>
+						</gex:EX_Extent>
+					</mcc:extent>
+				</mcc:MD_Scope>
+			</mrl:scope>
+			<mrl:additionalDocumentation>
+				<!-- see citation -3.xml for example of full CI_CItation -->
+				<cit:CI_Citation>
+					<cit:title></cit:title>
+				</cit:CI_Citation>
+			</mrl:additionalDocumentation>
+			<mrl:additionalDocumentation></mrl:additionalDocumentation>
+			<mrl:source>
+				<mrl:LI_Source>
+					<mrl:description>
+						<gco:CharacterString>Description of source</gco:CharacterString>
+					</mrl:description>
+					<mrl:sourceSpatialResolution>
+						<!-- see spatialReference -3.xml for example of MD_Resolution -->
+						<mri:MD_Resolution>
+							<mri:equivalentScale></mri:equivalentScale>
+						</mri:MD_Resolution>
+					</mrl:sourceSpatialResolution>
+						<!-- see spatialReference -3.xml for example of MD_ReferenceSystem -->
+					<mrl:sourceReferenceSystem>
+						<mrs:MD_ReferenceSystem></mrs:MD_ReferenceSystem>
+					</mrl:sourceReferenceSystem>
+					<mrl:sourceCitation>
+						<!-- see citation -3.xml for CI_Citation example -->
+						<cit:CI_Citation>
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mrl:sourceCitation>
+					<!-- not supporting source metadata citations 
+					<mrl:sourceMetadata></mrl:sourceMetadata>
+					<mrl:sourceMetadata></mrl:sourceMetadata>
+					-->
+					<!-- not supporting source scope, scope for lineage step will cover it 
+					<mrl:scope></mrl:scope>
+					-->
+					<mrl:sourceStep>
+						<!-- see example of LI_ProcessStep below in this file -->
+						<mrl:LI_ProcessStep>
+							<mrl:description></mrl:description>
+						</mrl:LI_ProcessStep>
+					</mrl:sourceStep>
+					<mrl:sourceStep></mrl:sourceStep>
+				</mrl:LI_Source>
+			</mrl:source>
+			<mrl:source></mrl:source>
+			<mrl:processStep>
+				<mrl:LI_ProcessStep>
+					<mrl:description>
+						<gco:CharacterString>Text description of process step</gco:CharacterString>
+					</mrl:description>
+					<mrl:rationale>
+						<gco:CharacterString>Explanation of rationale for this process step</gco:CharacterString>
+					</mrl:rationale>
+					<mrl:stepDateTime>
+						<!-- only TimePeriod is supported -->
+						<gml:TimePeriod gml:id="time005">
+							<gml:beginPosition>2016-09-09</gml:beginPosition>
+							<gml:endPosition>2016-09-16</gml:endPosition>
+						</gml:TimePeriod>
+					</mrl:stepDateTime>
+					<mrl:processor>
+						<!-- see responsibleParty -3.xml for example of CI_Responsibility -->
+						<cit:CI_Responsibility>
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mrl:processor>
+					<mrl:processor></mrl:processor>
+					<mrl:reference>
+						<!-- see citation -3.xml for example of CI_Citation -->
+						<cit:CI_Citation>
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mrl:reference>
+					<mrl:reference></mrl:reference>
+					<!-- not supporting scope inside processStep, scope for lineage step will cover it 
+					<mrl:scope></mrl:scope>
+					-->
+					<!-- not supporting source inside of processStep 
+					<mrl:source></mrl:source>
+					-->
+				</mrl:LI_ProcessStep>
+			</mrl:processStep>
+			<mrl:processStep></mrl:processStep>
+		</mrl:LI_Lineage>
+	</mdb:resourceLineage>
+	<mdb:resourceLineage></mdb:resourceLineage>
+</mdb:MD_Metadata>

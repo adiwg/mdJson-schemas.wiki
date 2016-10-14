@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:mmi="http://standards.iso.org/iso/19115/-3/mmi/1.0"
+xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
+xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation></mri:citation>
+			<mri:abstract></mri:abstract>
+			
+			<mri:extent>
+				<gex:EX_Extent>
+					<gex:description>
+						<gco:CharacterString>description of temporal extent</gco:CharacterString>
+					</gex:description>
+					
+					<gex:geographicElement>
+						<gex:EX_GeographicDescription>
+							<gex:extentTypeCode>
+								<gco:Boolean>true</gco:Boolean>
+							</gex:extentTypeCode>
+							<gex:geographicIdentifier>
+								<!-- see citation -3.xml for example of MD_Identifier -->
+								<mcc:MD_Identifier>
+									<mcc:code></mcc:code>
+								</mcc:MD_Identifier>
+							</gex:geographicIdentifier>
+						</gex:EX_GeographicDescription>
+					</gex:geographicElement>
+					
+					<gex:geographicElement>
+						<gex:EX_GeographicBoundingBox>
+							<gex:westBoundLongitude>
+								<gco:Decimal>-170.0</gco:Decimal>
+							</gex:westBoundLongitude>
+							<gex:eastBoundLongitude>
+								<gco:Decimal>-160.0</gco:Decimal>
+							</gex:eastBoundLongitude>
+							<gex:southBoundLatitude>
+								<gco:Decimal>55.0</gco:Decimal>
+							</gex:southBoundLatitude>
+							<gex:northBoundLatitude>
+								<gco:Decimal>70.0</gco:Decimal>
+							</gex:northBoundLatitude>
+						</gex:EX_GeographicBoundingBox>
+					</gex:geographicElement>
+					
+					<!-- GeoJson geometry objects -->
+					<!-- GeoJson is x,y,z (easting, northing, altitude) -->
+					<!-- GML is lat, lon, elevation (northing easting altitude)-->
+					<gex:geographicElement>
+						<gex:EX_BoundingPolygon>
+							<gex:extentTypeCode>
+								<gco:Boolean>true</gco:Boolean>
+							</gex:extentTypeCode>
+							
+							<!-- GeoJSON type: Point -->
+							<gex:polygon>
+								<gml:Point gml:id="point001" srsName="EPSG 4326" srsDimension="2">
+									<gml:pos>0.0 100.0</gml:pos>
+								</gml:Point>
+							</gex:polygon>
+							
+							<!-- GeoJSON type: LineString -->
+							<gex:polygon>
+								<gml:LineString gml:id="line001">
+									<gml:pos>0.0 100.0</gml:pos>
+									<gml:pos>1.0 100.0</gml:pos>
+								</gml:LineString>
+							</gex:polygon>
+							
+							<!-- GeoJSON type: Polygon -->
+							<gex:polygon>
+								<gml:Polygon gml:id="poly001">
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:pos>0.0 100.0</gml:pos>
+											<gml:pos>0.0 101.0</gml:pos>
+											<gml:pos>1.0 101.0</gml:pos>
+											<gml:pos>1.0 100.0</gml:pos>
+											<gml:pos>0.0 100.0</gml:pos>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gex:polygon>
+							
+							<!-- GeoJSON type: Polygon -->
+							<gex:polygon>
+								<gml:Polygon gml:id="poly002">
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:pos>0.0 100.0</gml:pos>
+											<gml:pos>0.0 101.0</gml:pos>
+											<gml:pos>1.0 101.0</gml:pos>
+											<gml:pos>1.0 100.0</gml:pos>
+											<gml:pos>0.0 100.0</gml:pos>
+										</gml:LinearRing>
+									</gml:exterior>
+									<gml:interior>
+										<gml:LinearRing>
+											<gml:pos>0.8 100.8</gml:pos>
+											<gml:pos>0.2 100.8</gml:pos>
+											<gml:pos>0.2 100.2</gml:pos>
+											<gml:pos>0.8 100.2</gml:pos>
+											<gml:pos>0.8 100.8</gml:pos>
+										</gml:LinearRing>
+									</gml:interior>
+								</gml:Polygon>
+							</gex:polygon>
+							
+							<!-- GeoJSON type: MultiPoint -->
+							<gex:polygon>
+								<gml:MultiGeometry gml:id="multiGeo001">
+									<gml:geometryMembers>
+										<gml:Point gml:id="point002">
+											<gml:pos>0.0 100.0</gml:pos>
+										</gml:Point>
+										<gml:Point gml:id="point003">
+											<gml:pos>1.0 101.0</gml:pos>
+										</gml:Point>
+									</gml:geometryMembers>
+								</gml:MultiGeometry>
+							</gex:polygon>
+							
+							<!-- GeoJSON type: MultiLineString -->
+							<gex:polygon>
+								<gml:MultiGeometry gml:id="multiGeo002">
+									<gml:geometryMembers>
+										<gml:LineString gml:id="line002">
+											<gml:pos>0.0 100.0</gml:pos>
+											<gml:pos>1.0 101.0</gml:pos>
+										</gml:LineString>
+										<gml:LineString gml:id="line003">
+											<gml:pos>2.0 102.0</gml:pos>
+											<gml:pos>3.0 103.0</gml:pos>
+										</gml:LineString>
+									</gml:geometryMembers>
+								</gml:MultiGeometry>
+							</gex:polygon>
+							
+							<!-- GeoJSON type: MultiPolygon -->
+							<gex:polygon>
+								<gml:MultiGeometry gml:id="multiGeo003">
+									<gml:geometryMembers>
+										<gml:Polygon gml:id="poly003">
+											<gml:exterior>
+												<gml:LinearRing>
+													<gml:pos>0.0 100.0</gml:pos>
+													<gml:pos>0.0 101.0</gml:pos>
+													<gml:pos>1.0 101.0</gml:pos>
+													<gml:pos>1.0 100.0</gml:pos>
+													<gml:pos>0.0 100.0</gml:pos>
+												</gml:LinearRing>
+											</gml:exterior>
+										</gml:Polygon>
+										<gml:Polygon gml:id="poly004">
+											<gml:exterior>
+												<gml:LinearRing>
+													<gml:pos>0.0 100.0</gml:pos>
+													<gml:pos>0.0 101.0</gml:pos>
+													<gml:pos>1.0 101.0</gml:pos>
+													<gml:pos>1.0 100.0</gml:pos>
+													<gml:pos>0.0 100.0</gml:pos>
+												</gml:LinearRing>
+											</gml:exterior>
+											<gml:interior>
+												<gml:LinearRing>
+													<gml:pos>0.8 100.8</gml:pos>
+													<gml:pos>0.2 100.8</gml:pos>
+													<gml:pos>0.2 100.2</gml:pos>
+													<gml:pos>0.8 100.2</gml:pos>
+													<gml:pos>0.8 100.8</gml:pos>
+												</gml:LinearRing>
+											</gml:interior>
+										</gml:Polygon>
+									</gml:geometryMembers>
+								</gml:MultiGeometry>
+							</gex:polygon>
+							
+						</gex:EX_BoundingPolygon>
+					</gex:geographicElement>
+					
+					<!-- GeoJSON type:GeometryCollection -->
+					<!-- GeoJson is x,y,z (easting, northing, altitude) -->
+					<!-- GML is lat, lon, elevation (northing easting altitude)-->
+					<gex:geographicElement>
+						<gex:EX_BoundingPolygon>
+							<gex:polygon>
+								<gml:MultiGeometry gml:id="multiGeo004">
+									<gml:geometryMembers>
+										<gml:Point gml:id="point004">
+											<gml:pos>0.0 100.0</gml:pos>
+										</gml:Point>
+										<gml:LineString gml:id="line004">
+											<gml:pos>0.0 100.0</gml:pos>
+											<gml:pos>1.0 101.0</gml:pos>
+										</gml:LineString>
+									</gml:geometryMembers>
+								</gml:MultiGeometry>
+							</gex:polygon>
+						</gex:EX_BoundingPolygon>
+					</gex:geographicElement>
+							
+					<!-- GeoJSON type:Feature -->
+					<!-- GeoJson is x,y,z (easting, northing, altitude) -->
+					<!-- GML is lat, lon, elevation (northing easting altitude)-->
+					<gex:geographicElement>
+						<gex:EX_BoundingPolygon>
+							<gex:polygon>
+								<gml:Point gml:id="point005">
+									<gml:description>description from properties {}</gml:description>
+									<gml:identifier codeSpace="">identifier from properties {}</gml:identifier>
+									<gml:name>name0  from properties {}</gml:name>
+									<gml:name>name1  from properties {}</gml:name>
+									<gml:pos>0.5 102.0</gml:pos>
+								</gml:Point>
+							</gex:polygon>
+						</gex:EX_BoundingPolygon>
+					</gex:geographicElement>
+							
+					<!-- GeoJSON type:FeatureCollection -->
+					<!-- GeoJson is x,y,z (easting, northing, altitude) -->
+					<!-- GML is lat, lon, elevation (northing easting altitude)-->
+					<gex:geographicElement>
+						<gex:EX_BoundingPolygon>
+							<gex:polygon>
+								<gml:MultiGeometry gml:id="multiGeo005">
+									<gml:geometryMembers>
+										<gml:Point gml:id="point006">
+											<gml:description>description from properties {}</gml:description>
+											<gml:identifier codeSpace="">identifier from properties {}</gml:identifier>
+											<gml:name>name0  from properties {}</gml:name>
+											<gml:name>name1  from properties {}</gml:name>
+											<gml:pos>0.5 102.0</gml:pos>
+										</gml:Point>
+										<gml:LineString gml:id="line005">
+											<gml:description>description from properties {}</gml:description>
+											<gml:identifier codeSpace="">identifier from properties {}</gml:identifier>
+											<gml:name>name0  from properties {}</gml:name>
+											<gml:name>name1  from properties {}</gml:name>
+											<gml:pos>0.0 102.0</gml:pos>
+											<gml:pos>1.0 103.0</gml:pos>
+											<gml:pos>0.0 104.0</gml:pos>
+											<gml:pos>1.0 105.0</gml:pos>
+										</gml:LineString>
+										<gml:MultiGeometry gml:id="multiGeo006">
+											<gml:geometryMembers>
+												<gml:Point gml:id="point007">
+													<gml:pos>0.0 100.0</gml:pos>
+												</gml:Point>
+												<gml:LineString gml:id="line006">
+													<gml:pos>0.0 100.0</gml:pos>
+													<gml:pos>1.0 101.0</gml:pos>
+												</gml:LineString>
+											</gml:geometryMembers>
+										</gml:MultiGeometry>
+									</gml:geometryMembers>
+								</gml:MultiGeometry>
+							</gex:polygon>
+						</gex:EX_BoundingPolygon>
+					</gex:geographicElement>
+												
+					<gex:temporalElement></gex:temporalElement>
+					<gex:temporalElement></gex:temporalElement>
+					<gex:verticalElement></gex:verticalElement>
+					<gex:verticalElement></gex:verticalElement>
+					
+				</gex:EX_Extent>
+			</mri:extent>
+			
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+	
+</mdb:MD_Metadata>

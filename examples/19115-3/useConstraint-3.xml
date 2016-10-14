@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd" 
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0" 
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0" 
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2" 
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation>
+				<cit:CI_Citation>
+					<cit:title/>
+				</cit:CI_Citation>
+			</mri:citation>
+			<mri:abstract/>
+			<!-- example of Use Constraint -->
+			<mri:resourceConstraints>
+				<mco:MD_Constraints>
+					<mco:useLimitation>
+						<gco:CharacterString>Description of use limitation</gco:CharacterString>
+					</mco:useLimitation>
+					<mco:useLimitation></mco:useLimitation>
+					<mco:constraintApplicationScope>
+						<mcc:MD_Scope>
+							<mcc:level>
+								<mcc:MD_ScopeCode codeList="009" codeListValue="feature"></mcc:MD_ScopeCode>
+							</mcc:level>
+							<mcc:extent>
+								<gex:EX_Extent>
+									<gex:description>
+										<gco:CharacterString>Description of role extent</gco:CharacterString>
+									</gex:description>
+									<gex:temporalElement>
+										<gex:EX_TemporalExtent>
+											<gex:extent>
+												<!-- only supporting TimePeriod as temporal extent -->
+												<!-- TimePeriod allows begin, end, or both in any ISO date or datetime format -->
+												<gml:TimePeriod gml:id="timePeriod001">
+													<gml:beginPosition>2016-08-29</gml:beginPosition>
+													<gml:endPosition></gml:endPosition>
+												</gml:TimePeriod>
+											</gex:extent>
+										</gex:EX_TemporalExtent>
+									</gex:temporalElement>
+								</gex:EX_Extent>
+							</mcc:extent>
+						</mcc:MD_Scope>
+					</mco:constraintApplicationScope>
+					<mco:graphic>
+						<mcc:MD_BrowseGraphic>
+							<!-- see browseGraphic -3.xml -->
+							<mcc:fileName></mcc:fileName>
+						</mcc:MD_BrowseGraphic>
+					</mco:graphic>
+					<mco:graphic></mco:graphic>
+					<mco:reference>
+						<cit:CI_Citation>
+							<!-- see authority -3.xml example -->
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mco:reference>
+					<mco:reference></mco:reference>
+					<mco:releasability>
+						<mco:MD_Releasability>
+							<mco:addressee>
+								<cit:CI_Responsibility>
+									<!-- see responsibleParty -3.xml example -->
+									<cit:role></cit:role>
+									<cit:party></cit:party>
+								</cit:CI_Responsibility>
+							</mco:addressee>
+							<mco:addressee></mco:addressee>
+							<mco:statement>
+								<gco:CharacterString>statement</gco:CharacterString>
+							</mco:statement>
+							<mco:disseminationConstraints>
+								<mco:MD_RestrictionCode codeList="005" codeListValue="license"></mco:MD_RestrictionCode>
+							</mco:disseminationConstraints>
+							<mco:disseminationConstraints></mco:disseminationConstraints>
+						</mco:MD_Releasability>
+					</mco:releasability>
+					<mco:responsibleParty>
+						<cit:CI_Responsibility>
+							<!-- see responsibleParty -3.xml example -->
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mco:responsibleParty>
+					<mco:responsibleParty></mco:responsibleParty>
+				</mco:MD_Constraints>
+			</mri:resourceConstraints>
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+</mdb:MD_Metadata>

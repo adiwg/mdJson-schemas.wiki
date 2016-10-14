@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:mmi="http://standards.iso.org/iso/19115/-3/mmi/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation></mri:citation>
+			<mri:abstract></mri:abstract>
+			
+			<mri:resourceMaintenance>
+				<mmi:MD_MaintenanceInformation>
+					<mmi:maintenanceAndUpdateFrequency>
+						<mmi:MD_MaintenanceFrequencyCode codeList="005" codeListValue="monthly"></mmi:MD_MaintenanceFrequencyCode>
+					</mmi:maintenanceAndUpdateFrequency>
+					<mmi:maintenanceDate>
+						<cit:CI_Date>
+							<cit:date>
+								<gco:DateTime>2016-09-12T00:00:00</gco:DateTime>
+							</cit:date>
+							<cit:dateType>
+								<cit:CI_DateTypeCode codeList="007" codeListValue="nextUpdate"></cit:CI_DateTypeCode>
+							</cit:dateType>
+						</cit:CI_Date>
+					</mmi:maintenanceDate>
+					<mmi:maintenanceDate></mmi:maintenanceDate>
+					<!-- not supporting userDefinedMaintenanceFrequency, maintenanceScope in -1 or -2 
+					<mmi:userDefinedMaintenanceFrequency>
+						<gco:TM_PeriodDuration>Not sure what goes here?</gco:TM_PeriodDuration>
+					</mmi:userDefinedMaintenanceFrequency>
+					<mmi:maintenanceScope>
+						<mcc:MD_Scope>
+							<mcc:level></mcc:level>
+						</mcc:MD_Scope>
+					</mmi:maintenanceScope>
+					<mmi:maintenanceScope></mmi:maintenanceScope>
+					-->
+					<mmi:maintenanceNote>
+						<gco:CharacterString>User note for resource maintenance</gco:CharacterString>
+					</mmi:maintenanceNote>
+					<mmi:maintenanceNote></mmi:maintenanceNote>
+					<mmi:contact>
+						<!-- see responsibleParty -3.xml example for CI_Responsibility -->
+						<cit:CI_Responsibility>
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mmi:contact>
+					<mmi:contact></mmi:contact>
+				</mmi:MD_MaintenanceInformation>
+			</mri:resourceMaintenance>
+			<mri:resourceMaintenance></mri:resourceMaintenance>
+
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+	
+	<!-- see resourceMaintenance above -->
+	<mdb:metadataMaintenance></mdb:metadataMaintenance>
+	
+</mdb:MD_Metadata>

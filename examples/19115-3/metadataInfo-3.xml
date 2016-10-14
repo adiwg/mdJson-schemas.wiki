@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:mmi="http://standards.iso.org/iso/19115/-3/mmi/1.0"
+xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
+xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier>
+		<mcc:MD_Identifier>
+			<!-- see citation -3.xml for MD_Identifier example -->
+			<mcc:code></mcc:code>
+		</mcc:MD_Identifier>
+	</mdb:metadataIdentifier>
+	<mdb:defaultLocale>
+		<lan:PT_Locale>
+			<lan:language>
+				<lan:LanguageCode codeList="026" codeListValue="arp">Arapaho</lan:LanguageCode>
+			</lan:language>
+			<lan:country>
+				<lan:CountryCode codeList="016" codeListValue="ASM">American Samoa</lan:CountryCode>
+			</lan:country>
+			<lan:characterEncoding>
+				<lan:MD_CharacterSetCode codeList="81" codeListValue="ES2"></lan:MD_CharacterSetCode>
+			</lan:characterEncoding>
+		</lan:PT_Locale>
+	</mdb:defaultLocale>
+	<mdb:parentMetadata>
+		<cit:CI_Citation>
+			<!-- see citation -3.xml for CI_Citation example -->
+			<cit:title></cit:title>
+		</cit:CI_Citation>
+	</mdb:parentMetadata>
+	<mdb:metadataScope>
+		<mdb:MD_MetadataScope>
+			<mdb:resourceScope>
+				<mcc:MD_ScopeCode codeList="013" codeListValue="software"></mcc:MD_ScopeCode>
+			</mdb:resourceScope>
+		</mdb:MD_MetadataScope>
+	</mdb:metadataScope>
+	<mdb:metadataScope></mdb:metadataScope>
+	<mdb:contact>
+		<cit:CI_Responsibility>
+			<!-- see responsibleParty -3.xml for CI_Responsibility example -->
+			<cit:role></cit:role>
+			<cit:party></cit:party>
+		</cit:CI_Responsibility>
+	</mdb:contact>
+	<mdb:contact></mdb:contact>
+	<mdb:dateInfo>
+		<cit:CI_Date>
+			<cit:date>
+				<gco:DateTime>2016-09-27T00:00:00</gco:DateTime>
+			</cit:date>
+			<cit:dateType>
+				<cit:CI_DateTypeCode codeList="009" codeListValue="inForce"></cit:CI_DateTypeCode>
+			</cit:dateType>
+		</cit:CI_Date>
+	</mdb:dateInfo>
+	<mdb:dateInfo></mdb:dateInfo>
+	<!-- the following to be auto entered by mdTranslator
+	<mdb:metadataStandard></mdb:metadataStandard>
+	<mdb:metadataProfile></mdb:metadataProfile>
+	-->
+	<mdb:alternativeMetadataReference>
+		<cit:CI_Citation>
+			<!-- see citation -3.xml for CI_Citation example -->
+			<cit:title></cit:title>
+		</cit:CI_Citation>
+	</mdb:alternativeMetadataReference>
+	<mdb:alternativeMetadataReference></mdb:alternativeMetadataReference>
+	<mdb:otherLocale>
+		<lan:PT_Locale>
+			<lan:language>
+				<lan:LanguageCode codeList="026" codeListValue="arp">Arapaho</lan:LanguageCode>
+			</lan:language>
+			<lan:country>
+				<lan:CountryCode codeList="016" codeListValue="ASM">American Samoa</lan:CountryCode>
+			</lan:country>
+			<lan:characterEncoding>
+				<lan:MD_CharacterSetCode codeList="81" codeListValue="ES2"></lan:MD_CharacterSetCode>
+			</lan:characterEncoding>
+		</lan:PT_Locale>
+	</mdb:otherLocale>
+	<mdb:otherLocale></mdb:otherLocale>
+	<mdb:metadataLinkage>
+		<cit:CI_OnlineResource>
+			<!-- see citation -3.xml for CI_OnlineResource -->
+			<cit:linkage></cit:linkage>
+		</cit:CI_OnlineResource>
+	</mdb:metadataLinkage>
+	<mdb:metadataLinkage></mdb:metadataLinkage>
+	<mdb:referenceSystemInfo>
+		<!-- see spatialReference -3.xml for MD_ReferenceSystem example -->
+		<mrs:MD_ReferenceSystem></mrs:MD_ReferenceSystem>
+	</mdb:referenceSystemInfo>
+	<mdb:referenceSystemInfo></mdb:referenceSystemInfo>
+	<!-- not supporting metadataExtension until taxonomy XSD complete
+	<mdb:metadataExtensionInfo></mdb:metadataExtensionInfo>
+	<mdb:metadataExtensionInfo></mdb:metadataExtensionInfo>
+	-->
+	
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation></mri:citation>
+			<mri:abstract></mri:abstract>	
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+	
+	<!-- see contentInfo -3.xml -->
+	<mdb:contentInfo></mdb:contentInfo>
+	<mdb:contentInfo></mdb:contentInfo>
+	<!-- see distribution -3.xml -->
+	<mdb:distributionInfo></mdb:distributionInfo>
+	<mdb:distributionInfo></mdb:distributionInfo>
+	<!-- not supporting dataQuality ISO 19157 
+	<mdb:dataQualityInfo></mdb:dataQualityInfo>
+	<mdb:dataQualityInfo></mdb:dataQualityInfo>
+	-->
+	<!-- see lineage -3.xml for example of LI_Lineage -->
+	<mdb:resourceLineage></mdb:resourceLineage>
+	<mdb:resourceLineage></mdb:resourceLineage>
+	<!-- not supporting MD_PortrayalCatalogueReference 
+	<mdb:portrayalCatalogueInfo></mdb:portrayalCatalogueInfo>
+	<mdb:portrayalCatalogueInfo></mdb:portrayalCatalogueInfo>
+	-->
+	<!-- not supporting metadataConstraints 
+	<mdb:metadataConstraints></mdb:metadataConstraints>
+	<mdb:metadataConstraints></mdb:metadataConstraints>
+	-->
+	<!-- not supporting applicationSchema 
+	<mdb:applicationSchemaInfo></mdb:applicationSchemaInfo>
+	<mdb:applicationSchemaInfo></mdb:applicationSchemaInfo>
+	-->
+	<!-- see maintenance -3.xml for MD_MaintenanceInformation -->
+	<mdb:metadataMaintenance></mdb:metadataMaintenance>
+	<!-- not supporting acquisitionInformation 
+	<mdb:acquisitionInformation></mdb:acquisitionInformation>
+	<mdb:acquisitionInformation></mdb:acquisitionInformation>
+	-->
+	
+</mdb:MD_Metadata>

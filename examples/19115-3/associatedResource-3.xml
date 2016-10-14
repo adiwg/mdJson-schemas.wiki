@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:mmi="http://standards.iso.org/iso/19115/-3/mmi/1.0"
+xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
+xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation></mri:citation>
+			<mri:abstract></mri:abstract>	
+			
+			<mri:additionalDocumentation>
+				<cit:CI_Citation>
+					<!-- see citation 2.0 for CI_Citation example -->
+					<cit:title></cit:title>
+				</cit:CI_Citation>
+			</mri:additionalDocumentation>
+			<mri:additionalDocumentation></mri:additionalDocumentation>
+
+			<mri:associatedResource>
+				<mri:MD_AssociatedResource>
+					<mri:name>
+						<cit:CI_Citation>
+							<!-- see citation 2.0 for CI_Citation example -->
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mri:name>
+					<mri:associationType>
+						<mri:DS_AssociationTypeCode codeList="002" codeListValue="largerWorkCitation"></mri:DS_AssociationTypeCode>
+					</mri:associationType>
+					<mri:initiativeType>
+						<mri:DS_InitiativeTypeCode codeList="002" codeListValue="collection"></mri:DS_InitiativeTypeCode>
+					</mri:initiativeType>
+					<mri:metadataReference>
+						<cit:CI_Citation>
+							<!-- see citation 2.0 for CI_Citation example -->
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mri:metadataReference>
+				</mri:MD_AssociatedResource>
+			</mri:associatedResource>
+			<mri:associatedResource></mri:associatedResource>
+			
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+	
+</mdb:MD_Metadata>

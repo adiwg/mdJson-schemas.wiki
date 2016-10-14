@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:mmi="http://standards.iso.org/iso/19115/-3/mmi/1.0"
+xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
+xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation></mri:citation>
+			<mri:abstract></mri:abstract>
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+	
+	<!-- MD_ContentInformation MD_CoverageDecription -->
+	<mdb:contentInfo>
+		<mrc:MD_CoverageDescription>
+			<mrc:attributeDescription>
+				<gco:RecordType>composit of "coverageName; coverageDescription" of mdJson "coverageInfo"</gco:RecordType>
+			</mrc:attributeDescription>
+			<mrc:processingLevelCode>
+				<mcc:MD_Identifier>
+					<!-- see citation -3.xml for example of MD_Identifier -->
+					<mcc:code></mcc:code>
+				</mcc:MD_Identifier>
+			</mrc:processingLevelCode>
+			
+			<!-- attribute group as contentType only example -->
+			<mrc:attributeGroup>
+				<mrc:MD_AttributeGroup>
+					<mrc:contentType>
+						<mrc:MD_CoverageContentTypeCode codeList="002" codeListValue="thematicClassification"></mrc:MD_CoverageContentTypeCode>
+					</mrc:contentType>
+					<mrc:contentType></mrc:contentType>
+				</mrc:MD_AttributeGroup>
+			</mrc:attributeGroup>
+			
+			<!-- attribute group as MD_RangeDimension example -->
+			<mrc:attributeGroup>
+				<mrc:MD_AttributeGroup>
+					<mrc:contentType>
+						<mrc:MD_CoverageContentTypeCode codeList="002" codeListValue="thematicClassification"></mrc:MD_CoverageContentTypeCode>
+					</mrc:contentType>
+					<mrc:attribute>
+						<mrc:MD_RangeDimension>
+							<mrc:sequenceIdentifier>
+								<gco:MemberName>
+									<gco:aName>
+										<gco:CharacterString>name or number of the attribute in the attribute group (e.g. 1)</gco:CharacterString>
+									</gco:aName>
+									<gco:attributeType>
+										<gco:TypeName>
+											<gco:aName>
+												<gco:CharacterString>value type of the attribute (e.g. integer)</gco:CharacterString>
+											</gco:aName>
+										</gco:TypeName>
+									</gco:attributeType>
+								</gco:MemberName>
+							</mrc:sequenceIdentifier>
+							<mrc:description>
+								<gco:CharacterString>description of the attribute (e.g. land cover)</gco:CharacterString>
+							</mrc:description>
+							<mrc:name>
+								<!-- identifier for the attribute -->
+								<mcc:MD_Identifier>
+										<!-- see citation -3.xml for example of MD_Identifier -->
+									<mcc:code>
+										<gco:CharacterString>LC</gco:CharacterString>
+									</mcc:code>
+								</mcc:MD_Identifier>
+							</mrc:name>
+							<!-- next identifier for the attribute -->
+							<mrc:name></mrc:name>
+						</mrc:MD_RangeDimension>
+					</mrc:attribute>
+					<!-- next attribute in the group -->
+					<mrc:attribute></mrc:attribute>
+				</mrc:MD_AttributeGroup>
+			</mrc:attributeGroup>
+			
+			<!-- attribute group as MD_SampleDimension example -->
+			<mrc:attributeGroup>
+				<mrc:MD_AttributeGroup>
+					<mrc:contentType></mrc:contentType>
+					<mrc:attribute>
+						<mrc:MD_SampleDimension>
+							<!-- same as above MD_RangeDimension example 
+							<mrc:sequenceIdentifier></mrc:sequenceIdentifier>
+							<mrc:description></mrc:description>
+							<mrc:name></mrc:name>
+							-->
+							<mrc:maxValue>
+								<gco:Real>626.3</gco:Real>
+							</mrc:maxValue>
+							<mrc:minValue>
+								<gco:Real>658.2</gco:Real>
+							</mrc:minValue>
+							<mrc:units>
+								<gml:ConventionalUnit gml:id="unit001">
+									 <gml:identifier codeSpace="http://www.bipm.org/en/si/">meter</gml:identifier>
+									 <gml:name>nanometer</gml:name>
+									 <gml:catalogSymbol>nm</gml:catalogSymbol>
+									 <gml:conversionToPreferredUnit uom="meter">
+										<gml:factor>1.0e-09</gml:factor>
+									 </gml:conversionToPreferredUnit>
+								</gml:ConventionalUnit>
+							</mrc:units>
+							<mrc:scaleFactor>
+								<gco:Real>1.0</gco:Real>
+							</mrc:scaleFactor>
+							<mrc:offset>
+								<gco:Real>0.0</gco:Real>
+							</mrc:offset>
+							<mrc:meanValue>
+								<gco:Real>648.5</gco:Real>
+							</mrc:meanValue>
+							<mrc:numberOfValues>
+								<gco:Integer>87</gco:Integer>
+							</mrc:numberOfValues>
+							<mrc:standardDeviation>
+								<gco:Real>1.2</gco:Real>
+							</mrc:standardDeviation>
+							<!-- not supported in mdJson 2.0
+							<mrc:otherPropertyType></mrc:otherPropertyType>
+							<mrc:otherProperty></mrc:otherProperty>
+							-->
+							<mrc:bitsPerValue>
+								<gco:Integer>8</gco:Integer>
+							</mrc:bitsPerValue>
+						</mrc:MD_SampleDimension>
+					</mrc:attribute>
+					<!-- next attribute in the group -->
+					<mrc:attribute></mrc:attribute>
+				</mrc:MD_AttributeGroup>
+			</mrc:attributeGroup>
+			
+			<!-- attribute group as MI_Band example -->
+			<mrc:attributeGroup>
+				<mrc:MD_AttributeGroup>
+					<mrc:contentType></mrc:contentType>
+					<mrc:attribute>
+						<mrc:MI_Band>
+							<!-- same as above MD_SampleDimension example 
+							<mrc:sequenceIdentifier></mrc:sequenceIdentifier>
+							<mrc:description></mrc:description>
+							<mrc:name></mrc:name>
+							<mrc:maxValue></mrc:maxValue>
+							<mrc:minValue></mrc:minValue>
+							<mrc:units></mrc:units>
+							<mrc:scaleFactor></mrc:scaleFactor>
+							<mrc:offset></mrc:offset>
+							<mrc:meanValue></mrc:meanValue>
+							<mrc:numberOfValues></mrc:numberOfValues>
+							<mrc:standardDeviation></mrc:standardDeviation>
+							<mrc:bitsPerValue></mrc:bitsPerValue>
+							-->
+							<mrc:boundMax>
+								<gco:Real>841</gco:Real>
+							</mrc:boundMax>
+							<mrc:boundMin>
+								<gco:Real>876</gco:Real>
+							</mrc:boundMin>
+							<mrc:boundUnits>
+								<gml:ConventionalUnit gml:id="unit_036">
+									<gml:identifier codeSpace="http://www.bipm.org/en/si/">meter</gml:identifier>
+									<gml:name>nanometer</gml:name>
+									<gml:catalogSymbol>nm</gml:catalogSymbol>
+									<gml:conversionToPreferredUnit uom="meter">
+									<gml:factor>1.0e-09</gml:factor>
+									</gml:conversionToPreferredUnit>
+								</gml:ConventionalUnit>
+							</mrc:boundUnits>
+							<mrc:peakResponse>
+								<gco:Real>860.0</gco:Real>
+							</mrc:peakResponse>
+							<mrc:toneGradation>
+								<gco:Integer>256</gco:Integer>
+							</mrc:toneGradation>
+							<mrc:bandBoundaryDefinition>
+								<mrc:MI_BandDefinition codeList="003" codeListValue="fiftyPercent"></mrc:MI_BandDefinition>
+							</mrc:bandBoundaryDefinition>
+							<mrc:nominalSpatialResolution>
+								<gco:Real>42.6</gco:Real>
+							</mrc:nominalSpatialResolution>
+							<mrc:transferFunctionType>
+								<mrc:MI_TransferFunctionTypeCode codeList="002" codeListValue="logarithmic"></mrc:MI_TransferFunctionTypeCode>
+							</mrc:transferFunctionType>
+							<mrc:transmittedPolarisation>
+								<mrc:MI_PolarisationOrientationCode codeList="004" codeListValue="rightCircular"></mrc:MI_PolarisationOrientationCode>
+							</mrc:transmittedPolarisation>
+							<mrc:detectedPolarisation>
+								<mrc:MI_PolarisationOrientationCode codeList="004" codeListValue="rightCircular"></mrc:MI_PolarisationOrientationCode>
+							</mrc:detectedPolarisation>
+						</mrc:MI_Band>
+					</mrc:attribute>
+					<!-- next attribute in the group -->
+					<mrc:attribute></mrc:attribute>
+				</mrc:MD_AttributeGroup>
+			</mrc:attributeGroup>
+		</mrc:MD_CoverageDescription>
+	</mdb:contentInfo>
+	
+	<!-- MD_ContentInformation MD_ImageDescription -->
+	<mdb:contentInfo>
+		<mrc:MD_ImageDescription>
+			<mrc:attributeDescription>
+				<gco:RecordType>composit of "coverageName; coverageDescription" of mdJson "coverageInfo"</gco:RecordType>
+			</mrc:attributeDescription>
+			<mrc:processingLevelCode>
+				<mcc:MD_Identifier>
+					<!-- see citation -3.xml for example of MD_Identifier -->
+					<mcc:code></mcc:code>
+				</mcc:MD_Identifier>
+			</mrc:processingLevelCode>
+			<mrc:attributeGroup>
+				<!-- see example of MD_AttributeGroup examples above -->
+				<mrc:MD_AttributeGroup>
+					<mrc:contentType></mrc:contentType>
+				</mrc:MD_AttributeGroup>
+			</mrc:attributeGroup>
+			<mrc:illuminationElevationAngle>
+				<gco:Real>60.0</gco:Real>
+			</mrc:illuminationElevationAngle>
+			<mrc:illuminationAzimuthAngle>
+				<gco:Real>196.0</gco:Real>
+			</mrc:illuminationAzimuthAngle>
+			<mrc:imagingCondition>
+				<mrc:MD_ImagingConditionCode codeList="007" codeListValue="rain"></mrc:MD_ImagingConditionCode>
+			</mrc:imagingCondition>
+			<mrc:imageQualityCode>
+				<mcc:MD_Identifier>
+					<!-- see citation -3.xml for example of MD_Identifier -->
+					<mcc:authority>
+						<!-- authority was not included with imageQualityCode in mdJson 1.0 -->
+					</mcc:authority>
+					<mcc:code></mcc:code>
+				</mcc:MD_Identifier>
+			</mrc:imageQualityCode>
+			<mrc:cloudCoverPercentage>
+				<gco:Real>99.0</gco:Real>
+			</mrc:cloudCoverPercentage>
+			<mrc:compressionGenerationQuantity>
+				<gco:Integer>9</gco:Integer>
+			</mrc:compressionGenerationQuantity>
+			<mrc:triangulationIndicator>
+				<gco:Boolean>true</gco:Boolean>
+			</mrc:triangulationIndicator>
+			<mrc:radiometricCalibrationDataAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</mrc:radiometricCalibrationDataAvailability>
+			<mrc:cameraCalibrationInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</mrc:cameraCalibrationInformationAvailability>
+			<mrc:filmDistortionInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</mrc:filmDistortionInformationAvailability>
+			<mrc:lensDistortionInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</mrc:lensDistortionInformationAvailability>
+		</mrc:MD_ImageDescription>
+	</mdb:contentInfo>
+	
+	<!-- MD_ContentInformation MI_ImageDescription -->
+	<!-- MI_ImageDescription added MI_RangeElementDescription to MD_ImageDescription -->
+	<!-- not supporting MI_RangeElementDescription therefore not supporting MI_ImageDescription
+	<mdb:contentInfo>
+		<mrc:MI_ImageDescription>
+			<mrc:attributeDescription>
+			</mrc:attributeDescription>
+			<mrc:rangeElementDescription></mrc:rangeElementDescription>
+			<mrc:rangeElementDescription></mrc:rangeElementDescription>
+		</mrc:MI_ImageDescription>
+	</mdb:contentInfo>
+	-->
+	
+	<!-- MD_ContentInformation MD_FeatureCatalogueDescription -->
+	<!-- not supporting MD_FeatureCatalogueDescription in mdJson 1.0 or 2.0 
+	<mdb:contentInfo>
+		<mrc:MD_FeatureCatalogueDescription></mrc:MD_FeatureCatalogueDescription>
+	</mdb:contentInfo>
+	-->
+	
+	<!-- MD_ContentInformation MD_FeatureCatalogue -->
+	<mdb:contentInfo>
+		<mrc:MD_FeatureCatalogue>
+			<mrc:featureCatalogue>
+				<!-- ISO 19110 data dictionary goes here -->
+				<!-- cannot complete this section at this time due to XSD linkage problem-->
+			</mrc:featureCatalogue>
+		</mrc:MD_FeatureCatalogue>
+	</mdb:contentInfo>
+	
+	<!-- MD_ContentInformation MI_CoverageDescription -->
+	<!-- MI_CoverageDescription not supported in mdJson 1.0 or 2.0 
+	<mdb:contentInfo>
+		<mrc:MI_CoverageDescription></mrc:MI_CoverageDescription>
+	</mdb:contentInfo>
+	-->
+	
+</mdb:MD_Metadata>

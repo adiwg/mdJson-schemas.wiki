@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd" 
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<!-- authority is the short version of CI_Citation -->
+			<mri:citation>
+				<cit:CI_Citation>
+					<cit:title>
+						<gco:CharacterString>Required Citation Title</gco:CharacterString>
+					</cit:title>
+					<!-- not support alternate title 
+					<cit:alternateTitle></cit:alternateTitle>
+					-->
+					<cit:date>
+						<cit:CI_Date>
+							<cit:date>
+								<gco:DateTime>2016-08-22T17:30:00-08:00</gco:DateTime>
+							</cit:date>
+							<cit:dateType>
+								<cit:CI_DateTypeCode codeList="001" codeListValue="creation"></cit:CI_DateTypeCode>
+							</cit:dateType>
+						</cit:CI_Date>
+					</cit:date>
+					<cit:date></cit:date>
+					<!-- not supporting edition, editionDate, identifier 
+					<cit:edition></cit:edition>
+					<cit:editionDate></cit:editionDate>
+					<cit:identifier></cit:identifier>
+					-->
+					<cit:citedResponsibleParty>
+						<cit:CI_Responsibility>
+							<!-- see responsibleParty -3.xml for example -->
+							<cit:role gco:nilReason="inapplicable"></cit:role>
+							<cit:party gco:nilReason="inapplicable"></cit:party>
+						</cit:CI_Responsibility>
+					</cit:citedResponsibleParty>
+					<!-- not supporting presentationForm, series, otherCitationDetails, ISBN, ISSN
+					<cit:presentationForm></cit:presentationForm>
+					<cit:series></cit:series>
+					<cit:otherCitationDetails></cit:otherCitationDetails>
+					<cit:ISBN></cit:ISBN>
+					<cit:ISSN></cit:ISSN>
+					-->
+					<cit:onlineResource>
+						<cit:CI_OnlineResource>
+							<cit:linkage>
+								<gco:CharacterString>URI</gco:CharacterString>
+							</cit:linkage>
+							<cit:protocol>
+								<gco:CharacterString>protocol of URI</gco:CharacterString>
+							</cit:protocol>
+							<cit:applicationProfile>
+								<gco:CharacterString>name of an application profile for online resource</gco:CharacterString>
+							</cit:applicationProfile>
+							<cit:name>
+								<gco:CharacterString>name for URI target</gco:CharacterString>
+							</cit:name>
+							<cit:description>
+								<gco:CharacterString>description of URI target</gco:CharacterString>
+							</cit:description>
+							<cit:function>
+								<cit:CI_OnLineFunctionCode codeList="002" codeListValue="information"></cit:CI_OnLineFunctionCode>
+							</cit:function>
+							<cit:protocolRequest>
+								<gco:CharacterString>request used to access the resource depending on protocol - mainly for POST</gco:CharacterString>
+							</cit:protocolRequest>
+						</cit:CI_OnlineResource>
+					</cit:onlineResource>
+					<cit:onlineResource></cit:onlineResource>
+					<!-- not supporting graphic 
+					<cit:graphic></cit:graphic>
+					-->
+				</cit:CI_Citation>
+			</mri:citation>
+			<mri:abstract/>
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+</mdb:MD_Metadata>

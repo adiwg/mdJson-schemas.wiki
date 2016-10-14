@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd" 
+	xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+	xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0" 
+	xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0" 
+	xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+	xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0"
+	xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0"
+	xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0"
+	xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0"
+	xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0"
+	xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0"
+	xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+	xmlns:mds="http://standards.iso.org/iso/19115/-3/mds/1.0"
+	xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact>
+		<cit:CI_Responsibility>
+			<cit:role>
+				<cit:CI_RoleCode codeList="010" codeListValue="publisher"/>
+			</cit:role>
+			<!-- only supporting description or temporal extent in CI_Responsibility -->
+			<cit:extent>
+				<gex:EX_Extent>
+					<gex:description>
+						<gco:CharacterString>Description of role extent</gco:CharacterString>
+					</gex:description>
+					<gex:temporalElement>
+						<gex:EX_TemporalExtent>
+							<gex:extent>
+								<!-- only supporting TimePeriod as temporal extent -->
+								<!-- TimePeriod allows begin, end, or both in any ISO date or datetime format -->
+								<gml:TimePeriod gml:id="timePeriod001">
+									<gml:beginPosition>2016-08-29</gml:beginPosition>
+									<gml:endPosition></gml:endPosition>
+								</gml:TimePeriod>
+							</gex:extent>
+						</gex:EX_TemporalExtent>
+					</gex:temporalElement>
+				</gex:EX_Extent>
+			</cit:extent>
+			<!-- Individual contact -->
+			<cit:party>
+				<cit:CI_Individual>
+					<cit:name>
+						<gco:CharacterString>individual name</gco:CharacterString>
+					</cit:name>
+					<cit:contactInfo>
+						<cit:CI_Contact>
+							<cit:phone>
+								<cit:CI_Telephone>
+									<cit:number>
+										<gco:CharacterString>1-(999)-999-9999</gco:CharacterString>
+									</cit:number>
+									<cit:numberType>
+										<cit:CI_TelephoneTypeCode codeList="001" codeListValue="voice">phone name 1</cit:CI_TelephoneTypeCode>
+									</cit:numberType>
+								</cit:CI_Telephone>
+							</cit:phone>
+							<cit:phone></cit:phone>
+							<cit:address>
+								<cit:CI_Address>
+									<cit:deliveryPoint>
+										<gco:CharacterString>address line 1</gco:CharacterString>
+									</cit:deliveryPoint>
+									<cit:deliveryPoint>
+										<gco:CharacterString>address line 2</gco:CharacterString>
+									</cit:deliveryPoint>
+									<cit:city>
+										<gco:CharacterString>city</gco:CharacterString>
+									</cit:city>
+									<cit:administrativeArea>
+										<gco:CharacterString>state or province</gco:CharacterString>
+									</cit:administrativeArea>
+									<cit:postalCode>
+										<gco:CharacterString>postal code</gco:CharacterString>
+									</cit:postalCode>
+									<cit:country>
+										<gco:CharacterString>country</gco:CharacterString>
+									</cit:country>
+									<cit:electronicMailAddress>
+										<gco:CharacterString>email address 1</gco:CharacterString>
+									</cit:electronicMailAddress>
+									<cit:electronicMailAddress>
+										<gco:CharacterString>email address 2</gco:CharacterString>
+									</cit:electronicMailAddress>
+								</cit:CI_Address>
+							</cit:address>
+							<cit:address></cit:address>
+							<cit:onlineResource>
+								<cit:CI_OnlineResource>
+									<cit:linkage>
+										<gco:CharacterString>URI</gco:CharacterString>
+									</cit:linkage>
+									<cit:protocol>
+										<gco:CharacterString>protocol of URI</gco:CharacterString>
+									</cit:protocol>
+									<cit:applicationProfile>
+										<gco:CharacterString>name of an application profile for online resource</gco:CharacterString>
+									</cit:applicationProfile>
+									<cit:name>
+										<gco:CharacterString>name for URI target</gco:CharacterString>
+									</cit:name>
+									<cit:description>
+										<gco:CharacterString>description of URI target</gco:CharacterString>
+									</cit:description>
+									<cit:function>
+										<cit:CI_OnLineFunctionCode codeList="002" codeListValue="information"></cit:CI_OnLineFunctionCode>
+									</cit:function>
+									<cit:protocolRequest>
+										<gco:CharacterString>request used to access the resource depending on protocol - mainly for POST</gco:CharacterString>
+									</cit:protocolRequest>
+								</cit:CI_OnlineResource>
+							</cit:onlineResource>
+							<cit:onlineResource></cit:onlineResource>
+							<cit:hoursOfService>
+								<gco:CharacterString>hours of service description 1</gco:CharacterString>
+							</cit:hoursOfService>
+							<cit:hoursOfService></cit:hoursOfService>
+							<cit:contactInstructions>
+								<gco:CharacterString>contact instructions</gco:CharacterString>
+							</cit:contactInstructions>
+							<cit:contactType>
+								<gco:CharacterString>user defined contact type</gco:CharacterString>
+							</cit:contactType>
+						</cit:CI_Contact>
+					</cit:contactInfo>
+					<cit:positionName>
+						<gco:CharacterString>position name</gco:CharacterString>
+					</cit:positionName>
+				</cit:CI_Individual>
+			</cit:party>
+			<!-- Organization contact -->
+			<cit:party>
+				<cit:CI_Organisation>
+					<cit:name>
+						<gco:CharacterString>orgization name</gco:CharacterString>
+					</cit:name>
+					<cit:contactInfo>
+						<cit:CI_Contact>
+							<cit:phone>
+								<cit:CI_Telephone>
+									<cit:number>
+										<gco:CharacterString>1-(999)-999-9999</gco:CharacterString>
+									</cit:number>
+									<cit:numberType>
+										<cit:CI_TelephoneTypeCode codeList="001" codeListValue="voice">phone name 1</cit:CI_TelephoneTypeCode>
+									</cit:numberType>
+								</cit:CI_Telephone>
+							</cit:phone>
+							<cit:phone></cit:phone>
+							<cit:address>
+								<cit:CI_Address>
+									<cit:deliveryPoint>
+										<gco:CharacterString>address line 1</gco:CharacterString>
+									</cit:deliveryPoint>
+									<cit:deliveryPoint>
+										<gco:CharacterString>address line 2</gco:CharacterString>
+									</cit:deliveryPoint>
+									<cit:city>
+										<gco:CharacterString>city</gco:CharacterString>
+									</cit:city>
+									<cit:administrativeArea>
+										<gco:CharacterString>state or province</gco:CharacterString>
+									</cit:administrativeArea>
+									<cit:postalCode>
+										<gco:CharacterString>postal code</gco:CharacterString>
+									</cit:postalCode>
+									<cit:country>
+										<gco:CharacterString>country</gco:CharacterString>
+									</cit:country>
+									<cit:electronicMailAddress>
+										<gco:CharacterString>email address 1</gco:CharacterString>
+									</cit:electronicMailAddress>
+									<cit:electronicMailAddress>
+										<gco:CharacterString>email address 2</gco:CharacterString>
+									</cit:electronicMailAddress>
+								</cit:CI_Address>
+							</cit:address>
+							<cit:address></cit:address>
+							<cit:onlineResource>
+								<cit:CI_OnlineResource>
+									<cit:linkage>
+										<gco:CharacterString>URI</gco:CharacterString>
+									</cit:linkage>
+									<cit:protocol>
+										<gco:CharacterString>protocol of URI</gco:CharacterString>
+									</cit:protocol>
+									<cit:applicationProfile>
+										<gco:CharacterString>name of an application profile for online resource</gco:CharacterString>
+									</cit:applicationProfile>
+									<cit:name>
+										<gco:CharacterString>name for URI target</gco:CharacterString>
+									</cit:name>
+									<cit:description>
+										<gco:CharacterString>description of URI target</gco:CharacterString>
+									</cit:description>
+									<cit:function>
+										<cit:CI_OnLineFunctionCode codeList="002" codeListValue="information"></cit:CI_OnLineFunctionCode>
+									</cit:function>
+									<cit:protocolRequest>
+										<gco:CharacterString>request used to access the resource depending on protocol - mainly for POST</gco:CharacterString>
+									</cit:protocolRequest>
+								</cit:CI_OnlineResource>
+							</cit:onlineResource>
+							<cit:onlineResource></cit:onlineResource>
+							<cit:hoursOfService>
+								<gco:CharacterString>hours of service description 1</gco:CharacterString>
+							</cit:hoursOfService>
+							<cit:hoursOfService></cit:hoursOfService>
+							<cit:contactInstructions>
+								<gco:CharacterString>contact instructions</gco:CharacterString>
+							</cit:contactInstructions>
+							<cit:contactType>
+								<gco:CharacterString>user defined contact type</gco:CharacterString>
+							</cit:contactType>
+						</cit:CI_Contact>
+					</cit:contactInfo>
+					<cit:contactInfo></cit:contactInfo>
+					<cit:logo>
+						<mcc:MD_BrowseGraphic>
+							<!-- see browseGraphic -3.xml for MD_BrowseGraphic example -->
+							<mcc:fileName></mcc:fileName>
+						</mcc:MD_BrowseGraphic>
+					</cit:logo>
+					<cit:logo></cit:logo>
+					<cit:individual>
+						<cit:CI_Individual>
+							<!-- see above CI_Individual party -->
+						</cit:CI_Individual>
+					</cit:individual>
+					<cit:individual></cit:individual>
+				</cit:CI_Organisation>
+			</cit:party>
+		</cit:CI_Responsibility>
+	</mdb:contact>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+
+	<mdb:identificationInfo gco:nilReason="inapplicable"/>
+</mdb:MD_Metadata>

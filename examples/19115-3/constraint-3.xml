@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd" 
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation>
+				<cit:CI_Citation>
+					<cit:title/>
+				</cit:CI_Citation>
+			</mri:citation>
+			<mri:abstract/>
+			<!-- example of Use Constraint -->
+			<mri:resourceConstraints>
+				<mco:MD_Constraints>
+					<mco:useLimitation>
+						<gco:CharacterString>Description of use limitation</gco:CharacterString>
+					</mco:useLimitation>
+					<mco:useLimitation></mco:useLimitation>
+					<mco:constraintApplicationScope>
+						<mcc:MD_Scope>
+							<mcc:level>
+								<mcc:MD_ScopeCode codeList="009" codeListValue="feature"></mcc:MD_ScopeCode>
+							</mcc:level>
+						</mcc:MD_Scope>
+					</mco:constraintApplicationScope>
+					<mco:graphic>
+						<mcc:MD_BrowseGraphic>
+							<mcc:fileName>
+								<gco:CharacterString>File name of graphic for the constraint</gco:CharacterString>
+							</mcc:fileName>
+							<mcc:fileDescription>
+								<gco:CharacterString>Description of graphic for the constraint</gco:CharacterString>
+							</mcc:fileDescription>
+							<mcc:fileType>
+								<gco:CharacterString>File type for the graphic for the constraint</gco:CharacterString>
+							</mcc:fileType>
+							<!-- not supported
+							<mcc:imageConstraints></mcc:imageConstraints>
+							-->
+							<mcc:linkage></mcc:linkage>
+							<mcc:linkage></mcc:linkage>
+						</mcc:MD_BrowseGraphic>
+					</mco:graphic>
+					<mco:graphic></mco:graphic>
+					<mco:reference>
+						<cit:CI_Citation>
+							<cit:title>
+								<gco:CharacterString>Citation title for reference to constraint</gco:CharacterString>
+							</cit:title>
+							<cit:alternateTitle>
+								<gco:CharacterString>Alternate title for citation for reference to constraint</gco:CharacterString>
+							</cit:alternateTitle>
+							<cit:date>
+								<cit:CI_Date>
+									<cit:date>
+										<gco:DateTime>2016-08-24T09:52:00</gco:DateTime>
+									</cit:date>
+									<cit:dateType>
+										<cit:CI_DateTypeCode codeList="006" codeListValue="lastRevision"></cit:CI_DateTypeCode>
+									</cit:dateType>
+								</cit:CI_Date>
+							</cit:date>
+							<cit:date></cit:date>
+							<cit:edition>
+								<gco:CharacterString>Edition of the citation to constraint</gco:CharacterString>
+							</cit:edition>
+							<cit:identifier>
+								<mcc:MD_Identifier>
+									<mcc:authority>
+										<cit:CI_Citation>
+											<cit:title>
+												<gco:CharacterString>Title of the identifier for the constraint</gco:CharacterString>
+											</cit:title>
+											<cit:date>
+												<cit:CI_Date>
+													<cit:date>
+														<gco:DateTime>2016-08-24T10:19:00</gco:DateTime>
+													</cit:date>
+													<cit:dateType>
+														<cit:CI_DateTypeCode codeList="004" codeListValue="expiry"></cit:CI_DateTypeCode>
+													</cit:dateType>
+												</cit:CI_Date>
+											</cit:date>
+											<cit:date></cit:date>
+											<cit:citedResponsibleParty>
+												<cit:CI_Responsibility>
+													<cit:role>
+														<cit:CI_RoleCode codeList="005" codeListValue="distributor"></cit:CI_RoleCode>
+													</cit:role>
+													<cit:party>
+														<cit:CI_Organisation>
+															<cit:name>
+																<gco:CharacterString>The ogranization responsible for identifier for the constraint</gco:CharacterString>
+															</cit:name>
+															<cit:contactInfo>
+																<cit:CI_Contact>
+																	<cit:address>
+																		<cit:CI_Address>
+																			<cit:electronicMailAddress>
+																				<gco:CharacterString>email address for the organization responsible for the identifier for the constraint</gco:CharacterString>
+																			</cit:electronicMailAddress>
+																		</cit:CI_Address>
+																	</cit:address>
+																</cit:CI_Contact>
+															</cit:contactInfo>
+														</cit:CI_Organisation>
+													</cit:party>
+													<cit:party></cit:party>
+												</cit:CI_Responsibility>
+											</cit:citedResponsibleParty>
+											<cit:citedResponsibleParty></cit:citedResponsibleParty>
+										</cit:CI_Citation>
+									</mcc:authority>
+									<mcc:code>
+										<gco:CharacterString>Identifier for the constraint</gco:CharacterString>
+									</mcc:code>
+									<mcc:codeSpace>
+										<gco:CharacterString>Namespace for the identifier for the constraint</gco:CharacterString>
+									</mcc:codeSpace>
+									<mcc:version>
+										<gco:CharacterString>Version of the identifier for the constraint</gco:CharacterString>
+									</mcc:version>
+									<mcc:description>
+										<gco:CharacterString>Description of identifier for the constraint</gco:CharacterString>
+									</mcc:description>
+								</mcc:MD_Identifier>
+							</cit:identifier>
+							<cit:identifier></cit:identifier>
+							<cit:citedResponsibleParty>
+								<cit:CI_Responsibility>
+									<cit:role>
+										<cit:CI_RoleCode codeList="016" codeListValue="mediator"></cit:CI_RoleCode>
+									</cit:role>
+									<cit:party>
+										<cit:CI_Individual>
+											<cit:name>
+												<gco:CharacterString>Name of individual responsible for the constraint</gco:CharacterString>
+											</cit:name>
+											<cit:contactInfo>
+												<cit:CI_Contact>
+													<cit:contactInstructions>
+														<gco:CharacterString>Instructions on how to contact the individual responsible for the constraint</gco:CharacterString>
+													</cit:contactInstructions>
+												</cit:CI_Contact>
+											</cit:contactInfo>
+											<cit:positionName>
+												<gco:CharacterString>Position name of individual responsible for the constraint</gco:CharacterString>
+											</cit:positionName>
+										</cit:CI_Individual>
+									</cit:party>
+								</cit:CI_Responsibility>
+							</cit:citedResponsibleParty>
+							<cit:citedResponsibleParty></cit:citedResponsibleParty>
+							<cit:presentationForm></cit:presentationForm>
+							<cit:presentationForm></cit:presentationForm>
+							<cit:series></cit:series>
+							<cit:otherCitationDetails></cit:otherCitationDetails>
+							<cit:otherCitationDetails></cit:otherCitationDetails>
+							<cit:onlineResource></cit:onlineResource>
+							<cit:onlineResource></cit:onlineResource>
+							<cit:graphic></cit:graphic>
+							<cit:graphic></cit:graphic>
+						</cit:CI_Citation>
+					</mco:reference>
+					<mco:reference></mco:reference>
+					<mco:releasability>
+						<mco:MD_Releasability>
+							<mco:addressee>
+								<cit:CI_Responsibility>
+									<cit:role>
+										<cit:CI_RoleCode codeList="011" codeListValue="author"></cit:CI_RoleCode>
+									</cit:role>
+									<cit:party>
+										<cit:CI_Organisation>
+											<cit:name>
+												<gco:CharacterString>orgName</gco:CharacterString>
+											</cit:name>
+										</cit:CI_Organisation>
+									</cit:party>
+									<cit:party></cit:party>
+								</cit:CI_Responsibility>
+							</mco:addressee>
+							<mco:addressee></mco:addressee>
+							<mco:statement>
+								<gco:CharacterString>statement</gco:CharacterString>
+							</mco:statement>
+							<mco:disseminationConstraints>
+								<mco:MD_RestrictionCode codeList="005" codeListValue="license"></mco:MD_RestrictionCode>
+							</mco:disseminationConstraints>
+							<mco:disseminationConstraints></mco:disseminationConstraints>
+						</mco:MD_Releasability>
+					</mco:releasability>
+					<mco:responsibleParty>
+						<cit:CI_Responsibility>
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mco:responsibleParty>
+					<mco:responsibleParty></mco:responsibleParty>
+				</mco:MD_Constraints>
+			</mri:resourceConstraints>
+			<!-- example of Legal Constraint -->
+			<mri:resourceConstraints>
+				<mco:MD_LegalConstraints>
+					<mco:useLimitation>
+						<gco:CharacterString>This is the use constraint for legal constraints</gco:CharacterString>
+					</mco:useLimitation>
+					<mco:useLimitation></mco:useLimitation>
+					<mco:graphic>
+						<mcc:MD_BrowseGraphic>
+							<mcc:fileName>
+								<gco:CharacterString>File name of graphic for the constraint for legal constraints</gco:CharacterString>
+							</mcc:fileName>
+							<mcc:fileDescription>
+								<gco:CharacterString>Description of graphic for the constraint for legal constraints</gco:CharacterString>
+							</mcc:fileDescription>
+							<mcc:fileType>
+								<gco:CharacterString>File type for the graphic for the constraint for legal constraints</gco:CharacterString>
+							</mcc:fileType>
+							<mcc:imageConstraints>
+								<mco:MD_LegalConstraints>
+									<mco:useLimitation>
+										<gco:CharacterString>Use limits on graphic for the constraint for legal constraints</gco:CharacterString>
+									</mco:useLimitation>
+									<mco:useConstraints>
+										<mco:MD_RestrictionCode codeList="001" codeListValue="copyright"></mco:MD_RestrictionCode>
+									</mco:useConstraints>
+								</mco:MD_LegalConstraints>
+							</mcc:imageConstraints>
+							<mcc:linkage></mcc:linkage>
+							<mcc:linkage></mcc:linkage>
+						</mcc:MD_BrowseGraphic>
+					</mco:graphic>
+					<mco:graphic></mco:graphic>
+					<mco:reference>
+						<cit:CI_Citation>
+							<cit:title>
+								<gco:CharacterString>Citation title for reference to legal constraint</gco:CharacterString>
+							</cit:title>
+							<cit:alternateTitle>
+								<gco:CharacterString>Alternate title for citation for reference to legal constraint</gco:CharacterString>
+							</cit:alternateTitle>
+							<cit:date>
+								<cit:CI_Date>
+									<cit:date>
+										<gco:DateTime>2016-08-24T09:52:00</gco:DateTime>
+									</cit:date>
+									<cit:dateType>
+										<cit:CI_DateTypeCode codeList="006" codeListValue="lastRevision"></cit:CI_DateTypeCode>
+									</cit:dateType>
+								</cit:CI_Date>
+							</cit:date>
+							<cit:date></cit:date>
+							<cit:edition>
+								<gco:CharacterString>Edition of the citation to legal constraint</gco:CharacterString>
+							</cit:edition>
+							<cit:identifier>
+								<mcc:MD_Identifier>
+									<mcc:authority>
+										<cit:CI_Citation>
+											<cit:title>
+												<gco:CharacterString>Title of the identifier for the legal constraint</gco:CharacterString>
+											</cit:title>
+											<cit:date>
+												<cit:CI_Date>
+													<cit:date>
+														<gco:DateTime>2016-08-24T10:19:00</gco:DateTime>
+													</cit:date>
+													<cit:dateType>
+														<cit:CI_DateTypeCode codeList="004" codeListValue="expiry"></cit:CI_DateTypeCode>
+													</cit:dateType>
+												</cit:CI_Date>
+											</cit:date>
+											<cit:date></cit:date>
+											<cit:citedResponsibleParty>
+												<cit:CI_Responsibility>
+													<cit:role>
+														<cit:CI_RoleCode codeList="005" codeListValue="distributor"></cit:CI_RoleCode>
+													</cit:role>
+													<cit:party>
+														<cit:CI_Organisation>
+															<cit:name>
+																<gco:CharacterString>The ogranization responsible for identifier for the legal constraint</gco:CharacterString>
+															</cit:name>
+															<cit:contactInfo>
+																<cit:CI_Contact>
+																	<cit:address>
+																		<cit:CI_Address>
+																			<cit:electronicMailAddress>
+																				<gco:CharacterString>email address for the organization responsible for the identifier for the legal constraint</gco:CharacterString>
+																			</cit:electronicMailAddress>
+																		</cit:CI_Address>
+																	</cit:address>
+																</cit:CI_Contact>
+															</cit:contactInfo>
+														</cit:CI_Organisation>
+													</cit:party>
+													<cit:party></cit:party>
+												</cit:CI_Responsibility>
+											</cit:citedResponsibleParty>
+											<cit:citedResponsibleParty></cit:citedResponsibleParty>
+										</cit:CI_Citation>
+									</mcc:authority>
+									<mcc:code>
+										<gco:CharacterString>Identifier for the legal constraint</gco:CharacterString>
+									</mcc:code>
+									<mcc:codeSpace>
+										<gco:CharacterString>Namespace for the identifier for the legal constraint</gco:CharacterString>
+									</mcc:codeSpace>
+									<mcc:version>
+										<gco:CharacterString>Version of the identifier for the legal constraint</gco:CharacterString>
+									</mcc:version>
+									<mcc:description>
+										<gco:CharacterString>Description of identifier for the legal constraint</gco:CharacterString>
+									</mcc:description>
+								</mcc:MD_Identifier>
+							</cit:identifier>
+							<cit:identifier></cit:identifier>
+							<cit:citedResponsibleParty>
+								<cit:CI_Responsibility>
+									<cit:role>
+										<cit:CI_RoleCode codeList="016" codeListValue="mediator"></cit:CI_RoleCode>
+									</cit:role>
+									<cit:party>
+										<cit:CI_Individual>
+											<cit:name>
+												<gco:CharacterString>Name of individual responsible for the legal constraint</gco:CharacterString>
+											</cit:name>
+											<cit:contactInfo>
+												<cit:CI_Contact>
+													<cit:contactInstructions>
+														<gco:CharacterString>Instructions on how to contact the individual responsible for the legal constraint</gco:CharacterString>
+													</cit:contactInstructions>
+												</cit:CI_Contact>
+											</cit:contactInfo>
+											<cit:positionName>
+												<gco:CharacterString>Position name of individual responsible for the legal constraint</gco:CharacterString>
+											</cit:positionName>
+										</cit:CI_Individual>
+									</cit:party>
+								</cit:CI_Responsibility>
+							</cit:citedResponsibleParty>
+							<cit:citedResponsibleParty></cit:citedResponsibleParty>
+							<cit:presentationForm></cit:presentationForm>
+							<cit:presentationForm></cit:presentationForm>
+							<cit:series></cit:series>
+							<cit:otherCitationDetails></cit:otherCitationDetails>
+							<cit:otherCitationDetails></cit:otherCitationDetails>
+							<cit:onlineResource></cit:onlineResource>
+							<cit:onlineResource></cit:onlineResource>
+							<cit:graphic></cit:graphic>
+							<cit:graphic></cit:graphic>
+						</cit:CI_Citation>
+					</mco:reference>
+					<mco:reference></mco:reference>
+					<mco:releasability>
+						<mco:MD_Releasability>
+							<mco:addressee>
+								<cit:CI_Responsibility>
+									<cit:role>
+										<cit:CI_RoleCode codeList="011" codeListValue="author"></cit:CI_RoleCode>
+									</cit:role>
+									<cit:party>
+										<cit:CI_Organisation>
+											<cit:name>
+												<gco:CharacterString>orgName</gco:CharacterString>
+											</cit:name>
+										</cit:CI_Organisation>
+									</cit:party>
+									<cit:party></cit:party>
+								</cit:CI_Responsibility>
+							</mco:addressee>
+							<mco:addressee></mco:addressee>
+							<mco:statement>
+								<gco:CharacterString>statement</gco:CharacterString>
+							</mco:statement>
+							<mco:disseminationConstraints>
+								<mco:MD_RestrictionCode codeList="005" codeListValue="license"></mco:MD_RestrictionCode>
+							</mco:disseminationConstraints>
+							<mco:disseminationConstraints></mco:disseminationConstraints>
+						</mco:MD_Releasability>
+					</mco:releasability>
+					<mco:responsibleParty>
+						<cit:CI_Responsibility>
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mco:responsibleParty>
+					<mco:responsibleParty></mco:responsibleParty>
+					<mco:accessConstraints>
+						<mco:MD_RestrictionCode codeList="004" codeListValue="trademark"></mco:MD_RestrictionCode>
+					</mco:accessConstraints>
+					<mco:accessConstraints></mco:accessConstraints>
+					<mco:useConstraints>
+						<mco:MD_RestrictionCode codeList="002" codeListValue="patent"></mco:MD_RestrictionCode>
+					</mco:useConstraints>
+					<mco:useConstraints></mco:useConstraints>
+					<mco:otherConstraints>
+						<gco:CharacterString>Other legal constraint for the resource</gco:CharacterString>
+					</mco:otherConstraints>
+					<mco:otherConstraints></mco:otherConstraints>
+				</mco:MD_LegalConstraints>
+			</mri:resourceConstraints>
+			<!-- example of Security Constraint -->
+			<mri:resourceConstraints>
+				<mco:MD_SecurityConstraints>
+					<mco:useLimitation>
+						<gco:CharacterString>This is the use constraint for the security constraint</gco:CharacterString>
+					</mco:useLimitation>
+					<mco:useLimitation></mco:useLimitation>
+					<mco:graphic>
+						<mcc:MD_BrowseGraphic>
+							<mcc:fileName>
+								<gco:CharacterString>File name of graphic for the security constraint</gco:CharacterString>
+							</mcc:fileName>
+							<mcc:fileDescription>
+								<gco:CharacterString>Description of graphic for the security constraint</gco:CharacterString>
+							</mcc:fileDescription>
+							<mcc:fileType>
+								<gco:CharacterString>File type for the graphic for the security constraint</gco:CharacterString>
+							</mcc:fileType>
+							<mcc:imageConstraints>
+								<mco:MD_LegalConstraints>
+									<mco:useLimitation>
+										<gco:CharacterString>Use limits on graphic for the security constraint</gco:CharacterString>
+									</mco:useLimitation>
+									<mco:useConstraints>
+										<mco:MD_RestrictionCode codeList="001" codeListValue="copyright"></mco:MD_RestrictionCode>
+									</mco:useConstraints>
+								</mco:MD_LegalConstraints>
+							</mcc:imageConstraints>
+							<mcc:linkage></mcc:linkage>
+							<mcc:linkage></mcc:linkage>
+						</mcc:MD_BrowseGraphic>
+					</mco:graphic>
+					<mco:graphic></mco:graphic>
+					<mco:reference>
+						<cit:CI_Citation>
+							<cit:title>
+								<gco:CharacterString>Citation title for reference to security constraint</gco:CharacterString>
+							</cit:title>
+							<cit:alternateTitle>
+								<gco:CharacterString>Alternate title for citation for reference to security constraint</gco:CharacterString>
+							</cit:alternateTitle>
+							<cit:date>
+								<cit:CI_Date>
+									<cit:date>
+										<gco:DateTime>2016-08-24T09:52:00</gco:DateTime>
+									</cit:date>
+									<cit:dateType>
+										<cit:CI_DateTypeCode codeList="006" codeListValue="lastRevision"></cit:CI_DateTypeCode>
+									</cit:dateType>
+								</cit:CI_Date>
+							</cit:date>
+							<cit:date></cit:date>
+							<cit:edition>
+								<gco:CharacterString>Edition of the citation to security constraint</gco:CharacterString>
+							</cit:edition>
+							<cit:identifier>
+								<mcc:MD_Identifier>
+									<mcc:authority>
+										<cit:CI_Citation>
+											<cit:title>
+												<gco:CharacterString>Title of the identifier for the security constraint</gco:CharacterString>
+											</cit:title>
+											<cit:date>
+												<cit:CI_Date>
+													<cit:date>
+														<gco:DateTime>2016-08-24T10:19:00</gco:DateTime>
+													</cit:date>
+													<cit:dateType>
+														<cit:CI_DateTypeCode codeList="004" codeListValue="expiry"></cit:CI_DateTypeCode>
+													</cit:dateType>
+												</cit:CI_Date>
+											</cit:date>
+											<cit:date></cit:date>
+											<cit:citedResponsibleParty>
+												<cit:CI_Responsibility>
+													<cit:role>
+														<cit:CI_RoleCode codeList="005" codeListValue="distributor"></cit:CI_RoleCode>
+													</cit:role>
+													<cit:party>
+														<cit:CI_Organisation>
+															<cit:name>
+																<gco:CharacterString>The ogranization responsible for identifier for the security constraint</gco:CharacterString>
+															</cit:name>
+															<cit:contactInfo>
+																<cit:CI_Contact>
+																	<cit:address>
+																		<cit:CI_Address>
+																			<cit:electronicMailAddress>
+																				<gco:CharacterString>email address for the organization responsible for the identifier for the security constraint</gco:CharacterString>
+																			</cit:electronicMailAddress>
+																		</cit:CI_Address>
+																	</cit:address>
+																</cit:CI_Contact>
+															</cit:contactInfo>
+														</cit:CI_Organisation>
+													</cit:party>
+													<cit:party></cit:party>
+												</cit:CI_Responsibility>
+											</cit:citedResponsibleParty>
+											<cit:citedResponsibleParty></cit:citedResponsibleParty>
+										</cit:CI_Citation>
+									</mcc:authority>
+									<mcc:code>
+										<gco:CharacterString>Identifier for the security constraint</gco:CharacterString>
+									</mcc:code>
+									<mcc:codeSpace>
+										<gco:CharacterString>Namespace for the identifier for the security constraint</gco:CharacterString>
+									</mcc:codeSpace>
+									<mcc:version>
+										<gco:CharacterString>Version of the identifier for the security constraint</gco:CharacterString>
+									</mcc:version>
+									<mcc:description>
+										<gco:CharacterString>Description of identifier for the security constraint</gco:CharacterString>
+									</mcc:description>
+								</mcc:MD_Identifier>
+							</cit:identifier>
+							<cit:identifier></cit:identifier>
+							<cit:citedResponsibleParty>
+								<cit:CI_Responsibility>
+									<cit:role>
+										<cit:CI_RoleCode codeList="016" codeListValue="mediator"></cit:CI_RoleCode>
+									</cit:role>
+									<cit:party>
+										<cit:CI_Individual>
+											<cit:name>
+												<gco:CharacterString>Name of individual responsible for thesecurity  constraint</gco:CharacterString>
+											</cit:name>
+											<cit:contactInfo>
+												<cit:CI_Contact>
+													<cit:contactInstructions>
+														<gco:CharacterString>Instructions on how to contact the individual responsible for the security constraint</gco:CharacterString>
+													</cit:contactInstructions>
+												</cit:CI_Contact>
+											</cit:contactInfo>
+											<cit:positionName>
+												<gco:CharacterString>Position name of individual responsible for the constraint</gco:CharacterString>
+											</cit:positionName>
+										</cit:CI_Individual>
+									</cit:party>
+								</cit:CI_Responsibility>
+							</cit:citedResponsibleParty>
+							<cit:citedResponsibleParty></cit:citedResponsibleParty>
+							<cit:presentationForm></cit:presentationForm>
+							<cit:presentationForm></cit:presentationForm>
+							<cit:series></cit:series>
+							<cit:otherCitationDetails></cit:otherCitationDetails>
+							<cit:otherCitationDetails></cit:otherCitationDetails>
+							<cit:onlineResource></cit:onlineResource>
+							<cit:onlineResource></cit:onlineResource>
+							<cit:graphic></cit:graphic>
+							<cit:graphic></cit:graphic>
+						</cit:CI_Citation>
+					</mco:reference>
+					<mco:reference></mco:reference>
+					<mco:releasability>
+						<mco:MD_Releasability>
+							<mco:addressee>
+								<cit:CI_Responsibility>
+									<cit:role>
+										<cit:CI_RoleCode codeList="011" codeListValue="author"></cit:CI_RoleCode>
+									</cit:role>
+									<cit:party>
+										<cit:CI_Organisation>
+											<cit:name>
+												<gco:CharacterString>orgName</gco:CharacterString>
+											</cit:name>
+										</cit:CI_Organisation>
+									</cit:party>
+									<cit:party></cit:party>
+								</cit:CI_Responsibility>
+							</mco:addressee>
+							<mco:addressee></mco:addressee>
+							<mco:statement>
+								<gco:CharacterString>statement</gco:CharacterString>
+							</mco:statement>
+							<mco:disseminationConstraints>
+								<mco:MD_RestrictionCode codeList="005" codeListValue="license"></mco:MD_RestrictionCode>
+							</mco:disseminationConstraints>
+							<mco:disseminationConstraints></mco:disseminationConstraints>
+						</mco:MD_Releasability>
+					</mco:releasability>
+					<mco:responsibleParty>
+						<cit:CI_Responsibility>
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mco:responsibleParty>
+					<mco:responsibleParty></mco:responsibleParty>
+					<mco:classification>
+						<mco:MD_ClassificationCode codeList="002" codeListValue="restricted"></mco:MD_ClassificationCode>
+					</mco:classification>
+					<mco:userNote>
+						<gco:CharacterString>User note for security constraint</gco:CharacterString>
+					</mco:userNote>
+					<mco:classificationSystem>
+						<gco:CharacterString>Name of classification system used to define the security security constraint</gco:CharacterString>
+					</mco:classificationSystem>
+					<mco:handlingDescription>
+						<gco:CharacterString>Handling instructions for the resource to comply with the security security constraint</gco:CharacterString>
+					</mco:handlingDescription>
+				</mco:MD_SecurityConstraints>
+			</mri:resourceConstraints>
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+</mdb:MD_Metadata>

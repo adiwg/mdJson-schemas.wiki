@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd" 
+	xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+	xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0" 
+	xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0" 
+	xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+	xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0"
+	xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0"
+	xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0"
+	xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0"
+	xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0"
+	xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0"
+	xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+	xmlns:mds="http://standards.iso.org/iso/19115/-3/mds/1.0"
+	xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+
+	<!-- Example of browse graphic -->
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation gco:nilReason="inapplicable"></mri:citation>
+			<mri:abstract gco:nilReason="inapplicable"></mri:abstract>
+			<mri:graphicOverview>
+				<mcc:MD_BrowseGraphic>
+					<mcc:fileName>
+						<gco:CharacterString>Name of browse graphic</gco:CharacterString>
+					</mcc:fileName>
+					<mcc:fileDescription>
+						<gco:CharacterString>Description of browse graphic</gco:CharacterString>
+					</mcc:fileDescription>
+					<mcc:fileType>
+						<gco:CharacterString>Mime type of browse graphic</gco:CharacterString>
+					</mcc:fileType>
+					<mcc:imageConstraints>
+						<mco:MD_Constraints>
+						<!-- see useConstraint -3.xml example -->
+						</mco:MD_Constraints>
+					</mcc:imageConstraints>
+					<mcc:imageConstraints>
+						<mco:MD_LegalConstraints>
+							<!-- see legalConstraint -3.xml example -->
+						</mco:MD_LegalConstraints>
+					</mcc:imageConstraints>
+					<!-- not supported  
+					<mcc:imageConstraints>
+						<mco:MD_SecurityConstraints>
+							<mco:classification></mco:classification>
+						</mco:MD_SecurityConstraints>
+					</mcc:imageConstraints>
+					-->
+					<mcc:linkage>
+						<cit:CI_OnlineResource>
+							<!-- see onlineResource -3.xml for CI_OnlineResource example -->
+							<cit:linkage></cit:linkage>
+						</cit:CI_OnlineResource>
+					</mcc:linkage>
+					<mcc:linkage></mcc:linkage>
+				</mcc:MD_BrowseGraphic>
+			</mri:graphicOverview>
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+</mdb:MD_Metadata>
