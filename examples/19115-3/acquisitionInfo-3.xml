@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:mmi="http://standards.iso.org/iso/19115/-3/mmi/1.0"
+xmlns:srv="http://standards.iso.org/iso/19115/-3/srv/2.0"
+xmlns:mac="http://standards.iso.org/iso/19115/-3/mac/1.0"
+xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
+xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:contact>
+		<cit:CI_Responsibility>
+			<!-- see responsibleParty -3.xml for CI_Responsibility example -->
+			<cit:role></cit:role>
+			<cit:party></cit:party>
+		</cit:CI_Responsibility>
+	</mdb:contact>
+	<mdb:dateInfo>
+		<cit:CI_Date>
+			<cit:date>
+				<gco:DateTime>2016-09-27T00:00:00</gco:DateTime>
+			</cit:date>
+			<cit:dateType>
+				<cit:CI_DateTypeCode codeList="009" codeListValue="inForce"></cit:CI_DateTypeCode>
+			</cit:dateType>
+		</cit:CI_Date>
+	</mdb:dateInfo>
+
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation></mri:citation>
+			<mri:abstract></mri:abstract>	
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+	
+	<mdb:acquisitionInformation>
+		<mac:MI_AcquisitionInformation>
+			<mac:instrument>
+				<mac:MI_Instrument>
+					<mac:citation>
+						<cit:CI_Citation>
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mac:citation>
+					<mac:citation></mac:citation>
+					<mac:identifier>
+						<mcc:MD_Identifier>
+							<mcc:code></mcc:code>
+						</mcc:MD_Identifier>
+					</mac:identifier>
+					<mac:type>
+						<gco:CharacterString>instrument type</gco:CharacterString>
+					</mac:type>
+					<mac:description>
+						<gco:CharacterString>instrument description</gco:CharacterString>
+					</mac:description>
+					<mac:mountedOn>
+						<!-- see mac:platform below for details -->
+						<mac:MI_Platform>
+							<mac:identifier></mac:identifier>
+							<mac:description></mac:description>
+							<mac:instrument></mac:instrument>
+						</mac:MI_Platform>
+					</mac:mountedOn>
+				</mac:MI_Instrument>
+			</mac:instrument>
+			<mac:instrument></mac:instrument>
+			<mac:operation>
+				<mac:MI_Operation>
+					<mac:description>
+						<gco:CharacterString>operation description</gco:CharacterString>
+					</mac:description>
+					<mac:citation>
+						<cit:CI_Citation>
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mac:citation>
+					<mac:identifier>
+						<mcc:MD_Identifier>
+							<mcc:code></mcc:code>
+						</mcc:MD_Identifier>
+					</mac:identifier>
+					<mac:status>
+						<mcc:MD_ProgressCode codeList="" codeListValue=""></mcc:MD_ProgressCode>
+					</mac:status>
+					<mac:type>
+						<mac:MI_OperationTypeCode codeList="" codeListValue=""></mac:MI_OperationTypeCode>
+					</mac:type>
+					<mac:parentOperation>
+						<mac:MI_Operation>
+							<mac:status></mac:status>
+						</mac:MI_Operation>
+					</mac:parentOperation>
+					<mac:childOperation>
+						<mac:MI_Operation>
+							<mac:status></mac:status>
+						</mac:MI_Operation>
+					</mac:childOperation>
+					<mac:childOperation></mac:childOperation>
+					<mac:platform>
+						<!-- see mac:platform below for details -->
+						<mac:MI_Platform>
+							<mac:identifier></mac:identifier>
+							<mac:description></mac:description>
+							<mac:instrument></mac:instrument>
+						</mac:MI_Platform>
+					</mac:platform>
+					<mac:platform></mac:platform>
+					<mac:objective>
+						<!-- see mac:objective below for details -->
+						<mac:MI_Objective>
+							<mac:identifier></mac:identifier>
+							<mac:objectiveOccurence></mac:objectiveOccurence>
+						</mac:MI_Objective>
+					</mac:objective>
+					<mac:objective></mac:objective>
+					<mac:plan>
+						<mac:MI_Plan>
+							<!-- see mac:acquisitionPlan below for details -->
+							<mac:status></mac:status>
+							<mac:citation></mac:citation>
+						</mac:MI_Plan>
+					</mac:plan>
+					<mac:significantEvent>
+						<mac:MI_Event>
+							<mac:identifier>
+								<mcc:MD_Identifier>
+									<mcc:code></mcc:code>
+								</mcc:MD_Identifier>
+							</mac:identifier>
+							<mac:trigger>
+								<mac:MI_TriggerCode codeList="" codeListValue=""></mac:MI_TriggerCode>
+							</mac:trigger>
+							<mac:context>
+								<mac:MI_ContextCode codeList="" codeListValue=""></mac:MI_ContextCode>
+							</mac:context>
+							<mac:sequence>
+								<mac:MI_SequenceCode codeList="" codeListValue=""></mac:MI_SequenceCode>
+							</mac:sequence>
+							<mac:time>
+								<gco:DateTime>2019-06-07T10:01:15</gco:DateTime>
+							</mac:time>
+							<mac:relatedPass>
+								<mac:MI_PlatformPass>
+									<mac:identifier>
+										<mcc:MD_Identifier>
+											<mcc:code></mcc:code>
+										</mcc:MD_Identifier>
+									</mac:identifier>
+									<mac:extent>
+										<gml:Point gml:id="PT001">
+											<gml:pos></gml:pos>
+										</gml:Point>
+									</mac:extent>
+									<mac:relatedEvent>
+										<mac:MI_Event>
+											<!-- see self for details -->
+											<mac:identifier></mac:identifier>
+											<mac:trigger></mac:trigger>
+											<mac:context></mac:context>
+											<mac:sequence></mac:sequence>
+											<mac:time></mac:time>
+										</mac:MI_Event>
+									</mac:relatedEvent>
+									<mac:relatedEvent></mac:relatedEvent>
+								</mac:MI_PlatformPass>
+							</mac:relatedPass>
+							<mac:relatedSensor>
+								<!-- see mac:instrument above for details -->
+								<mac:MI_Instrument>
+									<mac:identifier></mac:identifier>
+									<mac:type></mac:type>
+								</mac:MI_Instrument>
+							</mac:relatedSensor>
+							<mac:relatedSensor></mac:relatedSensor>
+							<mac:expectedObjective>
+								<!-- see mac:objective below for details -->
+								<mac:MI_Objective>
+									<mac:identifier></mac:identifier>
+									<mac:objectiveOccurence></mac:objectiveOccurence>
+								</mac:MI_Objective>
+							</mac:expectedObjective>
+							<mac:expectedObjective></mac:expectedObjective>
+						</mac:MI_Event>
+					</mac:significantEvent>
+					<mac:significantEvent></mac:significantEvent>
+				</mac:MI_Operation>
+			</mac:operation>
+			<mac:operation></mac:operation>
+			<mac:platform>
+				<mac:MI_Platform>
+					<mac:citation>
+						<cit:CI_Citation>
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mac:citation>
+					<mac:citation></mac:citation>
+					<mac:identifier>
+						<mcc:MD_Identifier>
+							<mcc:code></mcc:code>
+						</mcc:MD_Identifier>
+					</mac:identifier>
+					<mac:description>
+						<gco:CharacterString>platform descrition</gco:CharacterString>
+					</mac:description>
+					<mac:sponsor>
+						<cit:CI_Responsibility>
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mac:sponsor>
+					<mac:sponsor></mac:sponsor>
+					<mac:instrument>
+						<!-- see mac:instrument above for details -->
+						<mac:MI_Instrument>
+							<mac:identifier></mac:identifier>
+							<mac:type></mac:type>
+						</mac:MI_Instrument>
+					</mac:instrument>
+					<mac:instrument></mac:instrument>
+				</mac:MI_Platform>
+			</mac:platform>
+			<mac:platform></mac:platform>
+			<mac:acquisitionPlan>
+				<mac:MI_Plan>
+					<mac:type>
+						<mac:MI_GeometryTypeCode codeList="" codeListValue=""></mac:MI_GeometryTypeCode>
+					</mac:type>
+					<mac:status>
+						<mcc:MD_ProgressCode codeList="" codeListValue=""></mcc:MD_ProgressCode>
+					</mac:status>
+					<mac:citation>
+						<cit:CI_Citation>
+							<cit:title></cit:title>
+						</cit:CI_Citation>
+					</mac:citation>
+					<mac:operation>
+						<!-- see mac:operation above for details -->
+						<mac:MI_Operation>
+							<mac:status></mac:status>
+						</mac:MI_Operation>
+					</mac:operation>
+					<mac:operation></mac:operation>
+					<mac:satisfiedRequirement>
+						<!-- see mac:acquisitionRequirement below for details -->
+						<mac:MI_Requirement>
+							<mac:identifier></mac:identifier>
+							<mac:requestor></mac:requestor>
+							<mac:recipient></mac:recipient>
+							<mac:priority></mac:priority>
+							<mac:requestedDate></mac:requestedDate>
+							<mac:expiryDate></mac:expiryDate>
+						</mac:MI_Requirement>
+					</mac:satisfiedRequirement>
+					<mac:satisfiedRequirement></mac:satisfiedRequirement>
+				</mac:MI_Plan>
+			</mac:acquisitionPlan>
+			<mac:acquisitionPlan></mac:acquisitionPlan>
+			<mac:objective>
+				<mac:MI_Objective>
+					<mac:identifier>
+						<mcc:MD_Identifier>
+							<mcc:code></mcc:code>
+						</mcc:MD_Identifier>
+					</mac:identifier>
+					<mac:identifier></mac:identifier>
+					<mac:priority>
+						<gco:CharacterString>objective priority</gco:CharacterString>
+					</mac:priority>
+					<mac:type>
+						<mac:MI_ObjectiveTypeCode codeList="" codeListValue=""></mac:MI_ObjectiveTypeCode>
+					</mac:type>
+					<mac:type></mac:type>
+					<mac:function>
+						<gco:CharacterString>objective function</gco:CharacterString>
+					</mac:function>
+					<mac:function></mac:function>
+					<mac:extent>
+						<gex:EX_Extent></gex:EX_Extent>
+					</mac:extent>
+					<mac:extent></mac:extent>
+					<mac:sensingInstrument>
+						<!-- see mac:instrument above for details -->
+						<mac:MI_Instrument>
+							<mac:identifier></mac:identifier>
+							<mac:type></mac:type>
+						</mac:MI_Instrument>
+					</mac:sensingInstrument>
+					<mac:sensingInstrument></mac:sensingInstrument>
+					<mac:pass>
+						<mac:MI_PlatformPass>
+							<mac:identifier>
+								<mcc:MD_Identifier>
+									<mcc:code></mcc:code>
+								</mcc:MD_Identifier>
+							</mac:identifier>
+							<mac:extent>
+								<gml:LineString gml:id="LS001">
+									<gml:pos></gml:pos>
+									<gml:pos></gml:pos>
+								</gml:LineString>
+							</mac:extent>
+							<mac:relatedEvent>
+								<!-- see mac:objectiveOccurence below for details -->
+								<mac:MI_Event>
+									<mac:identifier></mac:identifier>
+									<mac:trigger></mac:trigger>
+									<mac:context></mac:context>
+									<mac:sequence></mac:sequence>
+									<mac:time></mac:time>
+								</mac:MI_Event>
+							</mac:relatedEvent>
+							<mac:relatedEvent></mac:relatedEvent>
+						</mac:MI_PlatformPass>
+					</mac:pass>
+					<mac:pass></mac:pass>
+					<mac:objectiveOccurence>
+						<mac:MI_Event>
+							<mac:identifier>
+								<mcc:MD_Identifier>
+									<mcc:code></mcc:code>
+								</mcc:MD_Identifier>
+							</mac:identifier>
+							<mac:trigger>
+								<mac:MI_TriggerCode codeList="" codeListValue=""></mac:MI_TriggerCode>
+							</mac:trigger>
+							<mac:context>
+								<mac:MI_ContextCode codeList="" codeListValue=""></mac:MI_ContextCode>
+							</mac:context>
+							<mac:sequence>
+								<mac:MI_SequenceCode codeList="" codeListValue=""></mac:MI_SequenceCode>
+							</mac:sequence>
+							<mac:time>
+								<gco:DateTime>2019-06-06T09:36:15</gco:DateTime>
+							</mac:time>
+							<mac:relatedPass>
+								<!-- see mac:objective > mac:pass for details -->
+							</mac:relatedPass>
+							<mac:relatedSensor>
+								<!-- see mac:instrument for details -->
+							</mac:relatedSensor>
+							<mac:relatedSensor></mac:relatedSensor>
+							<mac:expectedObjective>
+								 <!-- see mac:objective (parent object) for details -->
+								 <mac:MI_Objective>
+									<mac:identifier></mac:identifier>
+									<mac:objectiveOccurence></mac:objectiveOccurence>
+								</mac:MI_Objective>
+							</mac:expectedObjective>
+							<mac:expectedObjective></mac:expectedObjective>
+						</mac:MI_Event>
+					</mac:objectiveOccurence>
+					<mac:objectiveOccurence></mac:objectiveOccurence>
+				</mac:MI_Objective>
+			</mac:objective>
+			<mac:objective></mac:objective>
+			<mac:acquisitionRequirement>
+				<mac:MI_Requirement>
+					<mac:identifier>
+						<mcc:MD_Identifier>
+							<mcc:code></mcc:code>
+						</mcc:MD_Identifier>
+					</mac:identifier>
+					<mac:requestor>
+						<cit:CI_Responsibility>
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mac:requestor>
+					<mac:requestor></mac:requestor>
+					<mac:recipient>
+						<cit:CI_Responsibility>
+							<cit:role></cit:role>
+							<cit:party></cit:party>
+						</cit:CI_Responsibility>
+					</mac:recipient>
+					<mac:recipient></mac:recipient>
+					<mac:priority>
+						<mac:MI_PriorityCode codeList="" codeListValue=""></mac:MI_PriorityCode>
+					</mac:priority>
+					<mac:requestedDate>
+						<mac:MI_RequestedDate>
+							<mac:requestedDateOfCollection>
+								<gco:DateTime>2019-06-07T09:37:15</gco:DateTime>
+							</mac:requestedDateOfCollection>
+							<mac:latestAcceptableDate>
+								<gco:DateTime>2019-06-08T09:38:15</gco:DateTime>
+							</mac:latestAcceptableDate>
+						</mac:MI_RequestedDate>
+					</mac:requestedDate>
+					<mac:expiryDate>
+						<gco:DateTime>2019-07-01T09:37:30</gco:DateTime>
+					</mac:expiryDate>
+					<mac:satisifiedPlan>
+						<!-- see mac:acquisition plan above for details -->
+						<mac:MI_Plan>
+							<mac:status></mac:status>
+							<mac:citation></mac:citation>
+						</mac:MI_Plan>
+					</mac:satisifiedPlan>
+					<mac:satisifiedPlan></mac:satisifiedPlan>
+				</mac:MI_Requirement>
+			</mac:acquisitionRequirement>
+			<mac:acquisitionRequirement></mac:acquisitionRequirement>
+			<mac:environmentalConditions>
+				<mac:MI_EnvironmentalRecord>
+					<mac:averageAirTemperature>
+						<gco:Real>9.0</gco:Real>
+					</mac:averageAirTemperature>
+					<mac:maxRelativeHumidity>
+						<gco:Real>99.0</gco:Real>
+					</mac:maxRelativeHumidity>
+					<mac:maxAltitude>
+						<gco:Real>999.0</gco:Real>
+					</mac:maxAltitude>
+					<mac:meterologicalConditions>
+						<gco:CharacterString>meterological conditions</gco:CharacterString>
+					</mac:meterologicalConditions>
+				</mac:MI_EnvironmentalRecord>
+			</mac:environmentalConditions>
+		</mac:MI_AcquisitionInformation>
+	</mdb:acquisitionInformation>
+	<mdb:acquisitionInformation></mdb:acquisitionInformation>
+	
+</mdb:MD_Metadata>

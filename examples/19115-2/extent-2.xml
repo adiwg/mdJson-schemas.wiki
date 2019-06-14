@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- core gmi based instance document ISO 19115-2 -->
+<!-- metadata file constructed using ADIwg mdTranslator -->
+<!-- mdTranslator software is an open-source project of the Alaska Data Integration working group (ADIwg) -->
+<!-- Alaska Data Integration working group is not responsible for the content of this metadata record -->
+<!-- mdTranslator and other metadata tools available at https://github.com/adiwg -->
+<!-- metadata record generated 2015-07-14 11:45:01 -0800 -->
+<gmi:MI_Metadata 
+	xmlns:gmi="http://www.isotc211.org/2005/gmi" 
+	xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+	xmlns:gco="http://www.isotc211.org/2005/gco" 
+	xmlns:gml="http://www.opengis.net/gml/3.2" 
+	xmlns:gsr="http://www.isotc211.org/2005/gsr" 
+	xmlns:gss="http://www.isotc211.org/2005/gss"
+	xmlns:gst="http://www.isotc211.org/2005/gst" 
+	xmlns:gmx="http://www.isotc211.org/2005/gmx" 
+	xmlns:gfc="http://www.isotc211.org/2005/gfc" 
+	xmlns:srv="http://www.isotc211.org/2005/srv" 
+	xmlns:xlink="http://www.w3.org/1999/xlink" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://www.isotc211.org/2005/gmi C:\Users\StanSmith\Projects\ISO\19115\NOAA\schema.xsd">
+	<gmd:contact></gmd:contact>
+	<gmd:dateStamp>
+		<gco:Date>2014-02-28</gco:Date>
+	</gmd:dateStamp>
+	<gmd:identificationInfo>
+		<gmd:MD_DataIdentification>
+			<gmd:citation>
+				<gmd:CI_Citation>
+					<gmd:title></gmd:title>
+					<gmd:date></gmd:date>
+				</gmd:CI_Citation>
+			</gmd:citation>
+			<gmd:abstract>
+				<gco:CharacterString>Abstract</gco:CharacterString>
+			</gmd:abstract>
+			<gmd:language>
+				<gco:CharacterString>eng; USA</gco:CharacterString>
+			</gmd:language>
+			<gmd:extent>
+				<gmd:EX_Extent>
+					<gmd:description>
+						<gco:CharacterString></gco:CharacterString>
+					</gmd:description>
+					
+					<gmd:geographicElement>
+						<gmd:EX_GeographicBoundingBox>
+							<gmd:extentTypeCode>
+								<gco:Boolean>true</gco:Boolean>
+							</gmd:extentTypeCode>
+							<gmd:westBoundLongitude></gmd:westBoundLongitude>
+							<gmd:eastBoundLongitude></gmd:eastBoundLongitude>
+							<gmd:southBoundLatitude></gmd:southBoundLatitude>
+							<gmd:northBoundLatitude></gmd:northBoundLatitude>
+						</gmd:EX_GeographicBoundingBox>
+					</gmd:geographicElement>
+					
+					<gmd:geographicElement>
+						<gmd:EX_GeographicDescription>
+							<gmd:extentTypeCode>
+								<gco:Boolean>true</gco:Boolean>
+							</gmd:extentTypeCode>
+							<gmd:geographicIdentifier>
+								<gmd:MD_Identifier>
+									<gmd:authority>
+										<gmd:CI_Citation>
+											<gmd:title></gmd:title>
+											<gmd:date></gmd:date>
+										</gmd:CI_Citation>
+									</gmd:authority>
+									<gmd:code>
+										<gco:CharacterString></gco:CharacterString>
+									</gmd:code>
+								</gmd:MD_Identifier>
+							</gmd:geographicIdentifier>
+						</gmd:EX_GeographicDescription>
+					</gmd:geographicElement>
+					
+					<gmd:geographicElement>
+						<gmd:EX_BoundingPolygon>
+							<gmd:extentTypeCode>
+								<gco:Boolean>true</gco:Boolean>
+							</gmd:extentTypeCode>
+							
+							<gmd:polygon>
+								<gml:Point gml:id="pt001">
+									<gml:description></gml:description>
+									<gml:identifier codeSpace=""></gml:identifier>
+									<gml:name></gml:name>
+									<gml:name></gml:name>
+									<gml:pos></gml:pos>
+								</gml:Point>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+								<gml:LineString gml:id="ls001">
+									<gml:pos></gml:pos>
+									<gml:pos></gml:pos>
+								</gml:LineString>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+								<gml:Polygon gml:id="pg001">
+									<gml:name></gml:name>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+										</gml:LinearRing>
+									</gml:exterior>
+									<gml:interior>
+										<gml:LinearRing>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+										</gml:LinearRing>
+									</gml:interior>
+									<gml:interior>
+										<gml:LinearRing>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+										</gml:LinearRing>
+									</gml:interior>
+								</gml:Polygon>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+								<gml:MultiPoint gml:id="mp001">
+									<gml:pointMembers>
+										<gml:Point gml:id="pt002">
+											<gml:pos></gml:pos>
+										</gml:Point>
+										<gml:Point gml:id="pt003">
+											<gml:pos></gml:pos>
+										</gml:Point>
+									</gml:pointMembers>
+								</gml:MultiPoint>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+								<gml:MultiGeometry gml:id="mg001">
+									<gml:geometryMembers>
+										<gml:LineString gml:id="ls002">
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+										</gml:LineString>
+										<gml:LineString gml:id="ls003">
+											<gml:pos></gml:pos>
+											<gml:pos></gml:pos>
+										</gml:LineString>
+										<gml:Polygon gml:id="pg002">
+											<gml:interior>
+												<gml:LinearRing>
+													<gml:pos></gml:pos>
+													<gml:pos></gml:pos>
+													<gml:pos></gml:pos>
+													<gml:pos></gml:pos>
+												</gml:LinearRing>
+											</gml:interior>
+										</gml:Polygon>
+									</gml:geometryMembers>
+								</gml:MultiGeometry>
+							</gmd:polygon>
+							
+							<!-- BEGIN generated -->
+							<gmd:polygon>
+							   <gml:Point gml:id="point_001" srsDimension="2" srsName="WGS84">
+								  <gml:pos>100.0 0.0</gml:pos>
+							   </gml:Point>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:LineString gml:id="line_002" srsDimension="2" srsName="WGS84">
+								  <gml:pos>100.0 0.0</gml:pos>
+								  <gml:pos>101.0 1.0</gml:pos>
+							   </gml:LineString>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:Polygon gml:id="polygon_003" srsDimension="2" srsName="WGS84">
+								  <gml:exterior>
+									 <gml:LinearRing>
+										<gml:pos>100.0 0.0</gml:pos>
+										<gml:pos>101.0 0.0</gml:pos>
+										<gml:pos>101.0 1.0</gml:pos>
+										<gml:pos>100.0 1.0</gml:pos>
+										<gml:pos>100.0 0.0</gml:pos>
+									 </gml:LinearRing>
+								  </gml:exterior>
+							   </gml:Polygon>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:Polygon gml:id="polygon_004" srsDimension="2" srsName="WGS84">
+								  <gml:exterior>
+									 <gml:LinearRing>
+										<gml:pos>100.0 0.0</gml:pos>
+										<gml:pos>101.0 0.0</gml:pos>
+										<gml:pos>101.0 1.0</gml:pos>
+										<gml:pos>100.0 1.0</gml:pos>
+										<gml:pos>100.0 0.0</gml:pos>
+									 </gml:LinearRing>
+								  </gml:exterior>
+								  <gml:interior>
+									 <gml:LinearRing>
+										<gml:pos>100.8 0.8</gml:pos>
+										<gml:pos>100.8 0.8</gml:pos>
+										<gml:pos>100.2 0.2</gml:pos>
+										<gml:pos>100.2 0.8</gml:pos>
+										<gml:pos>100.8 0.8</gml:pos>
+									 </gml:LinearRing>
+								  </gml:interior>
+								  <gml:interior>
+									 <gml:LinearRing>
+										<gml:pos>100.2 0.2</gml:pos>
+										<gml:pos>100.2 0.2</gml:pos>
+										<gml:pos>100.3 0.3</gml:pos>
+										<gml:pos>100.4 0.4</gml:pos>
+										<gml:pos>100.8 0.8</gml:pos>
+									 </gml:LinearRing>
+								  </gml:interior>
+							   </gml:Polygon>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:MultiPoint gml:id="multiPoint_005" srsDimension="2" srsName="WGS84">
+								  <gml:pointMembers>
+									 <gml:Point gml:id="point_006" srsDimension="2" srsName="WGS84">
+										<gml:pos>100.0 0.0</gml:pos>
+									 </gml:Point>
+									 <gml:Point gml:id="point_007" srsDimension="2" srsName="WGS84">
+										<gml:pos>101.0 1.0</gml:pos>
+									 </gml:Point>
+								  </gml:pointMembers>
+							   </gml:MultiPoint>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:MultiGeometry gml:id="multiLine_008" srsDimension="2" srsName="WGS84">
+								  <gml:geometryMembers>
+									 <gml:LineString gml:id="line_009" srsDimension="2" srsName="WGS84">
+										<gml:pos>100.0 0.0</gml:pos>
+										<gml:pos>101.0 1.0</gml:pos>
+									 </gml:LineString>
+									 <gml:LineString gml:id="line_010" srsDimension="2" srsName="WGS84">
+										<gml:pos>102.0 2.0</gml:pos>
+										<gml:pos>103.0 3.0</gml:pos>
+									 </gml:LineString>
+								  </gml:geometryMembers>
+							   </gml:MultiGeometry>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:MultiGeometry gml:id="multiPolygon_011" srsDimension="2" srsName="WGS84">
+								  <gml:geometryMembers>
+									 <gml:Polygon gml:id="polygon_012" srsDimension="2" srsName="WGS84">
+										<gml:exterior>
+										   <gml:LinearRing>
+											  <gml:pos>102.0 2.0</gml:pos>
+											  <gml:pos>103.0 2.0</gml:pos>
+											  <gml:pos>103.0 3.0</gml:pos>
+											  <gml:pos>102.0 3.0</gml:pos>
+											  <gml:pos>102.0 2.0</gml:pos>
+										   </gml:LinearRing>
+										</gml:exterior>
+									 </gml:Polygon>
+									 <gml:Polygon gml:id="polygon_013" srsDimension="2" srsName="WGS84">
+										<gml:exterior>
+										   <gml:LinearRing>
+											  <gml:pos>100.0 0.0</gml:pos>
+											  <gml:pos>101.0 0.0</gml:pos>
+											  <gml:pos>101.0 1.0</gml:pos>
+											  <gml:pos>100.0 1.0</gml:pos>
+											  <gml:pos>100.0 0.0</gml:pos>
+										   </gml:LinearRing>
+										</gml:exterior>
+										<gml:interior>
+										   <gml:LinearRing>
+											  <gml:pos>100.2 0.2</gml:pos>
+											  <gml:pos>100.2 0.8</gml:pos>
+											  <gml:pos>100.8 0.8</gml:pos>
+											  <gml:pos>100.8 0.2</gml:pos>
+											  <gml:pos>100.2 0.2</gml:pos>
+										   </gml:LinearRing>
+										</gml:interior>
+									 </gml:Polygon>
+								  </gml:geometryMembers>
+							   </gml:MultiGeometry>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:MultiGeometry gml:id="geoCollection_014" srsName="WGS84">
+								  <gml:geometryMembers>
+									 <gml:Point gml:id="point_015" srsDimension="2" srsName="WGS84">
+										<gml:pos>100.0 0.0</gml:pos>
+									 </gml:Point>
+									 <gml:LineString gml:id="line_016" srsDimension="2" srsName="WGS84">
+										<gml:pos>101.0 0.0</gml:pos>
+										<gml:pos>102.0 1.0</gml:pos>
+									 </gml:LineString>
+								  </gml:geometryMembers>
+							   </gml:MultiGeometry>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:Point gml:id="featureId" srsDimension="2" srsName="WGS84">
+								  <gml:description>description</gml:description>
+								  <gml:identifier codeSpace="namespace0">identifier0</gml:identifier>
+								  <gml:name>name0</gml:name>
+								  <gml:name>name1</gml:name>
+								  <gml:pos>102.0 0.5</gml:pos>
+							   </gml:Point>
+							</gmd:polygon>
+							
+							<gmd:polygon>
+							   <gml:MultiGeometry gml:id="featureCollection_017" srsName="WGS84">
+								  <gml:geometryMembers>
+									 <gml:Point gml:id="featureId0" srsDimension="2" srsName="WGS84">
+										<gml:description>FeatureCollection Point</gml:description>
+										<gml:name>Point</gml:name>
+										<gml:pos>102.0 0.5</gml:pos>
+									 </gml:Point>
+									 <gml:LineString gml:id="featureId1" srsDimension="2" srsName="WGS84">
+										<gml:description>FeatureCollection LineString</gml:description>
+										<gml:name>LineString</gml:name>
+										<gml:pos>102.0 0.0</gml:pos>
+										<gml:pos>103.0 1.0</gml:pos>
+										<gml:pos>104.0 0.0</gml:pos>
+										<gml:pos>105.0 1.0</gml:pos>
+									 </gml:LineString>
+									 <gml:MultiGeometry gml:id="featureId2" srsName="WGS84">
+									     <gml:description>FeatureCollection GeometryCollection</gml:description>
+										 <gml:name>GeometryCollection</gml:name>
+										 <gml:geometryMembers>
+										   <gml:Point gml:id="point_019" srsDimension="2" srsName="WGS84">
+											  <gml:pos>100.0 0.0</gml:pos>
+										   </gml:Point>
+										   <gml:LineString gml:id="line_020" srsDimension="2" srsName="WGS84">
+											  <gml:pos>101.0 0.0</gml:pos>
+											  <gml:pos>102.0 1.0</gml:pos>
+										   </gml:LineString>
+										</gml:geometryMembers>
+									 </gml:MultiGeometry>
+								  </gml:geometryMembers>
+							   </gml:MultiGeometry>
+							</gmd:polygon>
+							<!-- END generated -->
+
+						</gmd:EX_BoundingPolygon>
+					</gmd:geographicElement>
+					
+					<gmd:temporalElement>
+						<gmd:EX_TemporalExtent>
+							<gmd:extent>
+								<gml:TimeInstant gml:id="ti001">
+									<gml:description></gml:description>
+									<gml:identifier codeSpace=""></gml:identifier>
+									<gml:name></gml:name>
+									<gml:name></gml:name>
+									<gml:timePosition></gml:timePosition>
+								</gml:TimeInstant>
+							</gmd:extent>
+						</gmd:EX_TemporalExtent>
+					</gmd:temporalElement>
+					
+					<gmd:temporalElement>
+						<gmd:EX_TemporalExtent>
+							<gmd:extent>
+								<gml:TimePeriod gml:id="tp001">
+									<gml:description></gml:description>
+									<gml:identifier codeSpace=""></gml:identifier>
+									<gml:name></gml:name>
+									<gml:name></gml:name>
+									<gml:beginPosition></gml:beginPosition>
+									<gml:endPosition></gml:endPosition>
+									<gml:timeInterval unit="minute">5</gml:timeInterval>
+								</gml:TimePeriod>
+							</gmd:extent>
+						</gmd:EX_TemporalExtent>
+					</gmd:temporalElement>
+					
+					<gmd:temporalElement>
+						<gmd:EX_TemporalExtent>
+							<gmd:extent>
+								<gml:TimePeriod gml:id="tp002">
+									<gml:description></gml:description>
+									<gml:identifier codeSpace=""></gml:identifier>
+									<gml:name></gml:name>
+									<gml:name></gml:name>
+									<gml:beginPosition></gml:beginPosition>
+									<gml:endPosition></gml:endPosition>
+									<gml:duration>P36Y</gml:duration>
+								</gml:TimePeriod>
+							</gmd:extent>
+						</gmd:EX_TemporalExtent>
+					</gmd:temporalElement>
+					
+					<gmd:verticalElement>
+						<gmd:EX_VerticalExtent>
+							<gmd:minimumValue>
+								<gco:Real>9.9</gco:Real>
+							</gmd:minimumValue>
+							<gmd:maximumValue>
+								<gco:Real>9.9</gco:Real>
+							</gmd:maximumValue>
+							<gmd:verticalCRS xlink:href="http://www.epsg-registry.org/export.htm?gml=urn:ogc:def:axis-name:EPSG::9904" xlink:title="NAVD88 height (ftUS)"></gmd:verticalCRS>
+						</gmd:EX_VerticalExtent>
+					</gmd:verticalElement>
+					<gmd:verticalElement></gmd:verticalElement>
+					
+				</gmd:EX_Extent>
+			</gmd:extent>
+			<gmd:extent></gmd:extent>
+		</gmd:MD_DataIdentification>
+	</gmd:identificationInfo>
+</gmi:MI_Metadata>

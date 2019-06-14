@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- core gmi based instance document ISO 19115-2 -->
+<!-- metadata file constructed using ADIwg mdTranslator -->
+<!-- mdTranslator software is an open-source project of the Alaska Data Integration working group (ADIwg) -->
+<!-- Alaska Data Integration working group is not responsible for the content of this metadata record -->
+<!-- mdTranslator and other metadata tools available at https://github.com/adiwg -->
+<!-- metadata record generated 2015-07-14 11:45:01 -0800 -->
+<gmi:MI_Metadata 
+	xmlns:gmi="http://www.isotc211.org/2005/gmi" 
+	xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+	xmlns:gco="http://www.isotc211.org/2005/gco" 
+	xmlns:gml="http://www.opengis.net/gml/3.2" 
+	xmlns:gsr="http://www.isotc211.org/2005/gsr" 
+	xmlns:gss="http://www.isotc211.org/2005/gss"
+	xmlns:gst="http://www.isotc211.org/2005/gst" 
+	xmlns:gmx="http://www.isotc211.org/2005/gmx" 
+	xmlns:gfc="http://www.isotc211.org/2005/gfc" 
+	xmlns:srv="http://www.isotc211.org/2005/srv" 
+	xmlns:xlink="http://www.w3.org/1999/xlink" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://www.isotc211.org/2005/gmi C:\Users\StanSmith\Projects\ISO\19115\NOAA\schema.xsd">
+	<gmd:contact>
+		<gmd:CI_ResponsibleParty>
+			<gmd:role></gmd:role>
+		</gmd:CI_ResponsibleParty>
+	</gmd:contact>
+	<gmd:dateStamp>
+		<gco:Date>2014-02-28</gco:Date>
+	</gmd:dateStamp>
+	
+	<gmd:spatialRepresentationInfo>
+		<gmd:MD_GridSpatialRepresentation>
+			<gmd:numberOfDimensions>
+				<gco:Integer>9</gco:Integer>
+			</gmd:numberOfDimensions>
+			<gmd:axisDimensionProperties>
+				<gmd:MD_Dimension>
+					<gmd:dimensionName>
+						<gmd:MD_DimensionNameTypeCode codeList="" codeListValue=""></gmd:MD_DimensionNameTypeCode>
+					</gmd:dimensionName>
+					<gmd:dimensionSize>
+						<gco:Integer>9</gco:Integer>
+					</gmd:dimensionSize>
+					<gmd:resolution>
+						<gco:Distance uom="meter">15</gco:Distance>
+					</gmd:resolution>
+				</gmd:MD_Dimension>
+			</gmd:axisDimensionProperties>
+			<gmd:axisDimensionProperties></gmd:axisDimensionProperties>
+			<gmd:cellGeometry>
+				<gmd:MD_CellGeometryCode codeList="" codeListValue=""></gmd:MD_CellGeometryCode>
+			</gmd:cellGeometry>
+			<gmd:transformationParameterAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:transformationParameterAvailability>
+		</gmd:MD_GridSpatialRepresentation>
+	</gmd:spatialRepresentationInfo>
+	
+	<gmd:spatialRepresentationInfo>
+		<gmd:MD_VectorSpatialRepresentation>
+			<gmd:topologyLevel>
+				<gmd:MD_TopologyLevelCode codeList="" codeListValue=""></gmd:MD_TopologyLevelCode>
+			</gmd:topologyLevel>
+			<gmd:geometricObjects>
+				<gmd:MD_GeometricObjects>
+					<gmd:geometricObjectType>
+						<gmd:MD_GeometricObjectTypeCode codeList="" codeListValue=""></gmd:MD_GeometricObjectTypeCode>
+					</gmd:geometricObjectType>
+					<gmd:geometricObjectCount>
+						<gco:Integer>9</gco:Integer>
+					</gmd:geometricObjectCount>
+				</gmd:MD_GeometricObjects>
+			</gmd:geometricObjects>
+			<gmd:geometricObjects></gmd:geometricObjects>
+		</gmd:MD_VectorSpatialRepresentation>
+	</gmd:spatialRepresentationInfo>
+	
+	<gmd:spatialRepresentationInfo>
+		<gmd:MD_Georectified>
+			<gmd:numberOfDimensions></gmd:numberOfDimensions>
+			<gmd:axisDimensionProperties></gmd:axisDimensionProperties>
+			<gmd:cellGeometry></gmd:cellGeometry>
+			<gmd:transformationParameterAvailability></gmd:transformationParameterAvailability>
+			<gmd:checkPointAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:checkPointAvailability>
+			<gmd:checkPointDescription>
+				<gco:CharacterString></gco:CharacterString>
+			</gmd:checkPointDescription>
+			<gmd:cornerPoints>
+				<gml:Point gml:id="pt001">
+					<gml:pos></gml:pos>
+				</gml:Point>
+			</gmd:cornerPoints>
+			<gmd:centerPoint>
+				<gml:Point gml:id="pt002">
+					<gml:pos></gml:pos>
+				</gml:Point>
+			</gmd:centerPoint>
+			<gmd:pointInPixel>
+				<gmd:MD_PixelOrientationCode>center</gmd:MD_PixelOrientationCode>
+			</gmd:pointInPixel>
+			<gmd:transformationDimensionDescription>
+				<gco:CharacterString></gco:CharacterString>
+			</gmd:transformationDimensionDescription>
+			<gmd:transformationDimensionMapping>
+				<gco:CharacterString></gco:CharacterString>
+			</gmd:transformationDimensionMapping>
+		</gmd:MD_Georectified>
+	</gmd:spatialRepresentationInfo>
+	
+	<gmd:spatialRepresentationInfo>
+		<gmd:MD_Georeferenceable>
+			<gmd:numberOfDimensions></gmd:numberOfDimensions>
+			<gmd:axisDimensionProperties></gmd:axisDimensionProperties>
+			<gmd:cellGeometry></gmd:cellGeometry>
+			<gmd:transformationParameterAvailability></gmd:transformationParameterAvailability>
+			<gmd:controlPointAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:controlPointAvailability>
+			<gmd:orientationParameterAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:orientationParameterAvailability>
+			<gmd:orientationParameterDescription>
+				<gco:CharacterString></gco:CharacterString>
+			</gmd:orientationParameterDescription>
+			<gmd:georeferencedParameters>
+				<gco:Record></gco:Record>
+			</gmd:georeferencedParameters>
+			<gmd:parameterCitation>
+				<gmd:CI_Citation>
+					<gmd:title></gmd:title>
+					<gmd:date></gmd:date>
+				</gmd:CI_Citation>
+			</gmd:parameterCitation>
+			<gmd:parameterCitation></gmd:parameterCitation>
+		</gmd:MD_Georeferenceable>
+	</gmd:spatialRepresentationInfo>
+	
+	<gmd:identificationInfo>
+		<gmd:MD_DataIdentification>
+			<gmd:citation></gmd:citation>
+			<gmd:abstract></gmd:abstract>
+			<gmd:spatialRepresentationType>
+				<gmd:MD_SpatialRepresentationTypeCode codeList="001" codeListValue="vector"></gmd:MD_SpatialRepresentationTypeCode>
+			</gmd:spatialRepresentationType>
+			<gmd:language></gmd:language>
+		</gmd:MD_DataIdentification>
+	</gmd:identificationInfo>
+</gmi:MI_Metadata>

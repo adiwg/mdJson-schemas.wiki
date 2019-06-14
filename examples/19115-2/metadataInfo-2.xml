@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- core gmi based instance document ISO 19115-2 -->
+<!-- metadata file constructed using ADIwg mdTranslator -->
+<!-- mdTranslator software is an open-source project of the Alaska Data Integration working group (ADIwg) -->
+<!-- Alaska Data Integration working group is not responsible for the content of this metadata record -->
+<!-- mdTranslator and other metadata tools available at https://github.com/adiwg -->
+<!-- metadata record generated 2015-07-14 11:45:01 -0800 -->
+<gmi:MI_Metadata 
+	xmlns:gmi="http://www.isotc211.org/2005/gmi" 
+	xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+	xmlns:gco="http://www.isotc211.org/2005/gco" 
+	xmlns:gml="http://www.opengis.net/gml/3.2" 
+	xmlns:gsr="http://www.isotc211.org/2005/gsr" 
+	xmlns:gss="http://www.isotc211.org/2005/gss"
+	xmlns:gst="http://www.isotc211.org/2005/gst" 
+	xmlns:gmx="http://www.isotc211.org/2005/gmx" 
+	xmlns:gfc="http://www.isotc211.org/2005/gfc" 
+	xmlns:srv="http://www.isotc211.org/2005/srv" 
+	xmlns:xlink="http://www.w3.org/1999/xlink" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://www.isotc211.org/2005/gmi C:\Users\StanSmith\Projects\ISO\19115\NOAA\schema.xsd">
+	<gmd:fileIdentifier>
+		<gco:CharacterString>D5D16D06-CEEB-E011-8260-000C2952247E</gco:CharacterString>
+	</gmd:fileIdentifier>
+	<gmd:language>
+		<gco:CharacterString>eng; USA</gco:CharacterString>
+	</gmd:language>
+	<gmd:characterSet>
+		<gmd:MD_CharacterSetCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#MD_CharacterSetCode" codeListValue="utf16" codeSpace="005"/>
+	</gmd:characterSet>
+	<gmd:parentIdentifier>
+		<gco:CharacterString>Changing Arctic Ecosystems Initiative (CAE) ids: | uuid: ca611edc-ab7f-4faa-983d-7eda1e25f6ae | acronym: CAE | </gco:CharacterString>
+	</gmd:parentIdentifier>
+	<gmd:hierarchyLevel>
+		<gmd:MD_ScopeCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#MD_ScopeCode" codeListValue="project" codeSpace="adiwg009"/>
+	</gmd:hierarchyLevel>
+	<gmd:hierarchyLevel/>
+	<gmd:hierarchyLevelName>
+		<gco:CharacterString>hierarchyLevel is project, so hierarchyLevelName is the name of the project</gco:CharacterString>
+	</gmd:hierarchyLevelName>
+	<gmd:hierarchyLevelName/>
+	<gmd:contact>
+		<gmd:CI_ResponsibleParty>
+			<gmd:individualName>
+				<gco:CharacterString>Brown, A.C.</gco:CharacterString>
+			</gmd:individualName>
+			<gmd:organisationName>
+				<gco:CharacterString>US Geological Survey - Alaska Science Center</gco:CharacterString>
+			</gmd:organisationName>
+			<gmd:positionName>
+				<gco:CharacterString>Metadata Specialist</gco:CharacterString>
+			</gmd:positionName>
+			<gmd:contactInfo>
+				<gmd:CI_Contact>
+					<gmd:phone>
+						<gmd:CI_Telephone>
+							<gmd:voice>
+								<gco:CharacterString>office: 907-786-7002</gco:CharacterString>
+							</gmd:voice>
+							<gmd:voice></gmd:voice>
+							<gmd:facsimile>
+								<gco:CharacterString>main office: 907-786-7040</gco:CharacterString>
+							</gmd:facsimile>
+							<gmd:facsimile></gmd:facsimile>
+						</gmd:CI_Telephone>
+					</gmd:phone>
+					<gmd:address>
+						<gmd:CI_Address>
+							<gmd:deliveryPoint>
+								<gco:CharacterString>4230 University Drive</gco:CharacterString>
+							</gmd:deliveryPoint>
+							<gmd:deliveryPoint>
+								<gco:CharacterString>Suite 201</gco:CharacterString>
+							</gmd:deliveryPoint>
+							<gmd:city>
+								<gco:CharacterString>Anchorage</gco:CharacterString>
+							</gmd:city>
+							<gmd:administrativeArea>
+								<gco:CharacterString>AK</gco:CharacterString>
+							</gmd:administrativeArea>
+							<gmd:postalCode>
+								<gco:CharacterString>99508</gco:CharacterString>
+							</gmd:postalCode>
+							<gmd:country>
+								<gco:CharacterString>USA</gco:CharacterString>
+							</gmd:country>
+							<gmd:electronicMailAddress>
+								<gco:CharacterString>acbrown2@usgs.gov</gco:CharacterString>
+							</gmd:electronicMailAddress>
+							<gmd:electronicMailAddress></gmd:electronicMailAddress>
+						</gmd:CI_Address>
+					</gmd:address>
+					<gmd:onlineResource>
+						<gmd:CI_OnlineResource>
+							<gmd:linkage></gmd:linkage>
+						</gmd:CI_OnlineResource>
+					</gmd:onlineResource>
+					<gmd:hoursOfService>
+						<gco:CharacterString>Hours of service</gco:CharacterString>
+					</gmd:hoursOfService>
+					<gmd:contactInstructions></gmd:contactInstructions>
+				</gmd:CI_Contact>
+			</gmd:contactInfo>
+			<gmd:role>
+				<gmd:CI_RoleCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#CI_RoleCode" codeListValue="custodian" codeSpace="002"/>
+			</gmd:role>
+		</gmd:CI_ResponsibleParty>
+	</gmd:contact>
+	<gmd:contact/>
+	<gmd:dateStamp>
+		<gco:Date>2014-02-28</gco:Date>
+	</gmd:dateStamp>
+	<gmd:metadataStandardName>
+		<gco:CharacterString>ISO 19115-2</gco:CharacterString>
+	</gmd:metadataStandardName>
+	<gmd:metadataStandardVersion>
+		<gco:CharacterString>ISO 19115-2:2009(E)</gco:CharacterString>
+	</gmd:metadataStandardVersion>
+	<gmd:dataSetURI>
+		<gco:CharacterString>http://data.usgs.gov/climateMonitoring/region/show?region=alaska</gco:CharacterString>
+	</gmd:dataSetURI>
+	<gmd:locale></gmd:locale>
+	<gmd:locale/>
+	<gmd:spatialRepresentationInfo>
+		<gmd:MD_GridSpatialRepresentation>
+			<gmd:numberOfDimensions>
+				<gco:Integer>9</gco:Integer>
+			</gmd:numberOfDimensions>
+			<gmd:axisDimensionProperties>
+				<gmd:MD_Dimension>
+					<gmd:dimensionName>
+						<gmd:MD_DimensionNameTypeCode codeList="" codeListValue=""></gmd:MD_DimensionNameTypeCode>
+					</gmd:dimensionName>
+					<gmd:dimensionSize>
+						<gco:Integer>9</gco:Integer>
+					</gmd:dimensionSize>
+					<gmd:resolution>
+						<gco:Distance uom="meter">15</gco:Distance>
+					</gmd:resolution>
+				</gmd:MD_Dimension>
+			</gmd:axisDimensionProperties>
+			<gmd:axisDimensionProperties></gmd:axisDimensionProperties>
+			<gmd:cellGeometry>
+				<gmd:MD_CellGeometryCode codeList="" codeListValue=""></gmd:MD_CellGeometryCode>
+			</gmd:cellGeometry>
+			<gmd:transformationParameterAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:transformationParameterAvailability>
+		</gmd:MD_GridSpatialRepresentation>
+	</gmd:spatialRepresentationInfo>
+	<gmd:spatialRepresentationInfo>
+		<gmd:MD_VectorSpatialRepresentation>
+		</gmd:MD_VectorSpatialRepresentation>
+	</gmd:spatialRepresentationInfo>
+	<gmd:spatialRepresentationInfo>
+		<gmd:MD_Georectified>
+			<gmd:numberOfDimensions></gmd:numberOfDimensions>
+			<gmd:cellGeometry></gmd:cellGeometry>
+			<gmd:transformationParameterAvailability></gmd:transformationParameterAvailability>
+			<gmd:checkPointAvailability></gmd:checkPointAvailability>
+			<gmd:cornerPoints></gmd:cornerPoints>
+			<gmd:pointInPixel></gmd:pointInPixel>
+		</gmd:MD_Georectified>
+	</gmd:spatialRepresentationInfo>
+	<gmd:spatialRepresentationInfo>
+		<gmd:MD_Georeferenceable>
+			<gmd:numberOfDimensions></gmd:numberOfDimensions>
+			<gmd:cellGeometry></gmd:cellGeometry>
+			<gmd:transformationParameterAvailability></gmd:transformationParameterAvailability>
+			<gmd:controlPointAvailability></gmd:controlPointAvailability>
+			<gmd:orientationParameterAvailability></gmd:orientationParameterAvailability>
+			<gmd:georeferencedParameters></gmd:georeferencedParameters>
+		</gmd:MD_Georeferenceable>
+	</gmd:spatialRepresentationInfo>
+	<gmd:referenceSystemInfo>
+		<gmd:MD_ReferenceSystem>
+			<gmd:referenceSystemIdentifier>
+				<gmd:RS_Identifier>
+					<gmd:code>
+						<gco:CharacterString>Alaska State Plane Zone 4</gco:CharacterString>
+					</gmd:code>
+				</gmd:RS_Identifier>
+			</gmd:referenceSystemIdentifier>
+		</gmd:MD_ReferenceSystem>
+	</gmd:referenceSystemInfo>
+	<gmd:referenceSystemInfo/>
+	<gmd:metadataExtensionInfo>
+		<gmd:MD_MetadataExtensionInformation>
+			<gmd:extendedElementInformation>
+				<gmd:MD_ExtendedElementInformation>
+					<gmd:name>
+						<gco:CharacterString>Taxonomy System</gco:CharacterString>
+					</gmd:name>
+					<gmd:shortName>
+						<gco:CharacterString>TaxonSys</gco:CharacterString>
+					</gmd:shortName>
+					<gmd:definition>
+						<gco:CharacterString>Documentation of taxonomic sources, procedures, and treatments</gco:CharacterString>
+					</gmd:definition>
+					<gmd:obligation>
+						<gmd:MD_ObligationCode>optional</gmd:MD_ObligationCode>
+					</gmd:obligation>
+					<gmd:dataType>
+						<gmd:MD_DatatypeCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#MD_DatatypeCode" codeListValue="class" codeSpace="001"/>
+					</gmd:dataType>
+					<gmd:maximumOccurrence>
+						<gco:CharacterString>1</gco:CharacterString>
+					</gmd:maximumOccurrence>
+					<gmd:parentEntity>
+						<gco:CharacterString>MD_Identification</gco:CharacterString>
+					</gmd:parentEntity>
+					<gmd:parentEntity></gmd:parentEntity>
+					<gmd:rule>
+						<gco:CharacterString>New Metadata section as a class to MD_Identification</gco:CharacterString>
+					</gmd:rule>
+					<gmd:rationale>
+						<gco:CharacterString>The set of data elements contained within this class element represents an attempt to provide better documentation of taxonomic sources, procedures, and treatments.</gco:CharacterString>
+					</gmd:rationale>
+					<gmd:rationale></gmd:rationale>
+					<gmd:source>
+						<gmd:CI_ResponsibleParty>
+							<gmd:organisationName>
+								<gco:CharacterString>National Biological Information Infrastructure (NBII)</gco:CharacterString>
+							</gmd:organisationName>
+							<gmd:contactInfo>
+								<gmd:CI_Contact>
+									<gmd:onlineResource>
+										<gmd:CI_OnlineResource>
+											<gmd:linkage>
+												<gmd:URL></gmd:URL>
+											</gmd:linkage>
+										</gmd:CI_OnlineResource>
+									</gmd:onlineResource>
+								</gmd:CI_Contact>
+							</gmd:contactInfo>
+							<gmd:role>
+								<gmd:CI_RoleCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#CI_RoleCode" codeListValue="resourceProvider" codeSpace="001"/>
+							</gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</gmd:source>
+					<gmd:source></gmd:source>
+				</gmd:MD_ExtendedElementInformation>
+			</gmd:extendedElementInformation>
+		</gmd:MD_MetadataExtensionInformation>
+	</gmd:metadataExtensionInfo>
+	<gmd:metadataExtensionInfo/>
+	<gmd:metadataExtensionInfo>
+		<gmd:MD_MetadataExtensionInformation>
+			<gmd:extendedElementInformation>
+				<gmd:MD_ExtendedElementInformation>
+					<gmd:name></gmd:name>
+					<gmd:shortName></gmd:shortName>
+					<gmd:definition></gmd:definition>
+					<gmd:dataType></gmd:dataType>
+					<gmd:parentEntity></gmd:parentEntity>
+					<gmd:parentEntity></gmd:parentEntity>
+					<gmd:rule></gmd:rule>
+					<gmd:rationale></gmd:rationale>
+					<gmd:rationale></gmd:rationale>
+					<gmd:source>
+						<gmd:CI_ResponsibleParty>
+							<gmd:organisationName></gmd:organisationName>
+							<gmd:contactInfo>
+								<gmd:CI_Contact>
+									<gmd:onlineResource>
+										<gmd:CI_OnlineResource>
+											<gmd:linkage>
+												<gmd:URL></gmd:URL>
+											</gmd:linkage>
+										</gmd:CI_OnlineResource>
+									</gmd:onlineResource>
+								</gmd:CI_Contact>
+							</gmd:contactInfo>
+							<gmd:role></gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</gmd:source>
+					<gmd:source></gmd:source>
+				</gmd:MD_ExtendedElementInformation>
+			</gmd:extendedElementInformation>
+		</gmd:MD_MetadataExtensionInformation>
+	</gmd:metadataExtensionInfo>
+	<gmd:identificationInfo>
+		<gmd:MD_DataIdentification>
+			<gmd:citation>
+				<gmd:CI_Citation>
+					<gmd:title>
+						<gco:CharacterString>Real-Time Permafrost and Climate Monitoring Network - Arctic Alaska</gco:CharacterString>
+					</gmd:title>
+					<gmd:date>
+						<gmd:CI_Date>
+							<gmd:date>
+								<gco:Date>2012-12-21</gco:Date>
+							</gmd:date>
+							<gmd:dateType>
+								<gmd:CI_DateTypeCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#CI_DateTypeCode" codeListValue="revision" codeSpace="003"/>
+							</gmd:dateType>
+						</gmd:CI_Date>
+					</gmd:date>
+				</gmd:CI_Citation>
+			</gmd:citation>
+			<gmd:abstract>
+				<gco:CharacterString>Abstract</gco:CharacterString>
+			</gmd:abstract>
+			<gmd:language>
+				<gco:CharacterString>eng; USA</gco:CharacterString>
+			</gmd:language>
+		</gmd:MD_DataIdentification>
+	</gmd:identificationInfo>
+	<gmd:contentInfo>
+		<gmi:MI_CoverageDescription>
+			<gmd:attributeDescription>
+				<gco:RecordType></gco:RecordType>
+			</gmd:attributeDescription>
+			<gmd:contentType>
+				<gmd:MD_CoverageContentTypeCode codeList="" codeListValue=""></gmd:MD_CoverageContentTypeCode>
+			</gmd:contentType>
+			<gmd:dimension>
+				<gmi:MI_Band>
+					<gmd:sequenceIdentifier>
+						<gco:MemberName>
+							<gco:aName></gco:aName>
+							<gco:attributeType></gco:attributeType>
+						</gco:MemberName>
+					</gmd:sequenceIdentifier>
+					<gmd:descriptor>
+						<gco:CharacterString></gco:CharacterString>
+					</gmd:descriptor>
+					<gmd:maxValue>
+						<gco:Real>9.9</gco:Real>
+					</gmd:maxValue>
+					<gmd:minValue>
+						<gco:Real>9.9</gco:Real>
+					</gmd:minValue>
+					<gmd:units></gmd:units>
+					<gmd:peakResponse>
+						<gco:Real>9.9</gco:Real>
+					</gmd:peakResponse>
+					<gmd:bitsPerValue>
+						<gco:Integer>9</gco:Integer>
+					</gmd:bitsPerValue>
+					<gmd:toneGradation>
+						<gco:Integer>9</gco:Integer>
+					</gmd:toneGradation>
+					<gmd:scaleFactor>
+						<gco:Real>9.9</gco:Real>
+					</gmd:scaleFactor>
+					<gmd:offset>
+						<gco:Real>9.9</gco:Real>
+					</gmd:offset>
+					<gmi:bandBoundaryDefinition>
+						<gmi:MI_BandDefinition codeList="" codeListValue=""></gmi:MI_BandDefinition>
+					</gmi:bandBoundaryDefinition>
+					<gmi:nominalSpatialResolution>
+						<gco:Real>9.9</gco:Real>
+					</gmi:nominalSpatialResolution>
+					<gmi:transferFunctionType>
+						<gmi:MI_TransferFunctionTypeCode codeList="" codeListValue=""></gmi:MI_TransferFunctionTypeCode>
+					</gmi:transferFunctionType>
+					<gmi:transmittedPolarisation>
+						<gmi:MI_PolarisationOrientationCode codeList="" codeListValue=""></gmi:MI_PolarisationOrientationCode>
+					</gmi:transmittedPolarisation>
+					<gmi:detectedPolarisation>
+						<gmi:MI_PolarisationOrientationCode codeList="" codeListValue=""></gmi:MI_PolarisationOrientationCode>
+					</gmi:detectedPolarisation>
+				</gmi:MI_Band>
+			</gmd:dimension>
+			<gmd:dimension></gmd:dimension>
+			<gmi:rangeElementDescription>
+				<gmi:MI_RangeElementDescription>
+					<gmi:name>
+						<gco:CharacterString></gco:CharacterString>
+					</gmi:name>
+					<gmi:definition>
+						<gco:CharacterString></gco:CharacterString>
+					</gmi:definition>
+					<gmi:rangeElement>
+						<gco:Record></gco:Record>
+					</gmi:rangeElement>
+					<gmi:rangeElement></gmi:rangeElement>
+				</gmi:MI_RangeElementDescription>
+			</gmi:rangeElementDescription>
+			<gmi:rangeElementDescription></gmi:rangeElementDescription>
+		</gmi:MI_CoverageDescription>
+	</gmd:contentInfo>
+	<gmd:contentInfo>
+		<gmi:MI_ImageDescription>
+			<gmd:attributeDescription>
+				<gco:RecordType></gco:RecordType>
+			</gmd:attributeDescription>
+			<gmd:contentType>
+				<gmd:MD_CoverageContentTypeCode codeList="" codeListValue=""></gmd:MD_CoverageContentTypeCode>
+			</gmd:contentType>
+			<gmd:dimension>
+				<gmi:MI_Band></gmi:MI_Band>
+			</gmd:dimension>
+			<gmd:dimension></gmd:dimension>
+			<gmd:illuminationElevationAngle>
+				<gco:Real>9.9</gco:Real>
+			</gmd:illuminationElevationAngle>
+			<gmd:illuminationAzimuthAngle>
+				<gco:Real>9.9</gco:Real>
+			</gmd:illuminationAzimuthAngle>
+			<gmd:imagingCondition>
+				<gmd:MD_ImagingConditionCode codeList="" codeListValue=""></gmd:MD_ImagingConditionCode>
+			</gmd:imagingCondition>
+			<gmd:imageQualityCode>
+				<gmd:RS_Identifier>
+					<gmd:code>
+						<gco:CharacterString>image quality code</gco:CharacterString>
+					</gmd:code>
+				</gmd:RS_Identifier>
+			</gmd:imageQualityCode>
+			<gmd:cloudCoverPercentage>
+				<gco:Real>9.9</gco:Real>
+			</gmd:cloudCoverPercentage>
+			<gmd:processingLevelCode>
+				<gmd:RS_Identifier>
+					<gmd:code>
+						<gco:CharacterString>processing level code</gco:CharacterString>
+					</gmd:code>
+				</gmd:RS_Identifier>
+			</gmd:processingLevelCode>
+			<gmd:compressionGenerationQuantity>
+				<gco:Integer>9</gco:Integer>
+			</gmd:compressionGenerationQuantity>
+			<gmd:triangulationIndicator>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:triangulationIndicator>
+			<gmd:radiometricCalibrationDataAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:radiometricCalibrationDataAvailability>
+			<gmd:cameraCalibrationInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:cameraCalibrationInformationAvailability>
+			<gmd:filmDistortionInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:filmDistortionInformationAvailability>
+			<gmd:lensDistortionInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:lensDistortionInformationAvailability>
+			<gmi:rangeElementDescription></gmi:rangeElementDescription>
+			<gmi:rangeElementDescription></gmi:rangeElementDescription>
+		</gmi:MI_ImageDescription>
+	</gmd:contentInfo>
+	<gmd:distributionInfo>
+		<gmd:MD_Distribution>
+			<gmd:distributor>
+				<gmd:MD_Distributor>
+					<gmd:distributorContact>
+						<gmd:CI_ResponsibleParty>
+							<gmd:organisationName>
+								<gco:CharacterString>FWS - Arctic National Wildlife Refuge</gco:CharacterString>
+							</gmd:organisationName>
+							<gmd:role>
+								<gmd:CI_RoleCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#CI_RoleCode" codeListValue="custodian" codeSpace="002"/>
+							</gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</gmd:distributorContact>
+				</gmd:MD_Distributor>
+			</gmd:distributor>
+		</gmd:MD_Distribution>
+	</gmd:distributionInfo>
+	<gmd:dataQualityInfo>
+		<gmd:DQ_DataQuality>
+			<gmd:scope>
+				<gmd:DQ_Scope>
+					<gmd:level>
+						<gmd:MD_ScopeCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#MD_ScopeCode" codeListValue="dataset" codeSpace="005"/>
+					</gmd:level>
+				</gmd:DQ_Scope>
+			</gmd:scope>
+		</gmd:DQ_DataQuality>
+	</gmd:dataQualityInfo>
+	<gmd:dataQualityInfo></gmd:dataQualityInfo>
+	<gmd:metadataConstraints>
+		<gmd:MD_Constraints></gmd:MD_Constraints>
+	</gmd:metadataConstraints>
+	<gmd:metadataMaintenance>
+	<gmd:MD_MaintenanceInformation>
+			<gmd:maintenanceAndUpdateFrequency>
+				<gmd:MD_MaintenanceFrequencyCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#MD_MaintenanceFrequencyCode" codeListValue="asNeeded" codeSpace="009"/>
+			</gmd:maintenanceAndUpdateFrequency>
+			<gmd:dateOfNextUpdate></gmd:dateOfNextUpdate>
+			<gmd:userDefinedMaintenanceFrequency></gmd:userDefinedMaintenanceFrequency>
+			<gmd:updateScope>
+				<gmd:MD_ScopeCode codeList="" codeListValue=""></gmd:MD_ScopeCode>
+			</gmd:updateScope>
+			<gmd:updateScope></gmd:updateScope>
+			<gmd:updateScopeDescription>
+				<gmd:MD_ScopeDescription> 
+					<gmd:dataset/>
+				</gmd:MD_ScopeDescription>
+			</gmd:updateScopeDescription>
+			<gmd:updateScopeDescription></gmd:updateScopeDescription>
+			<gmd:maintenanceNote>
+				<gco:CharacterString>Metadata records are generated on request from current database</gco:CharacterString>
+			</gmd:maintenanceNote>
+			<gmd:maintenanceNote></gmd:maintenanceNote>
+			<gmd:contact>
+				<gmd:CI_ResponsibleParty>
+					<gmd:individualName>
+						<gco:CharacterString>Brown, A.C.</gco:CharacterString>
+					</gmd:individualName>
+					<gmd:contactInfo>
+						<gmd:CI_Contact>
+							<gmd:phone>
+								<gmd:CI_Telephone>
+									<gmd:voice>
+										<gco:CharacterString>office: 907-786-7002</gco:CharacterString>
+									</gmd:voice>
+									<gmd:facsimile>
+										<gco:CharacterString>main office: 907-786-7040</gco:CharacterString>
+									</gmd:facsimile>
+								</gmd:CI_Telephone>
+							</gmd:phone>
+							<gmd:address>
+								<gmd:CI_Address>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>4230 University Drive</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>Suite 201</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:city>
+										<gco:CharacterString>Anchorage</gco:CharacterString>
+									</gmd:city>
+									<gmd:administrativeArea>
+										<gco:CharacterString>AK</gco:CharacterString>
+									</gmd:administrativeArea>
+									<gmd:postalCode>
+										<gco:CharacterString>99508</gco:CharacterString>
+									</gmd:postalCode>
+									<gmd:country>
+										<gco:CharacterString>USA</gco:CharacterString>
+									</gmd:country>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>acbrown2@usgs.gov</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#CI_RoleCode" codeListValue="custodian" codeSpace="002"/>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</gmd:contact>
+			<gmd:contact></gmd:contact>
+		</gmd:MD_MaintenanceInformation>
+	</gmd:metadataMaintenance>
+	<gmd:series></gmd:series>
+	<gmd:series/>
+</gmi:MI_Metadata>

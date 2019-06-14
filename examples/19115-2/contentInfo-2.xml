@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- core gmi based instance document ISO 19115-2 -->
+<!-- metadata file constructed using ADIwg mdTranslator -->
+<!-- mdTranslator software is an open-source project of the Alaska Data Integration working group (ADIwg) -->
+<!-- Alaska Data Integration working group is not responsible for the content of this metadata record -->
+<!-- mdTranslator and other metadata tools available at https://github.com/adiwg -->
+<!-- metadata record generated 2015-07-14 11:45:01 -0800 -->
+<gmi:MI_Metadata 
+	xmlns:gmi="http://www.isotc211.org/2005/gmi" 
+	xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+	xmlns:gco="http://www.isotc211.org/2005/gco" 
+	xmlns:gml="http://www.opengis.net/gml/3.2" 
+	xmlns:gsr="http://www.isotc211.org/2005/gsr" 
+	xmlns:gss="http://www.isotc211.org/2005/gss"
+	xmlns:gst="http://www.isotc211.org/2005/gst" 
+	xmlns:gmx="http://www.isotc211.org/2005/gmx" 
+	xmlns:gfc="http://www.isotc211.org/2005/gfc" 
+	xmlns:srv="http://www.isotc211.org/2005/srv" 
+	xmlns:xlink="http://www.w3.org/1999/xlink" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://www.isotc211.org/2005/gmi C:\Users\StanSmith\Projects\ISO\19115\NOAA\schema.xsd">
+
+	<gmd:contact></gmd:contact>
+	<gmd:dateStamp></gmd:dateStamp>
+	<gmd:identificationInfo>
+		<gmd:MD_DataIdentification>
+			<gmd:citation></gmd:citation>
+			<gmd:abstract></gmd:abstract>
+			<gmd:language></gmd:language>
+		</gmd:MD_DataIdentification>
+	</gmd:identificationInfo>
+	<gmd:contentInfo>
+		<gmi:MI_CoverageDescription>
+			<gmd:attributeDescription>
+				<gco:RecordType>attribute description</gco:RecordType>
+			</gmd:attributeDescription>
+			<gmd:contentType>
+				<gmd:MD_CoverageContentTypeCode codeList="" codeListValue=""></gmd:MD_CoverageContentTypeCode>
+			</gmd:contentType>
+			<gmd:dimension>
+				<gmi:MI_Band>
+					<gmd:sequenceIdentifier>
+						<gco:MemberName>
+							<gco:aName>
+								<gco:CharacterString>sequence identifier name</gco:CharacterString>
+							</gco:aName>
+							<gco:attributeType>
+								<gco:TypeName>
+									<gco:aName>
+										<gco:CharacterString>sequence identifier type name</gco:CharacterString>
+									</gco:aName>
+								</gco:TypeName>
+							</gco:attributeType>
+						</gco:MemberName>
+					</gmd:sequenceIdentifier>
+					<gmd:descriptor>
+						<gco:CharacterString></gco:CharacterString>
+					</gmd:descriptor>
+					<gmd:maxValue>
+						<gco:Real>9.9</gco:Real>
+					</gmd:maxValue>
+					<gmd:minValue>
+						<gco:Real>9.9</gco:Real>
+					</gmd:minValue>
+					<gmd:units></gmd:units>
+					<gmd:peakResponse>
+						<gco:Real>9.9</gco:Real>
+					</gmd:peakResponse>
+					<gmd:bitsPerValue>
+						<gco:Integer>9</gco:Integer>
+					</gmd:bitsPerValue>
+					<gmd:toneGradation>
+						<gco:Integer>9</gco:Integer>
+					</gmd:toneGradation>
+					<gmd:scaleFactor>
+						<gco:Real>9.9</gco:Real>
+					</gmd:scaleFactor>
+					<gmd:offset>
+						<gco:Real>9.9</gco:Real>
+					</gmd:offset>
+					<gmi:bandBoundaryDefinition>
+						<gmi:MI_BandDefinition codeList="" codeListValue=""></gmi:MI_BandDefinition>
+					</gmi:bandBoundaryDefinition>
+					<gmi:nominalSpatialResolution>
+						<gco:Real>9.9</gco:Real>
+					</gmi:nominalSpatialResolution>
+					<gmi:transferFunctionType>
+						<gmi:MI_TransferFunctionTypeCode codeList="" codeListValue=""></gmi:MI_TransferFunctionTypeCode>
+					</gmi:transferFunctionType>
+					<gmi:transmittedPolarisation>
+						<gmi:MI_PolarisationOrientationCode codeList="" codeListValue=""></gmi:MI_PolarisationOrientationCode>
+					</gmi:transmittedPolarisation>
+					<gmi:detectedPolarisation>
+						<gmi:MI_PolarisationOrientationCode codeList="" codeListValue=""></gmi:MI_PolarisationOrientationCode>
+					</gmi:detectedPolarisation>
+				</gmi:MI_Band>
+			</gmd:dimension>
+			<gmd:dimension></gmd:dimension>
+			<gmi:rangeElementDescription>
+				<gmi:MI_RangeElementDescription>
+					<gmi:name>
+						<gco:CharacterString></gco:CharacterString>
+					</gmi:name>
+					<gmi:definition>
+						<gco:CharacterString></gco:CharacterString>
+					</gmi:definition>
+					<gmi:rangeElement>
+						<gco:Record></gco:Record>
+					</gmi:rangeElement>
+					<gmi:rangeElement></gmi:rangeElement>
+				</gmi:MI_RangeElementDescription>
+			</gmi:rangeElementDescription>
+			<gmi:rangeElementDescription></gmi:rangeElementDescription>
+		</gmi:MI_CoverageDescription>
+	</gmd:contentInfo>
+	<gmd:contentInfo>
+		<gmi:MI_ImageDescription>
+			<gmd:attributeDescription>
+				<gco:RecordType></gco:RecordType>
+			</gmd:attributeDescription>
+			<gmd:contentType>
+				<gmd:MD_CoverageContentTypeCode codeList="" codeListValue=""></gmd:MD_CoverageContentTypeCode>
+			</gmd:contentType>
+			<gmd:dimension>
+				<gmi:MI_Band></gmi:MI_Band>
+			</gmd:dimension>
+			<gmd:dimension></gmd:dimension>
+			<gmd:illuminationElevationAngle>
+				<gco:Real>9.9</gco:Real>
+			</gmd:illuminationElevationAngle>
+			<gmd:illuminationAzimuthAngle>
+				<gco:Real>9.9</gco:Real>
+			</gmd:illuminationAzimuthAngle>
+			<gmd:imagingCondition>
+				<gmd:MD_ImagingConditionCode codeList="" codeListValue=""></gmd:MD_ImagingConditionCode>
+			</gmd:imagingCondition>
+			<gmd:imageQualityCode>
+				<gmd:RS_Identifier>
+					<gmd:code>
+						<gco:CharacterString>image quality code</gco:CharacterString>
+					</gmd:code>
+				</gmd:RS_Identifier>
+			</gmd:imageQualityCode>
+			<gmd:cloudCoverPercentage>
+				<gco:Real>9.9</gco:Real>
+			</gmd:cloudCoverPercentage>
+			<gmd:processingLevelCode>
+				<gmd:RS_Identifier>
+					<gmd:code>
+						<gco:CharacterString>processing level code</gco:CharacterString>
+					</gmd:code>
+				</gmd:RS_Identifier>
+			</gmd:processingLevelCode>
+			<gmd:compressionGenerationQuantity>
+				<gco:Integer>9</gco:Integer>
+			</gmd:compressionGenerationQuantity>
+			<gmd:triangulationIndicator>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:triangulationIndicator>
+			<gmd:radiometricCalibrationDataAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:radiometricCalibrationDataAvailability>
+			<gmd:cameraCalibrationInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:cameraCalibrationInformationAvailability>
+			<gmd:filmDistortionInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:filmDistortionInformationAvailability>
+			<gmd:lensDistortionInformationAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</gmd:lensDistortionInformationAvailability>
+			<gmi:rangeElementDescription></gmi:rangeElementDescription>
+			<gmi:rangeElementDescription></gmi:rangeElementDescription>
+		</gmi:MI_ImageDescription>
+	</gmd:contentInfo>
+</gmi:MI_Metadata>

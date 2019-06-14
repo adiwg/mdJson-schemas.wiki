@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdb:MD_Metadata 
 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
 xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
 xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
 xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
@@ -52,6 +51,9 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 					
 					<gex:geographicElement>
 						<gex:EX_GeographicBoundingBox>
+							<gex:extentTypeCode>
+								<gco:Boolean>true</gco:Boolean>
+							</gex:extentTypeCode>
 							<gex:westBoundLongitude>
 								<gco:Decimal>-170.0</gco:Decimal>
 							</gex:westBoundLongitude>

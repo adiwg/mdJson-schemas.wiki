@@ -26,108 +26,123 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 <mdb:contact></mdb:contact>
 <mdb:dateInfo></mdb:dateInfo>
 	
-	<mdb:identificationInfo>
-		<mri:MD_DataIdentification>
-			<mri:citation>
-				<cit:CI_Citation>
-					<!-- see citation -3.xml -->
-					<cit:title></cit:title>
-				</cit:CI_Citation>
-			</mri:citation>
-			<mri:abstract>
-				<gco:CharacterString>resouorce abstract</gco:CharacterString>
-			</mri:abstract>
-			<mri:purpose>
-				<gco:CharacterString>resource intended purpose text</gco:CharacterString>
-			</mri:purpose>
-			<mri:credit>
-				<gco:CharacterString>thanks Allison</gco:CharacterString>
-			</mri:credit>
-			<mri:credit></mri:credit>
-			<mri:status>
-				<mcc:MD_ProgressCode codeList="008" codeListValue="final"></mcc:MD_ProgressCode>
-			</mri:status>
-			<mri:status></mri:status>
-			<!-- see responsibleParty -3.xml -->
-			<mri:pointOfContact></mri:pointOfContact>
-			<mri:pointOfContact></mri:pointOfContact>
-			<mri:spatialRepresentationType>
-				<mcc:MD_SpatialRepresentationTypeCode codeList="002" codeListValue="grid"></mcc:MD_SpatialRepresentationTypeCode>
-			</mri:spatialRepresentationType>
-			<mri:spatialRepresentationType></mri:spatialRepresentationType>
+<mdb:identificationInfo>
+	<mri:MD_DataIdentification>
+		<mri:citation>
+			<cit:CI_Citation>
+				<!-- see citation -3.xml -->
+				<cit:title></cit:title>
+			</cit:CI_Citation>
+		</mri:citation>
+		<mri:abstract>
+			<gco:CharacterString>resouorce abstract</gco:CharacterString>
+		</mri:abstract>
+		<mri:purpose>
+			<gco:CharacterString>resource intended purpose text</gco:CharacterString>
+		</mri:purpose>
+		<mri:credit>
+			<gco:CharacterString>thanks Allison</gco:CharacterString>
+		</mri:credit>
+		<mri:credit></mri:credit>
+		<mri:status>
+			<mcc:MD_ProgressCode codeList="008" codeListValue="final"></mcc:MD_ProgressCode>
+		</mri:status>
+		<mri:status></mri:status>
+		<!-- see responsibleParty -3.xml -->
+		<mri:pointOfContact></mri:pointOfContact>
+		<mri:pointOfContact></mri:pointOfContact>
+		<mri:spatialRepresentationType>
+			<mcc:MD_SpatialRepresentationTypeCode codeList="002" codeListValue="grid"></mcc:MD_SpatialRepresentationTypeCode>
+		</mri:spatialRepresentationType>
+		<mri:spatialRepresentationType></mri:spatialRepresentationType>
+		<mri:spatialResolution>
 			<!-- see spatialReference -3.xml -->
-			<mri:spatialResolution></mri:spatialResolution>
-			<mri:spatialResolution></mri:spatialResolution>
-			<mri:temporalResolution>
-				<gco:TM_PeriodDuration>P3Y2M0DT0H0M0S</gco:TM_PeriodDuration>
-			</mri:temporalResolution>
-			<mri:temporalResolution></mri:temporalResolution>
-			<mri:topicCategory>
-				<mri:MD_TopicCategoryCode>boundaries</mri:MD_TopicCategoryCode>
-			</mri:topicCategory>
-			<mri:topicCategory></mri:topicCategory>
-			<!-- see extent -3.xml example -->
-			<mri:extent></mri:extent>
-			<mri:extent></mri:extent>
-			<!-- see associatedResource -3.xml -->
-			<mri:additionalDocumentation></mri:additionalDocumentation>
-			<mri:additionalDocumentation></mri:additionalDocumentation>
-			<mri:processingLevel></mri:processingLevel>
-			<!-- see maintenance -3.xml -->
-			<mri:resourceMaintenance></mri:resourceMaintenance>
-			<mri:resourceMaintenance></mri:resourceMaintenance>
-			<!-- see browseGraphic -3.xml -->
-			<mri:graphicOverview></mri:graphicOverview>
-			<mri:graphicOverview></mri:graphicOverview>
-			<!-- see MD_Format example in distribution -3.xml -->
-			<mri:resourceFormat></mri:resourceFormat>
-			<mri:resourceFormat></mri:resourceFormat>
-			<!-- see keywords -3.xml -->
-			<mri:descriptiveKeywords></mri:descriptiveKeywords>
-			<mri:descriptiveKeywords></mri:descriptiveKeywords>
-			<!-- see usage -3.xml -->
-			<mri:resourceSpecificUsage></mri:resourceSpecificUsage>
-			<mri:resourceSpecificUsage></mri:resourceSpecificUsage>
-			<!-- see securityConstraint -3.xml -->
-			<mri:resourceConstraints></mri:resourceConstraints>
-			<mri:resourceConstraints></mri:resourceConstraints>
-			<!-- see associatedResource -3.xml -->
-			<mri:associatedResource></mri:associatedResource>
-			<mri:associatedResource></mri:associatedResource>
-			<mri:defaultLocale>
-				<lan:PT_Locale>
-					<lan:language>
-						<lan:LanguageCode codeList="026" codeListValue="arp">Arapaho</lan:LanguageCode>
-					</lan:language>
-					<lan:country>
-						<lan:CountryCode codeList="016" codeListValue="ASM">American Samoa</lan:CountryCode>
-					</lan:country>
-					<lan:characterEncoding>
-						<lan:MD_CharacterSetCode codeList="81" codeListValue="ES2"></lan:MD_CharacterSetCode>
-					</lan:characterEncoding>
-				</lan:PT_Locale>
-			</mri:defaultLocale>
-			<mri:otherLocale>
-				<lan:PT_Locale>
-					<lan:language>
-						<lan:LanguageCode codeList="026" codeListValue="arp">Arapaho</lan:LanguageCode>
-					</lan:language>
-					<lan:country>
-						<lan:CountryCode codeList="016" codeListValue="ASM">American Samoa</lan:CountryCode>
-					</lan:country>
-					<lan:characterEncoding>
-						<lan:MD_CharacterSetCode codeList="81" codeListValue="ES2"></lan:MD_CharacterSetCode>
-					</lan:characterEncoding>
-				</lan:PT_Locale>
-			</mri:otherLocale>
-			<mri:otherLocale></mri:otherLocale>
-			<mri:environmentDescription>
-				<gco:CharacterString>environment description text</gco:CharacterString>
-			</mri:environmentDescription>
-			<mri:supplementalInformation>
-				<gco:CharacterString>supplemental information text</gco:CharacterString>
-			</mri:supplementalInformation>
-		</mri:MD_DataIdentification>
-	</mdb:identificationInfo>
+			<mri:MD_Resolution>
+				<mri:equivalentScale></mri:equivalentScale>
+			</mri:MD_Resolution>
+		</mri:spatialResolution>
+		<mri:spatialResolution></mri:spatialResolution>
+		<mri:temporalResolution>
+			<gco:TM_PeriodDuration>P3Y2M0DT0H0M0S</gco:TM_PeriodDuration>
+		</mri:temporalResolution>
+		<mri:temporalResolution></mri:temporalResolution>
+		<mri:topicCategory>
+			<mri:MD_TopicCategoryCode>boundaries</mri:MD_TopicCategoryCode>
+		</mri:topicCategory>
+		<mri:topicCategory></mri:topicCategory>
+		<!-- see extent -3.xml example -->
+		<mri:extent>
+			<gex:EX_Extent></gex:EX_Extent>
+		</mri:extent>
+		<mri:extent></mri:extent>
+		<!-- see associatedResource -3.xml -->
+		<mri:additionalDocumentation>
+			<cit:CI_Citation>
+				<cit:title></cit:title>
+			</cit:CI_Citation>
+		</mri:additionalDocumentation>
+		<mri:additionalDocumentation></mri:additionalDocumentation>
+		<mri:processingLevel></mri:processingLevel>
+		<!-- see maintenance -3.xml -->
+		<mri:resourceMaintenance></mri:resourceMaintenance>
+		<mri:resourceMaintenance></mri:resourceMaintenance>
+		<!-- see browseGraphic -3.xml -->
+		<mri:graphicOverview></mri:graphicOverview>
+		<mri:graphicOverview></mri:graphicOverview>
+		<!-- see MD_Format example in distribution -3.xml -->
+		<mri:resourceFormat></mri:resourceFormat>
+		<mri:resourceFormat></mri:resourceFormat>
+		<!-- see keywords -3.xml -->
+		<mri:descriptiveKeywords></mri:descriptiveKeywords>
+		<mri:descriptiveKeywords></mri:descriptiveKeywords>
+		<!-- see usage -3.xml -->
+		<mri:resourceSpecificUsage>
+			<mri:MD_Usage>
+				<mri:specificUsage></mri:specificUsage>
+				<mri:usageDateTime></mri:usageDateTime>
+			</mri:MD_Usage>
+		</mri:resourceSpecificUsage>
+		<mri:resourceSpecificUsage></mri:resourceSpecificUsage>
+		<!-- see securityConstraint -3.xml -->
+		<mri:resourceConstraints></mri:resourceConstraints>
+		<mri:resourceConstraints></mri:resourceConstraints>
+		<!-- see associatedResource -3.xml -->
+		<mri:associatedResource></mri:associatedResource>
+		<mri:associatedResource></mri:associatedResource>
+		<mri:defaultLocale>
+			<lan:PT_Locale>
+				<lan:language>
+					<lan:LanguageCode codeList="026" codeListValue="arp">Arapaho</lan:LanguageCode>
+				</lan:language>
+				<lan:country>
+					<lan:CountryCode codeList="016" codeListValue="ASM">American Samoa</lan:CountryCode>
+				</lan:country>
+				<lan:characterEncoding>
+					<lan:MD_CharacterSetCode codeList="81" codeListValue="ES2"></lan:MD_CharacterSetCode>
+				</lan:characterEncoding>
+			</lan:PT_Locale>
+		</mri:defaultLocale>
+		<mri:otherLocale>
+			<lan:PT_Locale>
+				<lan:language>
+					<lan:LanguageCode codeList="026" codeListValue="arp">Arapaho</lan:LanguageCode>
+				</lan:language>
+				<lan:country>
+					<lan:CountryCode codeList="016" codeListValue="ASM">American Samoa</lan:CountryCode>
+				</lan:country>
+				<lan:characterEncoding>
+					<lan:MD_CharacterSetCode codeList="81" codeListValue="ES2"></lan:MD_CharacterSetCode>
+				</lan:characterEncoding>
+			</lan:PT_Locale>
+		</mri:otherLocale>
+		<mri:otherLocale></mri:otherLocale>
+		<mri:environmentDescription>
+			<gco:CharacterString>environment description text</gco:CharacterString>
+		</mri:environmentDescription>
+		<mri:supplementalInformation>
+			<gco:CharacterString>supplemental information text</gco:CharacterString>
+		</mri:supplementalInformation>
+	</mri:MD_DataIdentification>
+</mdb:identificationInfo>
 	
 </mdb:MD_Metadata>

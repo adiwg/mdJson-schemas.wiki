@@ -17,14 +17,26 @@ xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
 xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
 xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
 xmlns:mmi="http://standards.iso.org/iso/19115/-3/mmi/1.0"
+xmlns:srv="http://standards.iso.org/iso/19115/-3/srv/2.0"
 xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
 xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
 xmlns:gml="http://www.opengis.net/gml/3.2"
 >
 	<mdb:metadataIdentifier>
 		<mcc:MD_Identifier>
-			<!-- see citation -3.xml for MD_Identifier example -->
-			<mcc:code></mcc:code>
+			<mcc:authority></mcc:authority>
+			<mcc:code>
+				<gco:CharacterString>authority code</gco:CharacterString>
+			</mcc:code>
+			<mcc:codeSpace>
+				<gco:CharacterString>authority namespace</gco:CharacterString>
+			</mcc:codeSpace>
+			<mcc:version>
+				<gco:CharacterString>authority version</gco:CharacterString>
+			</mcc:version>
+			<mcc:description>
+				<gco:CharacterString>authority description</gco:CharacterString>
+			</mcc:description>
 		</mcc:MD_Identifier>
 	</mdb:metadataIdentifier>
 	<mdb:defaultLocale>
@@ -42,8 +54,66 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 	</mdb:defaultLocale>
 	<mdb:parentMetadata>
 		<cit:CI_Citation>
-			<!-- see citation -3.xml for CI_Citation example -->
-			<cit:title></cit:title>
+			<cit:title>
+				<gco:CharacterString>citation title</gco:CharacterString>
+			</cit:title>
+			<cit:alternateTitle>
+				<gco:CharacterString>alternate title</gco:CharacterString>
+			</cit:alternateTitle>
+			<cit:alternateTitle></cit:alternateTitle>
+			<cit:date>
+				<cit:CI_Date>
+					<cit:date></cit:date>
+					<cit:dateType></cit:dateType>
+				</cit:CI_Date>
+			</cit:date>
+			<cit:date></cit:date>
+			<cit:edition>
+				<gco:CharacterString>citation edittion</gco:CharacterString>
+			</cit:edition>
+			<cit:editionDate>
+				<gco:DateTime>2019-03-13T00:00:00</gco:DateTime>
+			</cit:editionDate>
+			<cit:identifier>
+				<mcc:MD_Identifier>
+					<mcc:code></mcc:code>
+				</mcc:MD_Identifier>
+			</cit:identifier>
+			<cit:identifier></cit:identifier>
+			<cit:citedResponsibleParty>
+				<cit:CI_Responsibility>
+					<cit:role></cit:role>
+					<cit:party></cit:party>
+				</cit:CI_Responsibility>
+			</cit:citedResponsibleParty>
+			<cit:citedResponsibleParty></cit:citedResponsibleParty>
+			<cit:presentationForm>
+				<cit:CI_PresentationFormCode codeList="" codeListValue=""></cit:CI_PresentationFormCode>
+			</cit:presentationForm>
+			<cit:presentationForm></cit:presentationForm>
+			<cit:series></cit:series>
+			<cit:otherCitationDetails>
+				<gco:CharacterString>other citation details</gco:CharacterString>
+			</cit:otherCitationDetails>
+			<cit:otherCitationDetails></cit:otherCitationDetails>
+			<cit:ISBN>
+				<gco:CharacterString>ISBN number</gco:CharacterString>
+			</cit:ISBN>
+			<cit:ISSN>
+				<gco:CharacterString>ISSN number</gco:CharacterString>
+			</cit:ISSN>
+			<cit:onlineResource>
+				<cit:CI_OnlineResource>
+					<cit:linkage></cit:linkage>
+				</cit:CI_OnlineResource>
+			</cit:onlineResource>
+			<cit:onlineResource></cit:onlineResource>
+			<cit:graphic>
+				<mcc:MD_BrowseGraphic>
+					<mcc:fileName></mcc:fileName>
+				</mcc:MD_BrowseGraphic>
+			</cit:graphic>
+			<cit:graphic></cit:graphic>
 		</cit:CI_Citation>
 	</mdb:parentMetadata>
 	<mdb:metadataScope>
@@ -73,10 +143,12 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 		</cit:CI_Date>
 	</mdb:dateInfo>
 	<mdb:dateInfo></mdb:dateInfo>
-	<!-- the following to be auto entered by mdTranslator
+	<!-- the following to be auto entered by mdTranslator	-->
 	<mdb:metadataStandard></mdb:metadataStandard>
+	<mdb:metadataStandard></mdb:metadataStandard>
+	<!-- the following to be auto entered by mdTranslator	-->
 	<mdb:metadataProfile></mdb:metadataProfile>
-	-->
+	<mdb:metadataProfile></mdb:metadataProfile>
 	<mdb:alternativeMetadataReference>
 		<cit:CI_Citation>
 			<!-- see citation -3.xml for CI_Citation example -->
@@ -105,9 +177,12 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 		</cit:CI_OnlineResource>
 	</mdb:metadataLinkage>
 	<mdb:metadataLinkage></mdb:metadataLinkage>
+	<mdb:spatialRepresentationInfo>
+		<!-- see spatialRepresentation -3.xml -->
+	</mdb:spatialRepresentationInfo>
+	<mdb:spatialRepresentationInfo></mdb:spatialRepresentationInfo>
 	<mdb:referenceSystemInfo>
-		<!-- see spatialReference -3.xml for MD_ReferenceSystem example -->
-		<mrs:MD_ReferenceSystem></mrs:MD_ReferenceSystem>
+		<!-- see spatialReference -->
 	</mdb:referenceSystemInfo>
 	<mdb:referenceSystemInfo></mdb:referenceSystemInfo>
 	<!-- not supporting metadataExtension until taxonomy XSD complete
@@ -139,16 +214,19 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 	<mdb:portrayalCatalogueInfo></mdb:portrayalCatalogueInfo>
 	<mdb:portrayalCatalogueInfo></mdb:portrayalCatalogueInfo>
 	-->
-	<!-- not supporting metadataConstraints 
+	<mdb:metadataConstraints>
+		<!-- see useConstraint -3.xml -->
+		<!-- see legalConstraint -3.xml -->
+		<!-- see securityConstraint -3.xml -->
+	</mdb:metadataConstraints>
 	<mdb:metadataConstraints></mdb:metadataConstraints>
-	<mdb:metadataConstraints></mdb:metadataConstraints>
-	-->
 	<!-- not supporting applicationSchema 
 	<mdb:applicationSchemaInfo></mdb:applicationSchemaInfo>
 	<mdb:applicationSchemaInfo></mdb:applicationSchemaInfo>
 	-->
-	<!-- see maintenance -3.xml for MD_MaintenanceInformation -->
-	<mdb:metadataMaintenance></mdb:metadataMaintenance>
+	<mdb:metadataMaintenance>
+		<!-- see maintenance -3.xml for MD_MaintenanceInformation -->
+	</mdb:metadataMaintenance>
 	<!-- not supporting acquisitionInformation 
 	<mdb:acquisitionInformation></mdb:acquisitionInformation>
 	<mdb:acquisitionInformation></mdb:acquisitionInformation>

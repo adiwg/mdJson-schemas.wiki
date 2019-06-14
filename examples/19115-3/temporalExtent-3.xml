@@ -196,7 +196,7 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 									<gml:relatedTime></gml:relatedTime>
 									<gml:beginPosition>2010-03-15T00:00:00</gml:beginPosition>
 									<gml:endPosition>2010-11-30T00:00:00</gml:endPosition>
-									<gml:timeInterval unit="minute">5</gml:timeInterval>
+									<gml:timeInterval unit="minute">5.6</gml:timeInterval>
 								</gml:TimePeriod>
 							</gex:extent>
 						</gex:EX_TemporalExtent>

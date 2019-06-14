@@ -115,13 +115,11 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 									<mrd:mediumNote>
 										<gco:CharacterString>description of limitations or requirements</gco:CharacterString>
 									</mrd:mediumNote>
-									<!-- not supporting in mdJson 2.0 
 									<mrd:identifier>
 										<mcc:MD_Identifier>
 											<mcc:code></mcc:code>
 										</mcc:MD_Identifier>
 									</mrd:identifier>
-									-->
 								</mrd:MD_Medium>
 							</mrd:offLine>
 							<mrd:offLine></mrd:offLine>
@@ -142,17 +140,24 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 										<gco:CharacterString></gco:CharacterString>
 									</mrd:amendmentNumber>
 									-->
+									<mrd:amendmentNumber>
+										<gco:CharacterString></gco:CharacterString>
+									</mrd:amendmentNumber>
 									<mrd:fileDecompressionTechnique>
 										<gco:CharacterString>Zip7</gco:CharacterString>
 									</mrd:fileDecompressionTechnique>
 									<!-- not supporting MD_Medium within MD_Format -->
-									<!-- see MD_DigitalTransferOptions > offline 
+									<mrd:medium>
+										<mrd:MD_Medium></mrd:MD_Medium>
+									</mrd:medium>
 									<mrd:medium></mrd:medium>
-									<mrd:medium></mrd:medium>
-									-->
-									<!-- not supporting in mdJson 2.0
+									<!-- not supporting MD_Distributor within MD_Format -->
+									<mrd:formatDistributor>
+										<mrd:MD_Distributor>
+											<mrd:distributorContact></mrd:distributorContact>
+										</mrd:MD_Distributor>
+									</mrd:formatDistributor>
 									<mrd:formatDistributor></mrd:formatDistributor>
-									-->
 								</mrd:MD_Format>
 							</mrd:distributionFormat>
 							<mrd:distributionFormat></mrd:distributionFormat>

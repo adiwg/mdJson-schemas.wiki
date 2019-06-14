@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- core gmi based instance document ISO 19115-2 -->
+<!-- metadata file constructed using ADIwg mdTranslator -->
+<!-- mdTranslator software is an open-source project of the Alaska Data Integration working group (ADIwg) -->
+<!-- Alaska Data Integration working group is not responsible for the content of this metadata record -->
+<!-- mdTranslator and other metadata tools available at https://github.com/adiwg -->
+<!-- metadata record generated 2015-07-14 11:45:01 -0800 -->
+<gmi:MI_Metadata 
+	xmlns:gmi="http://www.isotc211.org/2005/gmi" 
+	xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+	xmlns:gco="http://www.isotc211.org/2005/gco" 
+	xmlns:gml="http://www.opengis.net/gml/3.2" 
+	xmlns:gsr="http://www.isotc211.org/2005/gsr" 
+	xmlns:gss="http://www.isotc211.org/2005/gss"
+	xmlns:gst="http://www.isotc211.org/2005/gst" 
+	xmlns:gmx="http://www.isotc211.org/2005/gmx" 
+	xmlns:gfc="http://www.isotc211.org/2005/gfc" 
+	xmlns:srv="http://www.isotc211.org/2005/srv" 
+	xmlns:xlink="http://www.w3.org/1999/xlink" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://www.isotc211.org/2005/gmi C:\Users\StanSmith\Projects\ISO\19115\NOAA\schema.xsd">
+	<gmd:contact></gmd:contact>
+	<gmd:dateStamp></gmd:dateStamp>
+	<gmd:identificationInfo>
+		<gmd:MD_DataIdentification>
+			<gmd:citation></gmd:citation>
+			<gmd:abstract></gmd:abstract>
+			<gmd:language></gmd:language>
+		</gmd:MD_DataIdentification>
+	</gmd:identificationInfo>
+	<gmd:distributionInfo>
+		<gmd:MD_Distribution>
+			<gmd:distributor>
+				<gmd:MD_Distributor>
+					<gmd:distributorContact>
+						<gmd:CI_ResponsibleParty>
+							<gmd:organisationName>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:organisationName>
+							<gmd:role>
+								<gmd:CI_RoleCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#CI_RoleCode" codeListValue="custodian" codeSpace="002"/>
+							</gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</gmd:distributorContact>
+					<gmd:distributionOrderProcess>
+						<gmd:MD_StandardOrderProcess>
+							<gmd:fees>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:fees>
+							<gmd:plannedAvailableDateTime>
+								<gco:DateTime>2016-12-07T12:00:00</gco:DateTime>
+							</gmd:plannedAvailableDateTime>
+							<gmd:orderingInstructions>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:orderingInstructions>
+							<gmd:turnaround>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:turnaround>
+						</gmd:MD_StandardOrderProcess>
+					</gmd:distributionOrderProcess>
+					<gmd:distributionOrderProcess></gmd:distributionOrderProcess>
+					<gmd:distributorFormat>
+						<gmd:MD_Format>
+							<gmd:name>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:name>
+							<gmd:version>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:version>
+							<gmd:amendmentNumber>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:amendmentNumber>
+							<gmd:fileDecompressionTechnique>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:fileDecompressionTechnique>
+						</gmd:MD_Format>
+					</gmd:distributorFormat>
+					<gmd:distributorFormat></gmd:distributorFormat>
+					<gmd:distributorTransferOptions>
+						<gmd:MD_DigitalTransferOptions>
+							<gmd:unitsOfDistribution>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:unitsOfDistribution>
+							<gmd:transferSize>
+								<gco:Real>9.9</gco:Real>
+							</gmd:transferSize>
+							<gmd:onLine>
+								<gmd:CI_OnlineResource>
+									<gmd:linkage></gmd:linkage>
+								</gmd:CI_OnlineResource>
+							</gmd:onLine>
+							<gmd:onLine></gmd:onLine>
+							<gmd:offLine>
+								<gmd:MD_Medium>
+									<gmd:density>
+										<gco:Real>9.9</gco:Real>
+									</gmd:density>
+									<gmd:densityUnits>
+										<gco:CharacterString></gco:CharacterString>
+									</gmd:densityUnits>
+									<gmd:volumes>
+										<gco:Integer>9</gco:Integer>
+									</gmd:volumes>
+									<gmd:mediumFormat>
+										<gmd:MD_MediumFormatCode codeList="" codeListValue="002">tar</gmd:MD_MediumFormatCode>
+									</gmd:mediumFormat>
+									<gmd:mediumFormat></gmd:mediumFormat>
+									<gmd:mediumNote>
+										<gco:CharacterString></gco:CharacterString>
+									</gmd:mediumNote>
+								</gmd:MD_Medium>
+							</gmd:offLine>
+						</gmd:MD_DigitalTransferOptions>
+					</gmd:distributorTransferOptions>
+					<gmd:distributorTransferOptions></gmd:distributorTransferOptions>
+				</gmd:MD_Distributor>
+			</gmd:distributor>
+			<gmd:distributor></gmd:distributor>
+		</gmd:MD_Distribution>
+	</gmd:distributionInfo>
+</gmi:MI_Metadata>

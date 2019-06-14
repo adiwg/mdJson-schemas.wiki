@@ -21,29 +21,32 @@ xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
 xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
 xmlns:gml="http://www.opengis.net/gml/3.2"
 >
-
-<mdb:metadataIdentifier></mdb:metadataIdentifier>
-<mdb:contact></mdb:contact>
-<mdb:dateInfo></mdb:dateInfo>
 	
+	<mdb:metadataIdentifier></mdb:metadataIdentifier>
+	<mdb:contact></mdb:contact>
+	<mdb:dateInfo></mdb:dateInfo>
+		
 	<mdb:identificationInfo>
 		<mri:MD_DataIdentification>
 			<mri:citation></mri:citation>
 			<mri:abstract></mri:abstract>
-
+	
 			<mri:resourceSpecificUsage>
 				<mri:MD_Usage>
 					<mri:specificUsage>
 						<gco:CharacterString>resource specific usage text</gco:CharacterString>
 					</mri:specificUsage>
-					<!-- not supporting usageDateTime
 					<mri:usageDateTime>
 						<gml:TimeInstant gml:id="time001">
 							<gml:timePosition></gml:timePosition>
 						</gml:TimeInstant>
 					</mri:usageDateTime>
-					<mri:usageDateTime></mri:usageDateTime>
-					-->
+					<mri:usageDateTime>
+						<gml:TimePeriod gml:id="time002">
+							<gml:beginPosition></gml:beginPosition>
+							<gml:endPosition></gml:endPosition>
+						</gml:TimePeriod>
+					</mri:usageDateTime>
 					<mri:userDeterminedLimitations>
 						<gco:CharacterString>user determined limitation</gco:CharacterString>
 					</mri:userDeterminedLimitations>
@@ -54,21 +57,17 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 						<gco:CharacterString>response to user limitation</gco:CharacterString>
 					</mri:response>
 					<mri:response></mri:response>
-					<!-- not supporting additionalDocumentation 
 					<mri:additionalDocumentation></mri:additionalDocumentation>
 					<mri:additionalDocumentation></mri:additionalDocumentation>
-					-->
-					<!-- not supporting identifiedIssues
 					<mri:identifiedIssues>
 						<cit:CI_Citation>
 							<cit:title></cit:title>
 						</cit:CI_Citation>
 					</mri:identifiedIssues>
-					-->
 				</mri:MD_Usage>
 			</mri:resourceSpecificUsage>
 			<mri:resourceSpecificUsage></mri:resourceSpecificUsage>
-
+	
 		</mri:MD_DataIdentification>
 	</mdb:identificationInfo>
 	

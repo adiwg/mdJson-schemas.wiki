@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- core gmi based instance document ISO 19115-2 -->
+<!-- metadata file constructed using ADIwg mdTranslator -->
+<!-- mdTranslator software is an open-source project of the Alaska Data Integration working group (ADIwg) -->
+<!-- Alaska Data Integration working group is not responsible for the content of this metadata record -->
+<!-- mdTranslator and other metadata tools available at https://github.com/adiwg -->
+<!-- metadata record generated 2015-07-14 11:45:01 -0800 -->
+<gmi:MI_Metadata 
+	xmlns:gmi="http://www.isotc211.org/2005/gmi" 
+	xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+	xmlns:gco="http://www.isotc211.org/2005/gco" 
+	xmlns:gml="http://www.opengis.net/gml/3.2" 
+	xmlns:gsr="http://www.isotc211.org/2005/gsr" 
+	xmlns:gss="http://www.isotc211.org/2005/gss"
+	xmlns:gst="http://www.isotc211.org/2005/gst" 
+	xmlns:gmx="http://www.isotc211.org/2005/gmx" 
+	xmlns:gfc="http://www.isotc211.org/2005/gfc" 
+	xmlns:srv="http://www.isotc211.org/2005/srv" 
+	xmlns:xlink="http://www.w3.org/1999/xlink" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://www.isotc211.org/2005/gmi C:\Users\StanSmith\Projects\ISO\19115\NOAA\schema.xsd">
+	<gmd:contact></gmd:contact>
+	<gmd:dateStamp>
+		<gco:Date>2014-02-28</gco:Date>
+	</gmd:dateStamp>
+	<gmd:identificationInfo>
+		<gmd:MD_DataIdentification>
+			<gmd:citation>
+				<gmd:CI_Citation>
+					<gmd:title>
+						<gco:CharacterString>citation title</gco:CharacterString>
+					</gmd:title>
+					<gmd:alternateTitle>
+						<gco:CharacterString>alternate title 0</gco:CharacterString>
+					</gmd:alternateTitle>
+					<gmd:alternateTitle>
+						<gco:CharacterString>alternate title 1</gco:CharacterString>
+					</gmd:alternateTitle>
+					<gmd:date>
+						<gmd:CI_Date>
+							<gmd:date>
+								<gco:Date>2012-12-21</gco:Date>
+							</gmd:date>
+							<gmd:dateType>
+								<gmd:CI_DateTypeCode codeList="http://mdtranslator.adiwg.org/api/codelists?format=xml#CI_DateTypeCode" codeListValue="revision" codeSpace="003"/>
+							</gmd:dateType>
+						</gmd:CI_Date>
+					</gmd:date>
+					<gmd:date></gmd:date>
+					<gmd:edition>
+						<gco:CharacterString></gco:CharacterString>
+					</gmd:edition>
+					<gmd:identifier>
+						<gmd:MD_Identifier>
+							<gmd:authority>
+								<gmd:CI_Citation>
+									<gmd:title></gmd:title>
+									<gmd:date></gmd:date>
+								</gmd:CI_Citation>
+							</gmd:authority>
+							<gmd:code>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:code>
+						</gmd:MD_Identifier>
+					</gmd:identifier>
+					<gmd:identifier>
+						<gmd:RS_Identifier>
+							<gmd:authority>
+								<gmd:CI_Citation>
+									<gmd:title></gmd:title>
+									<gmd:date></gmd:date>
+								</gmd:CI_Citation>
+							</gmd:authority>
+							<gmd:code></gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:codeSpace>
+							<gmd:version>
+								<gco:CharacterString></gco:CharacterString>
+							</gmd:version>
+						</gmd:RS_Identifier>
+					</gmd:identifier>
+					<gmd:citedResponsibleParty></gmd:citedResponsibleParty>
+					<gmd:citedResponsibleParty></gmd:citedResponsibleParty>
+					<gmd:presentationForm>
+						<gmd:CI_PresentationFormCode codeList="" codeListValue=""></gmd:CI_PresentationFormCode>
+					</gmd:presentationForm>
+					<gmd:presentationForm></gmd:presentationForm>
+					<gmd:series>
+						<gmd:CI_Series>
+							<gmd:name>
+								<gco:CharacterString>series name</gco:CharacterString>
+							</gmd:name>
+							<gmd:issueIdentification>
+								<gco:CharacterString>series issue identification</gco:CharacterString>
+							</gmd:issueIdentification>
+							<gmd:page>
+								<gco:CharacterString>series page 00</gco:CharacterString>
+							</gmd:page>
+						</gmd:CI_Series>
+					</gmd:series>
+					<gmd:otherCitationDetails>
+						<gco:CharacterString>other citation details</gco:CharacterString>
+					</gmd:otherCitationDetails>
+					<gmd:ISBN>
+						<gco:CharacterString></gco:CharacterString>
+					</gmd:ISBN>
+					<gmd:ISSN>
+						<gco:CharacterString></gco:CharacterString>
+					</gmd:ISSN>
+				</gmd:CI_Citation>
+			</gmd:citation>
+			<gmd:abstract>
+				<gco:CharacterString>Abstract</gco:CharacterString>
+			</gmd:abstract>
+			<gmd:purpose></gmd:purpose>
+			<gmd:credit></gmd:credit>
+			<gmd:credit></gmd:credit>
+			<gmd:status></gmd:status>
+			<gmd:status></gmd:status>
+			<gmd:pointOfContact></gmd:pointOfContact>
+			<gmd:pointOfContact></gmd:pointOfContact>
+			<gmd:resourceMaintenance></gmd:resourceMaintenance>
+			<gmd:resourceMaintenance></gmd:resourceMaintenance>
+			<gmd:graphicOverview>
+				<gmd:MD_BrowseGraphic>
+					<gmd:fileName>
+						<gco:CharacterString>file name</gco:CharacterString>
+					</gmd:fileName>
+					<gmd:fileDescription>
+						<gco:CharacterString>file description</gco:CharacterString>
+					</gmd:fileDescription>
+					<gmd:fileType>
+						<gco:CharacterString>file type</gco:CharacterString>
+					</gmd:fileType>
+				</gmd:MD_BrowseGraphic>
+			</gmd:graphicOverview>
+			<gmd:graphicOverview></gmd:graphicOverview>
+			<gmd:resourceFormat></gmd:resourceFormat>
+			<gmd:resourceFormat></gmd:resourceFormat>
+			<gmd:descriptiveKeywords>
+				<gmd:MD_Keywords>
+					<gmd:keyword>
+						<gco:CharacterString></gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword></gmd:keyword>
+					<gmd:type>
+						<gmd:MD_KeywordTypeCode codeList="" codeListValue=""></gmd:MD_KeywordTypeCode>
+					</gmd:type>
+					<gmd:thesaurusName>
+						<gmd:CI_Citation>
+							<gmd:title></gmd:title>
+							<gmd:date></gmd:date>
+						</gmd:CI_Citation>
+					</gmd:thesaurusName>
+				</gmd:MD_Keywords>
+			</gmd:descriptiveKeywords>
+			<gmd:descriptiveKeywords></gmd:descriptiveKeywords>
+			<gmd:resourceSpecificUsage>
+				<gmd:MD_Usage>
+					<gmd:specificUsage>
+						<gco:CharacterString></gco:CharacterString>
+					</gmd:specificUsage>
+					<gmd:usageDateTime></gmd:usageDateTime>
+					<gmd:userDeterminedLimitations></gmd:userDeterminedLimitations>
+					<gmd:userContactInfo>
+						<gmd:CI_ResponsibleParty>
+							<gmd:role></gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</gmd:userContactInfo>
+					<gmd:userContactInfo></gmd:userContactInfo>
+				</gmd:MD_Usage>
+			</gmd:resourceSpecificUsage>
+			<gmd:resourceSpecificUsage></gmd:resourceSpecificUsage>
+			<gmd:resourceConstraints></gmd:resourceConstraints>
+			<gmd:resourceConstraints></gmd:resourceConstraints>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetName>
+						<gmd:CI_Citation>
+							<gmd:title></gmd:title>
+							<gmd:date></gmd:date>
+						</gmd:CI_Citation>
+					</gmd:aggregateDataSetName>
+					<gmd:aggregateDataSetIdentifier></gmd:aggregateDataSetIdentifier>
+					<gmd:associationType></gmd:associationType>
+					<gmd:initiativeType></gmd:initiativeType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo></gmd:aggregationInfo>
+			<gmd:taxonomy></gmd:taxonomy>
+			<gmd:spatialRepresentationType></gmd:spatialRepresentationType>
+			<gmd:spatialRepresentationType></gmd:spatialRepresentationType>
+			<gmd:spatialResolution>
+				<gmd:MD_Resolution>
+					<gmd:equivalentScale>
+						<gmd:MD_RepresentativeFraction>
+							<gmd:denominator>
+								<gco:Integer>9</gco:Integer>
+							</gmd:denominator>
+						</gmd:MD_RepresentativeFraction>
+					</gmd:equivalentScale>
+				</gmd:MD_Resolution>
+			</gmd:spatialResolution>
+			<gmd:spatialResolution>
+				<gmd:MD_Resolution>
+					<gmd:distance>
+						<gco:Distance uom="uom">9.9</gco:Distance>
+					</gmd:distance>
+				</gmd:MD_Resolution>
+			</gmd:spatialResolution>
+			<gmd:spatialResolution></gmd:spatialResolution>
+			<gmd:language>
+				<gco:CharacterString>eng; USA</gco:CharacterString>
+			</gmd:language>
+			<gmd:language></gmd:language>
+			<gmd:characterSet></gmd:characterSet>
+			<gmd:characterSet></gmd:characterSet>
+			<gmd:topicCategory>
+				<gmd:MD_TopicCategoryCode>biota</gmd:MD_TopicCategoryCode>
+			</gmd:topicCategory>
+			<gmd:topicCategory></gmd:topicCategory>
+			<gmd:environmentDescription></gmd:environmentDescription>
+			<gmd:extent></gmd:extent>
+			<gmd:extent></gmd:extent>
+			<gmd:supplementalInformation></gmd:supplementalInformation>
+		</gmd:MD_DataIdentification>
+	</gmd:identificationInfo>
+</gmi:MI_Metadata>

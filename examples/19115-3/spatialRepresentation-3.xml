@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdb:MD_Metadata 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd"
+xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
+xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0"
+xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0"
+xmlns:lan="http://standards.iso.org/iso/19115/-3/lan/1.0" 
+xmlns:cit="http://standards.iso.org/iso/19115/-3/cit/1.0" 
+xmlns:gex="http://standards.iso.org/iso/19115/-3/gex/1.0" 
+xmlns:mco="http://standards.iso.org/iso/19115/-3/mco/1.0" 
+xmlns:mri="http://standards.iso.org/iso/19115/-3/mri/1.0" 
+xmlns:mrc="http://standards.iso.org/iso/19115/-3/mrc/1.0" 
+xmlns:mrd="http://standards.iso.org/iso/19115/-3/mrd/1.0" 
+xmlns:mda="http://standards.iso.org/iso/19115/-3/mda/1.0"
+xmlns:mrl="http://standards.iso.org/iso/19115/-3/mrl/1.0"
+xmlns:mrs="http://standards.iso.org/iso/19115/-3/mrs/1.0"
+xmlns:msr="http://standards.iso.org/iso/19115/-3/msr/1.0"
+xmlns:gml="http://www.opengis.net/gml/3.2"
+>
+	<mdb:metadataIdentifier/>
+	<mdb:contact gco:nilReason="inapplicable"/>
+	<mdb:dateInfo gco:nilReason="inapplicable"/>
+		
+	<!-- Spatial Representation (gridInfo in mdJson 1.0 -->
+	<!-- Grid Spatial Representation -->
+	<mdb:spatialRepresentationInfo>
+		<msr:MD_GridSpatialRepresentation>
+			<msr:numberOfDimensions>
+				<gco:Integer>2</gco:Integer>
+			</msr:numberOfDimensions>
+			<msr:axisDimensionProperties>
+				<msr:MD_Dimension>
+					<msr:dimensionName>
+						<msr:MD_DimensionNameTypeCode codeList="001" codeListValue="row"></msr:MD_DimensionNameTypeCode>
+					</msr:dimensionName>
+					<msr:dimensionSize>
+						<gco:Integer>120</gco:Integer>
+					</msr:dimensionSize>
+					<msr:resolution>
+						<gco:Length uom="meter">90</gco:Length>
+					</msr:resolution>
+					<msr:dimensionTitle>
+						<gco:CharacterString>Title of Y Axis</gco:CharacterString>
+					</msr:dimensionTitle>
+					<msr:dimensionDescription>
+						<gco:CharacterString>Description of Y axis</gco:CharacterString>
+					</msr:dimensionDescription>
+				</msr:MD_Dimension>
+			</msr:axisDimensionProperties>
+			<msr:axisDimensionProperties>
+				<msr:MD_Dimension>
+					<msr:dimensionName>
+						<msr:MD_DimensionNameTypeCode codeList="002" codeListValue="column"></msr:MD_DimensionNameTypeCode>
+					</msr:dimensionName>
+					<msr:dimensionSize>
+						<gco:Integer>240</gco:Integer>
+					</msr:dimensionSize>
+					<msr:resolution>
+						<gco:Length uom="meter">90</gco:Length>
+					</msr:resolution>
+					<msr:dimensionTitle>
+						<gco:CharacterString>Title of X Axis</gco:CharacterString>
+					</msr:dimensionTitle>
+					<msr:dimensionDescription>
+						<gco:CharacterString>Description of X axis</gco:CharacterString>
+					</msr:dimensionDescription>
+				</msr:MD_Dimension>
+			</msr:axisDimensionProperties>
+			<msr:cellGeometry>
+				<msr:MD_CellGeometryCode codeList="002" codeListValue="area"></msr:MD_CellGeometryCode>
+			</msr:cellGeometry>
+			<msr:transformationParameterAvailability>
+				<gco:Boolean>false</gco:Boolean>
+			</msr:transformationParameterAvailability>
+		</msr:MD_GridSpatialRepresentation>
+	</mdb:spatialRepresentationInfo>
+	
+	<!-- Vector Spatial Representation -->
+	<mdb:spatialRepresentationInfo>
+		<msr:MD_VectorSpatialRepresentation>
+			<msr:topologyLevel>
+				<msr:MD_TopologyLevelCode codeList="005" codeListValue="fullSurfaceGraph"></msr:MD_TopologyLevelCode>
+			</msr:topologyLevel>
+			<msr:geometricObjects>
+				<msr:MD_GeometricObjects>
+					<msr:geometricObjectType>
+						<msr:MD_GeometricObjectTypeCode codeList="003" codeListValue="curve"></msr:MD_GeometricObjectTypeCode>
+					</msr:geometricObjectType>
+					<msr:geometricObjectCount>
+						<gco:Integer>3687</gco:Integer>
+					</msr:geometricObjectCount>
+				</msr:MD_GeometricObjects>
+			</msr:geometricObjects>
+			<msr:geometricObjects></msr:geometricObjects>
+		</msr:MD_VectorSpatialRepresentation>
+	</mdb:spatialRepresentationInfo>
+	
+	<!-- Georectified Grid Spatial Representation -->
+	<mdb:spatialRepresentationInfo>
+		<msr:MD_Georectified>
+			<msr:numberOfDimensions>
+				<gco:Integer>3</gco:Integer>
+			</msr:numberOfDimensions>
+			<!-- see above Grid Spatial Representation for axisDimensionProperty, cellGeometry, transformationParameterAvailability example -->
+			<msr:axisDimensionProperties></msr:axisDimensionProperties>
+			<msr:axisDimensionProperties></msr:axisDimensionProperties>
+			<msr:cellGeometry></msr:cellGeometry>
+			<msr:transformationParameterAvailability></msr:transformationParameterAvailability>
+			<msr:checkPointAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</msr:checkPointAvailability>
+			<msr:checkPointDescription>
+				<gco:CharacterString>Description of checkPoint</gco:CharacterString>
+			</msr:checkPointDescription>
+			<msr:cornerPoints>
+				<gml:Point gml:id="point_011" srsDimension="3" srsName="EPSG:4326">
+					<gml:coordinates>-160.111, 45.678, 90</gml:coordinates>
+				</gml:Point>
+			</msr:cornerPoints>
+			<msr:cornerPoints>
+				<gml:Point gml:id="point_013" srsDimension="3" srsName="EPSG:4326">
+					<gml:coordinates>-160.333, 45.678, 500</gml:coordinates>
+				</gml:Point>
+			</msr:cornerPoints>
+			<msr:centrePoint>
+				<gml:Point gml:id="point_018" srsDimension="3" srsName="EPSG:4326">
+					<gml:coordinates>-160.333, 45.678, 500</gml:coordinates>
+				</gml:Point>
+			</msr:centrePoint>
+			<msr:pointInPixel>
+				<msr:MD_PixelOrientationCode>lowerLeft</msr:MD_PixelOrientationCode>
+			</msr:pointInPixel>
+			<msr:transformationDimensionDescription>
+				<gco:CharacterString>General description of the transformation</gco:CharacterString>
+			</msr:transformationDimensionDescription>
+			<msr:transformationDimensionMapping>
+				<gco:CharacterString>Information about which grid axes are the spatial (map) axes</gco:CharacterString>
+			</msr:transformationDimensionMapping>
+		</msr:MD_Georectified>
+	</mdb:spatialRepresentationInfo>
+	
+	<!-- Georeferenceable Grid Spatial Representation -->
+	<mdb:spatialRepresentationInfo>
+		<msr:MD_Georeferenceable>
+			<msr:numberOfDimensions>
+				<gco:Integer>3</gco:Integer>
+			</msr:numberOfDimensions>
+			<!-- see above Grid Spatial Representation for axisDimensionProperty, cellGeometry, transformationParameterAvailability example -->
+			<msr:axisDimensionProperties></msr:axisDimensionProperties>
+			<msr:axisDimensionProperties></msr:axisDimensionProperties>
+			<msr:cellGeometry></msr:cellGeometry>
+			<msr:transformationParameterAvailability></msr:transformationParameterAvailability>
+			<msr:controlPointAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</msr:controlPointAvailability>
+			<msr:orientationParameterAvailability>
+				<gco:Boolean>true</gco:Boolean>
+			</msr:orientationParameterAvailability>
+			<msr:orientationParameterDescription>
+				<gco:CharacterString>Description of orientation parameter if available</gco:CharacterString>
+			</msr:orientationParameterDescription>
+			<msr:georeferencedParameters>
+				<gco:Record>
+					<gco:CharacterString>Description of georeferenced parameter</gco:CharacterString>
+				</gco:Record>
+			</msr:georeferencedParameters>
+			<msr:parameterCitation>
+				<!-- see authority -3.xml example for CI_Citation example -->
+				<cit:CI_Citation>
+					<cit:title></cit:title>
+				</cit:CI_Citation>
+			</msr:parameterCitation>
+			<msr:parameterCitation></msr:parameterCitation>
+		</msr:MD_Georeferenceable>
+	</mdb:spatialRepresentationInfo>
+	
+	<mdb:identificationInfo>
+		<mri:MD_DataIdentification>
+			<mri:citation></mri:citation>
+			<mri:abstract></mri:abstract>
+			
+			<!-- Spatial Representation Type -->
+			<mri:spatialRepresentationType>
+				<mcc:MD_SpatialRepresentationTypeCode codeList="003" codeListValue="textTable"></mcc:MD_SpatialRepresentationTypeCode>
+			</mri:spatialRepresentationType>
+			<mri:spatialRepresentationType></mri:spatialRepresentationType>
+			
+		</mri:MD_DataIdentification>
+	</mdb:identificationInfo>
+</mdb:MD_Metadata>

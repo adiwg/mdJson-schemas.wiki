@@ -21,6 +21,7 @@ xmlns:gfc="http://standards.iso.org/iso/19110/gfc/1.1"
 xmlns:fcc="http://standards.iso.org/iso/19110/fcc/1.0"
 xmlns:gml="http://www.opengis.net/gml/3.2"
 >
+        
 	<mdb:metadataIdentifier/>
 	<mdb:contact gco:nilReason="inapplicable"/>
 	<mdb:dateInfo gco:nilReason="inapplicable"/>
@@ -36,7 +37,7 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 	<mdb:contentInfo>
 		<mrc:MD_CoverageDescription>
 			<mrc:attributeDescription>
-				<gco:RecordType>composit of "coverageName; coverageDescription" of mdJson "coverageInfo"</gco:RecordType>
+				<gco:RecordType>composit of "coverageName; coverageDescription" of mdJson coverageInfo</gco:RecordType>
 			</mrc:attributeDescription>
 			<mrc:processingLevelCode>
 				<mcc:MD_Identifier>
@@ -109,44 +110,15 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 							<mrc:description></mrc:description>
 							<mrc:name></mrc:name>
 							-->
-							<mrc:maxValue>
-								<gco:Real>626.3</gco:Real>
-							</mrc:maxValue>
-							<mrc:minValue>
-								<gco:Real>658.2</gco:Real>
-							</mrc:minValue>
-							<mrc:units>
-								<gml:ConventionalUnit gml:id="unit001">
-									 <gml:identifier codeSpace="http://www.bipm.org/en/si/">meter</gml:identifier>
-									 <gml:name>nanometer</gml:name>
-									 <gml:catalogSymbol>nm</gml:catalogSymbol>
-									 <gml:conversionToPreferredUnit uom="meter">
-										<gml:factor>1.0e-09</gml:factor>
-									 </gml:conversionToPreferredUnit>
-								</gml:ConventionalUnit>
-							</mrc:units>
-							<mrc:scaleFactor>
-								<gco:Real>1.0</gco:Real>
-							</mrc:scaleFactor>
-							<mrc:offset>
-								<gco:Real>0.0</gco:Real>
-							</mrc:offset>
-							<mrc:meanValue>
-								<gco:Real>648.5</gco:Real>
-							</mrc:meanValue>
-							<mrc:numberOfValues>
-								<gco:Integer>87</gco:Integer>
-							</mrc:numberOfValues>
-							<mrc:standardDeviation>
-								<gco:Real>1.2</gco:Real>
-							</mrc:standardDeviation>
-							<!-- not supported in mdJson 2.0
-							<mrc:otherPropertyType></mrc:otherPropertyType>
-							<mrc:otherProperty></mrc:otherProperty>
-							-->
-							<mrc:bitsPerValue>
-								<gco:Integer>8</gco:Integer>
-							</mrc:bitsPerValue>
+							<mrc:maxValue></mrc:maxValue>
+							<mrc:minValue></mrc:minValue>
+							<mrc:units></mrc:units>
+							<mrc:scaleFactor></mrc:scaleFactor>
+							<mrc:offset></mrc:offset>
+							<mrc:meanValue></mrc:meanValue>
+							<mrc:numberOfValues></mrc:numberOfValues>
+							<mrc:standardDeviation></mrc:standardDeviation>
+							<mrc:bitsPerValue></mrc:bitsPerValue>
 						</mrc:MD_SampleDimension>
 					</mrc:attribute>
 					<!-- next attribute in the group -->
@@ -154,12 +126,12 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 				</mrc:MD_AttributeGroup>
 			</mrc:attributeGroup>
 			
-			<!-- attribute group as MI_Band example -->
+			<!-- attribute group as MD_Band example -->
 			<mrc:attributeGroup>
 				<mrc:MD_AttributeGroup>
 					<mrc:contentType></mrc:contentType>
 					<mrc:attribute>
-						<mrc:MI_Band>
+						<mrc:MD_Band>
 							<!-- same as above MD_SampleDimension example 
 							<mrc:sequenceIdentifier></mrc:sequenceIdentifier>
 							<mrc:description></mrc:description>
@@ -174,28 +146,43 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 							<mrc:standardDeviation></mrc:standardDeviation>
 							<mrc:bitsPerValue></mrc:bitsPerValue>
 							-->
-							<mrc:boundMax>
-								<gco:Real>841</gco:Real>
-							</mrc:boundMax>
-							<mrc:boundMin>
-								<gco:Real>876</gco:Real>
-							</mrc:boundMin>
-							<mrc:boundUnits>
-								<gml:ConventionalUnit gml:id="unit_036">
-									<gml:identifier codeSpace="http://www.bipm.org/en/si/">meter</gml:identifier>
-									<gml:name>nanometer</gml:name>
-									<gml:catalogSymbol>nm</gml:catalogSymbol>
-									<gml:conversionToPreferredUnit uom="meter">
-									<gml:factor>1.0e-09</gml:factor>
-									</gml:conversionToPreferredUnit>
-								</gml:ConventionalUnit>
-							</mrc:boundUnits>
-							<mrc:peakResponse>
-								<gco:Real>860.0</gco:Real>
-							</mrc:peakResponse>
-							<mrc:toneGradation>
-								<gco:Integer>256</gco:Integer>
-							</mrc:toneGradation>
+							<mrc:boundMax></mrc:boundMax>
+							<mrc:boundMin></mrc:boundMin>
+							<mrc:boundUnits></mrc:boundUnits>
+							<mrc:peakResponse></mrc:peakResponse>
+							<mrc:toneGradation></mrc:toneGradation>
+						</mrc:MD_Band>
+					</mrc:attribute>
+					<!-- next attribute in the group -->
+					<mrc:attribute></mrc:attribute>
+				</mrc:MD_AttributeGroup>
+			</mrc:attributeGroup>
+				
+			<!-- attribute group as MI_Band example -->
+			<mrc:attributeGroup>
+				<mrc:MD_AttributeGroup>
+					<mrc:contentType></mrc:contentType>
+					<mrc:attribute>
+						<mrc:MI_Band>
+							<!-- same as above MD_Band example plus 
+							<mrc:sequenceIdentifier></mrc:sequenceIdentifier>
+							<mrc:description></mrc:description>
+							<mrc:name></mrc:name>
+							<mrc:maxValue></mrc:maxValue>
+							<mrc:minValue></mrc:minValue>
+							<mrc:units></mrc:units>
+							<mrc:scaleFactor></mrc:scaleFactor>
+							<mrc:offset></mrc:offset>
+							<mrc:meanValue></mrc:meanValue>
+							<mrc:numberOfValues></mrc:numberOfValues>
+							<mrc:standardDeviation></mrc:standardDeviation>
+							<mrc:bitsPerValue></mrc:bitsPerValue>
+							<mrc:boundMax></mrc:boundMax>
+							<mrc:boundMin></mrc:boundMin>
+							<mrc:boundUnits></mrc:boundUnits>
+							<mrc:peakResponse></mrc:peakResponse>
+							<mrc:toneGradation></mrc:toneGradation>
+							-->
 							<mrc:bandBoundaryDefinition>
 								<mrc:MI_BandDefinition codeList="003" codeListValue="fiftyPercent"></mrc:MI_BandDefinition>
 							</mrc:bandBoundaryDefinition>
@@ -217,6 +204,7 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 					<mrc:attribute></mrc:attribute>
 				</mrc:MD_AttributeGroup>
 			</mrc:attributeGroup>
+			
 		</mrc:MD_CoverageDescription>
 	</mdb:contentInfo>
 	

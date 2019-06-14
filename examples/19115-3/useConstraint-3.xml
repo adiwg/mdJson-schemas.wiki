@@ -57,18 +57,47 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 									</gex:temporalElement>
 								</gex:EX_Extent>
 							</mcc:extent>
+							<mcc:extent></mcc:extent>
+							<mcc:levelDescription>
+								<mcc:MD_ScopeDescription>
+									<mcc:dataset>
+										<gco:CharacterString>scope description databases</gco:CharacterString>
+									</mcc:dataset>
+								</mcc:MD_ScopeDescription>
+							</mcc:levelDescription>
+							<mcc:levelDescription>
+								<mcc:MD_ScopeDescription>
+									<mcc:attributes>
+										<gco:CharacterString>scope description attributes</gco:CharacterString>
+									</mcc:attributes>
+								</mcc:MD_ScopeDescription>
+							</mcc:levelDescription>
+							<mcc:levelDescription>
+								<mcc:MD_ScopeDescription>
+									<mcc:features>
+										<gco:CharacterString>scope description features</gco:CharacterString>
+									</mcc:features>
+								</mcc:MD_ScopeDescription>
+							</mcc:levelDescription>
+							<mcc:levelDescription>
+								<mcc:MD_ScopeDescription>
+									<mcc:other>
+										<gco:CharacterString>scope description other</gco:CharacterString>
+									</mcc:other>
+								</mcc:MD_ScopeDescription>
+							</mcc:levelDescription>
 						</mcc:MD_Scope>
 					</mco:constraintApplicationScope>
 					<mco:graphic>
 						<mcc:MD_BrowseGraphic>
-							<!-- see browseGraphic -3.xml -->
+							<!-- see graphicraphic -3.xml -->
 							<mcc:fileName></mcc:fileName>
 						</mcc:MD_BrowseGraphic>
 					</mco:graphic>
 					<mco:graphic></mco:graphic>
 					<mco:reference>
 						<cit:CI_Citation>
-							<!-- see authority -3.xml example -->
+							<!-- see citation -3.xml example -->
 							<cit:title></cit:title>
 						</cit:CI_Citation>
 					</mco:reference>
@@ -102,6 +131,7 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 					<mco:responsibleParty></mco:responsibleParty>
 				</mco:MD_Constraints>
 			</mri:resourceConstraints>
+			<mri:resourceConstraints></mri:resourceConstraints>
 		</mri:MD_DataIdentification>
 	</mdb:identificationInfo>
 </mdb:MD_Metadata>

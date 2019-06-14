@@ -44,17 +44,20 @@ xmlns:gml="http://www.opengis.net/gml/3.2"
 						</cit:CI_Date>
 					</mmi:maintenanceDate>
 					<mmi:maintenanceDate></mmi:maintenanceDate>
-					<!-- not supporting userDefinedMaintenanceFrequency, maintenanceScope in -1 or -2 
+					<!-- not supporting userDefinedMaintenanceFrequency, maintenanceScope in -1 or -2 -->
 					<mmi:userDefinedMaintenanceFrequency>
-						<gco:TM_PeriodDuration>Not sure what goes here?</gco:TM_PeriodDuration>
+						<gco:TM_PeriodDuration>P3Y2M0DT0H0M0S</gco:TM_PeriodDuration>
 					</mmi:userDefinedMaintenanceFrequency>
 					<mmi:maintenanceScope>
 						<mcc:MD_Scope>
 							<mcc:level></mcc:level>
+							<mcc:extent></mcc:extent>
+							<mcc:extent></mcc:extent>
+							<mcc:levelDescription></mcc:levelDescription>
+							<mcc:levelDescription></mcc:levelDescription>
 						</mcc:MD_Scope>
 					</mmi:maintenanceScope>
 					<mmi:maintenanceScope></mmi:maintenanceScope>
-					-->
 					<mmi:maintenanceNote>
 						<gco:CharacterString>User note for resource maintenance</gco:CharacterString>
 					</mmi:maintenanceNote>

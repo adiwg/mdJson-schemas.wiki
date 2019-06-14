@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdb:MD_Metadata 
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-	xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd" 
+    xsi:schemaLocation="http://standards.iso.org/iso/19115/-3/mdt/1.0  C:\Users\StanSmith\Projects\ISO\19115\-3\mdt\1.0\mdt.xsd" 
 	xmlns:mdb="http://standards.iso.org/iso/19115/-3/mdb/1.0" 
 	xmlns:gco="http://standards.iso.org/iso/19115/-3/gco/1.0" 
 	xmlns:mcc="http://standards.iso.org/iso/19115/-3/mcc/1.0" 
@@ -42,6 +42,7 @@
 					</gex:temporalElement>
 				</gex:EX_Extent>
 			</cit:extent>
+			<cit:extent></cit:extent>
 			<!-- Individual contact -->
 			<cit:party>
 				<cit:CI_Individual>
@@ -128,6 +129,7 @@
 							</cit:contactType>
 						</cit:CI_Contact>
 					</cit:contactInfo>
+					<cit:contactInfo></cit:contactInfo>
 					<cit:positionName>
 						<gco:CharacterString>position name</gco:CharacterString>
 					</cit:positionName>
@@ -237,6 +239,12 @@
 			</cit:party>
 		</cit:CI_Responsibility>
 	</mdb:contact>
+	<mdb:dateInfo>
+		<cit:CI_Date>
+			<cit:date></cit:date>
+			<cit:dateType></cit:dateType>
+		</cit:CI_Date>
+	</mdb:dateInfo>
 	<mdb:dateInfo gco:nilReason="inapplicable"/>
 
 	<mdb:identificationInfo gco:nilReason="inapplicable"/>

@@ -1,0 +1,15 @@
+Click the links to view the XML examples:
+
+  - [acquisition-2.xml](examples/19115-2/acquisition-2.xml)
+  - [constraint-2.xml](examples/19115-2/constraint-2.xml)
+  - [contact-2.xml](examples/19115-2/contact-2.xml)
+  - [contentInfo-2.xml](examples/19115-2/contentInfo-2.xml)
+  - [distribution-2.xml](examples/19115-2/distribution-2.xml)
+  - [dataQuality-2.xml](examples/19115-2/dataQuality-2.xml)
+  - [extent-2.xml](examples/19115-2/extent-2.xml)
+  - [metadataInfo-2.xml](examples/19115-2/metadataInfo-2.xml)
+  - [resourceInfo-2.xml](examples/19115-2/resourceInfo-2.xml)
+  - [responsibleParty-2.xml](examples/19115-2/responsibleParty-2.xml)
+  - [spatialReference-2.xml](examples/19115-2/spatialReference-2.xml)
+  - [spatialRepresentation-2.xml](examples/19115-2/spatialRepresentation-2.xml)
+  - [taxonomy-2.xml](examples/19115-2/taxonomy-2.xml)
