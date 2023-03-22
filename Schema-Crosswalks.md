@@ -1,0 +1,1 @@
+References, crosswalks to mdJSON, and information about other schemas that are frequently used by ADIwg project participants.
